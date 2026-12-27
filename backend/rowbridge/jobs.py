@@ -297,7 +297,8 @@ async def restart_stalled_jobs(manager: JobManager) -> None:
     """Runs jobs again whose worker went away, for example in a restart."""
     for job in await manager.get_stalled_jobs(seconds_since_heartbeat=STALLED_SECONDS):
         log.warning("job_restarted", job=job.task_name)
-        await manager.retry_job(job)
+        # In the past, because the database's clock can be a little behind this one
+        await manager.retry_job(job, retry_at=datetime.now(UTC) - timedelta(minutes=1))
 
 
 @asynccontextmanager
