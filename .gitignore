@@ -1,0 +1,22 @@
+# Settings and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+.*_cache/
+.hypothesis/
+.coverage
+backend/openapi.json
+
+# Web
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+test-results/
+playwright-report/
+
+.DS_Store
