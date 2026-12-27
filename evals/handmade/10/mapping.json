@@ -1,0 +1,24 @@
+{
+ "email": [
+  "email"
+ ],
+ "first_name": [
+  "name"
+ ],
+ "last_name": [
+  "name"
+ ],
+ "phone": [
+  "cell"
+ ],
+ "company": [
+  "works at"
+ ],
+ "job_title": [],
+ "lifecycle_stage": [],
+ "country": [],
+ "signup_date": [
+  "joined"
+ ],
+ "contract_value": []
+}

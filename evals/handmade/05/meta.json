@@ -1,0 +1,9 @@
+{
+ "seed": null,
+ "damages": [
+  "billing export with several number columns",
+  "Last, First names",
+  "dates with month names"
+ ],
+ "ambiguous": {}
+}

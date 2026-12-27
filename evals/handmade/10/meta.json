@@ -1,0 +1,12 @@
+{
+ "seed": null,
+ "damages": [
+  "ambiguous dates",
+  "phones without codes or a country column",
+  "several blank words"
+ ],
+ "ambiguous": {
+  "signup_date": "month_first",
+  "phone": "US"
+ }
+}

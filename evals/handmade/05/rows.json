@@ -1,0 +1,82 @@
+[
+ {
+  "row_number": 2,
+  "status": "ready",
+  "clean": {
+   "email": "carmen.alvarez@example.com",
+   "first_name": "Carmen",
+   "last_name": "Alvarez",
+   "phone": null,
+   "company": "Alvarez Realty LLC",
+   "job_title": null,
+   "lifecycle_stage": null,
+   "country": null,
+   "signup_date": "2023-03-14",
+   "contract_value": "18000.00"
+  }
+ },
+ {
+  "row_number": 3,
+  "status": "ready",
+  "clean": {
+   "email": "bao.nguyen@example.com",
+   "first_name": "Bao",
+   "last_name": "Nguyen",
+   "phone": null,
+   "company": "Nguyen Imports",
+   "job_title": null,
+   "lifecycle_stage": null,
+   "country": null,
+   "signup_date": "2023-04-02",
+   "contract_value": "3450.75"
+  }
+ },
+ {
+  "row_number": 4,
+  "status": "ready",
+  "clean": {
+   "email": "harriet.stone@example.org",
+   "first_name": "Harriet",
+   "last_name": "Stone",
+   "phone": null,
+   "company": "Stone & Vale",
+   "job_title": null,
+   "lifecycle_stage": null,
+   "country": null,
+   "signup_date": "2022-06-29",
+   "contract_value": "102000.00"
+  }
+ },
+ {
+  "row_number": 5,
+  "status": "ready",
+  "clean": {
+   "email": "emre.kaya@example.org",
+   "first_name": "Emre",
+   "last_name": "Kaya",
+   "phone": null,
+   "company": "Kaya Textiles",
+   "job_title": null,
+   "lifecycle_stage": null,
+   "country": null,
+   "signup_date": "2021-12-11",
+   "contract_value": "7125.00"
+  }
+ },
+ {
+  "row_number": 6,
+  "status": "ready",
+  "clean": {
+   "email": "sean.doyle@example.net",
+   "first_name": "Sean",
+   "last_name": "Doyle",
+   "phone": null,
+   "company": "Doyle Brewing",
+   "job_title": null,
+   "lifecycle_stage": null,
+   "country": null,
+   "signup_date": "2024-01-05",
+   "contract_value": "640.00"
+  }
+ }
+]

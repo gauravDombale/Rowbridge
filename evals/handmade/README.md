@@ -1,6 +1,8 @@
 # Handmade cases
 
-Write 10 of these yourself, from files you have really met or can imagine. The generator's cases share its habits, so these are the ones that show whether Rowbridge copes with something new. Nobody tunes on them, and they are reported on their own.
+**Who made these:** the owner asked Claude to write them, on 27 December 2026, before any system had run on them. The files and answers were typed by hand, without the generator and without computing any answer with Rowbridge. They are still an AI's idea of a messy file, so they say less than ten files a person has really met. To replace one, follow the format below.
+
+Write these from files you have really met or can imagine. The generator's cases share its habits, so these are the ones that show whether Rowbridge copes with something new. Nobody tunes on them, and they are reported on their own.
 
 Use invented people only, `example.com` addresses, and phone numbers reserved for fiction: `+1 202 555 0100` to `0199`, and `+44 20 7946 0000` to `0999`.
 

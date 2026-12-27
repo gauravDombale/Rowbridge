@@ -1,0 +1,82 @@
+[
+ {
+  "row_number": 4,
+  "status": "ready",
+  "clean": {
+   "email": "grace.okafor@example.com",
+   "first_name": "Grace",
+   "last_name": "Okafor",
+   "phone": "+12025550141",
+   "company": "Okafor Media",
+   "job_title": null,
+   "lifecycle_stage": null,
+   "country": null,
+   "signup_date": null,
+   "contract_value": "1500.00"
+  }
+ },
+ {
+  "row_number": 5,
+  "status": "ready",
+  "clean": {
+   "email": "liam.walsh@example.com",
+   "first_name": "Liam",
+   "last_name": "Walsh",
+   "phone": "+442079460142",
+   "company": "Walsh Joinery",
+   "job_title": null,
+   "lifecycle_stage": null,
+   "country": null,
+   "signup_date": null,
+   "contract_value": "320.50"
+  }
+ },
+ {
+  "row_number": 6,
+  "status": "ready",
+  "clean": {
+   "email": "yuki.tanaka@example.org",
+   "first_name": "Yuki",
+   "last_name": "Tanaka",
+   "phone": "+12025550143",
+   "company": "Tanaka Foods",
+   "job_title": null,
+   "lifecycle_stage": null,
+   "country": null,
+   "signup_date": null,
+   "contract_value": "9999.00"
+  }
+ },
+ {
+  "row_number": 7,
+  "status": "ready",
+  "clean": {
+   "email": "omar.haddad@example.org",
+   "first_name": "Omar",
+   "last_name": "Haddad",
+   "phone": "+12025550144",
+   "company": "Haddad Pharma",
+   "job_title": null,
+   "lifecycle_stage": null,
+   "country": null,
+   "signup_date": null,
+   "contract_value": "0.00"
+  }
+ },
+ {
+  "row_number": 8,
+  "status": "needs_fix",
+  "clean": {
+   "email": null,
+   "first_name": "Total",
+   "last_name": null,
+   "phone": null,
+   "company": null,
+   "job_title": null,
+   "lifecycle_stage": null,
+   "country": null,
+   "signup_date": null,
+   "contract_value": "11819.50"
+  }
+ }
+]

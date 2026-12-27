@@ -1,0 +1,7 @@
+Prénom;Nom de famille;Courriel;Tél.;Société;Fonction;Pays;Inscrit le;Montant annuel;Statut
+Amélie;Rousseau;Amelie.Rousseau@example.com;+44 20 7946 0101;Atelier Nord;Directrice;France;14/03/2023;12 500,00 €;Client
+Luc;Moreau;luc.moreau@example.com;+44 20 7946 0102;Moreau & Fils;Gérant;Belgique;02/11/2022;8 200,50 €;Prospect
+Inès;Garnier;ines.garnier@example.org;;Garnier Conseil;Consultante;France;27/06/2021;950,00 €;Perdu
+Hugo;Lambert;hugo.lambert@example.org;+44 20 7946 0104;;Acheteur;Suisse;19/01/2024;;Qualifié
+Chloé;Petit;chloe.petit@example.net;+44 20 7946 0105;Petit Transports;Comptable;France;08/09/2020;21 000,00 €;Client
+Nadia;Lefèvre;nadia.lefevre(at)example.net;+44 20 7946 0106;Studio Lefèvre;Architecte;France;30/04/2023;4 300,00 €;Prospect

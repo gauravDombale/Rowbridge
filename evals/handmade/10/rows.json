@@ -1,0 +1,82 @@
+[
+ {
+  "row_number": 2,
+  "status": "ready",
+  "clean": {
+   "email": "hannah.cole@example.com",
+   "first_name": "Hannah",
+   "last_name": "Cole",
+   "phone": "+12025550171",
+   "company": "Cole Pottery",
+   "job_title": null,
+   "lifecycle_stage": null,
+   "country": null,
+   "signup_date": "2024-03-04",
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 3,
+  "status": "ready",
+  "clean": {
+   "email": "isaac.reed@example.com",
+   "first_name": "Isaac",
+   "last_name": "Reed",
+   "phone": "+12025550172",
+   "company": null,
+   "job_title": null,
+   "lifecycle_stage": null,
+   "country": null,
+   "signup_date": "2023-07-08",
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 4,
+  "status": "ready",
+  "clean": {
+   "email": "jade.flores@example.org",
+   "first_name": "Jade",
+   "last_name": "Flores",
+   "phone": "+12025550173",
+   "company": "Flores Yoga",
+   "job_title": null,
+   "lifecycle_stage": null,
+   "country": null,
+   "signup_date": "2022-11-02",
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 5,
+  "status": "ready",
+  "clean": {
+   "email": "kyle.boyd@example.org",
+   "first_name": "Kyle",
+   "last_name": "Boyd",
+   "phone": null,
+   "company": "Boyd Roofing",
+   "job_title": null,
+   "lifecycle_stage": null,
+   "country": null,
+   "signup_date": "2024-05-06",
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 6,
+  "status": "ready",
+  "clean": {
+   "email": "lily.tran@example.net",
+   "first_name": "Lily",
+   "last_name": "Tran",
+   "phone": "+12025550175",
+   "company": "Tran Nails",
+   "job_title": null,
+   "lifecycle_stage": null,
+   "country": null,
+   "signup_date": null,
+   "contract_value": null
+  }
+ }
+]

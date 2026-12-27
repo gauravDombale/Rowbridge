@@ -1,0 +1,98 @@
+[
+ {
+  "row_number": 2,
+  "status": "ready",
+  "clean": {
+   "email": "amelie.rousseau@example.com",
+   "first_name": "Amélie",
+   "last_name": "Rousseau",
+   "phone": "+442079460101",
+   "company": "Atelier Nord",
+   "job_title": "Directrice",
+   "lifecycle_stage": "customer",
+   "country": "FR",
+   "signup_date": "2023-03-14",
+   "contract_value": "12500.00"
+  }
+ },
+ {
+  "row_number": 3,
+  "status": "ready",
+  "clean": {
+   "email": "luc.moreau@example.com",
+   "first_name": "Luc",
+   "last_name": "Moreau",
+   "phone": "+442079460102",
+   "company": "Moreau & Fils",
+   "job_title": "Gérant",
+   "lifecycle_stage": "lead",
+   "country": "BE",
+   "signup_date": "2022-11-02",
+   "contract_value": "8200.50"
+  }
+ },
+ {
+  "row_number": 4,
+  "status": "ready",
+  "clean": {
+   "email": "ines.garnier@example.org",
+   "first_name": "Inès",
+   "last_name": "Garnier",
+   "phone": null,
+   "company": "Garnier Conseil",
+   "job_title": "Consultante",
+   "lifecycle_stage": "churned",
+   "country": "FR",
+   "signup_date": "2021-06-27",
+   "contract_value": "950.00"
+  }
+ },
+ {
+  "row_number": 5,
+  "status": "ready",
+  "clean": {
+   "email": "hugo.lambert@example.org",
+   "first_name": "Hugo",
+   "last_name": "Lambert",
+   "phone": "+442079460104",
+   "company": null,
+   "job_title": "Acheteur",
+   "lifecycle_stage": "qualified",
+   "country": "CH",
+   "signup_date": "2024-01-19",
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 6,
+  "status": "ready",
+  "clean": {
+   "email": "chloe.petit@example.net",
+   "first_name": "Chloé",
+   "last_name": "Petit",
+   "phone": "+442079460105",
+   "company": "Petit Transports",
+   "job_title": "Comptable",
+   "lifecycle_stage": "customer",
+   "country": "FR",
+   "signup_date": "2020-09-08",
+   "contract_value": "21000.00"
+  }
+ },
+ {
+  "row_number": 7,
+  "status": "needs_fix",
+  "clean": {
+   "email": null,
+   "first_name": "Nadia",
+   "last_name": "Lefèvre",
+   "phone": "+442079460106",
+   "company": "Studio Lefèvre",
+   "job_title": "Architecte",
+   "lifecycle_stage": "lead",
+   "country": "FR",
+   "signup_date": "2023-04-30",
+   "contract_value": "4300.00"
+  }
+ }
+]

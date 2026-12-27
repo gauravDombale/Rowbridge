@@ -1,0 +1,9 @@
+{
+ "seed": null,
+ "damages": [
+  "title and note above the header",
+  "a total row at the end",
+  "short headers"
+ ],
+ "ambiguous": {}
+}

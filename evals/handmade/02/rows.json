@@ -1,0 +1,98 @@
+[
+ {
+  "row_number": 2,
+  "status": "ready",
+  "clean": {
+   "email": "priya.nair@example.com",
+   "first_name": "Priya",
+   "last_name": "Nair",
+   "phone": "+12025550111",
+   "company": "Lotus Labs",
+   "job_title": "CTO",
+   "lifecycle_stage": null,
+   "country": "IN",
+   "signup_date": "2024-05-14",
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 3,
+  "status": "ready",
+  "clean": {
+   "email": "tom.becker@example.com",
+   "first_name": "Tom",
+   "last_name": "Becker",
+   "phone": "+12025550112",
+   "company": "Becker Tools",
+   "job_title": "Buyer",
+   "lifecycle_stage": null,
+   "country": "DE",
+   "signup_date": "2024-05-14",
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 4,
+  "status": "ready",
+  "clean": {
+   "email": "sofia.rossi@example.org",
+   "first_name": "Sofia",
+   "last_name": "Rossi",
+   "phone": null,
+   "company": "Rossi Design",
+   "job_title": "Founder",
+   "lifecycle_stage": null,
+   "country": "IT",
+   "signup_date": "2024-05-14",
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 5,
+  "status": "ready",
+  "clean": {
+   "email": "kenji.mori@example.org",
+   "first_name": "Kenji",
+   "last_name": "Mori",
+   "phone": "+12025550114",
+   "company": "Mori Systems",
+   "job_title": "Engineer",
+   "lifecycle_stage": null,
+   "country": "JP",
+   "signup_date": "2024-05-15",
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 6,
+  "status": "duplicate",
+  "clean": {
+   "email": "priya.nair@example.com",
+   "first_name": "Priya",
+   "last_name": "Nair",
+   "phone": "+12025550111",
+   "company": "Lotus Labs",
+   "job_title": "CTO",
+   "lifecycle_stage": null,
+   "country": "IN",
+   "signup_date": "2024-05-15",
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 7,
+  "status": "ready",
+  "clean": {
+   "email": "ella.brown@example.net",
+   "first_name": "Ella",
+   "last_name": "Brown",
+   "phone": "+442079460116",
+   "company": "Brown Foods",
+   "job_title": "Head of Ops",
+   "lifecycle_stage": null,
+   "country": "GB",
+   "signup_date": "2024-05-15",
+   "contract_value": null
+  }
+ }
+]

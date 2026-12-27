@@ -1,0 +1,10 @@
+{
+ "seed": null,
+ "damages": [
+  "German headers and values",
+  "dates with dots",
+  "European numbers",
+  "Windows encoding"
+ ],
+ "ambiguous": {}
+}

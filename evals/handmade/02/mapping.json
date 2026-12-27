@@ -1,0 +1,28 @@
+{
+ "email": [
+  "Work e-mail"
+ ],
+ "first_name": [
+  "Attendee"
+ ],
+ "last_name": [
+  "Attendee"
+ ],
+ "phone": [
+  "Mobile"
+ ],
+ "company": [
+  "Organisation"
+ ],
+ "job_title": [
+  "Position"
+ ],
+ "lifecycle_stage": [],
+ "country": [
+  "Based in"
+ ],
+ "signup_date": [
+  "Scanned at"
+ ],
+ "contract_value": []
+}

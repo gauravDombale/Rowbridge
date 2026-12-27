@@ -1,0 +1,82 @@
+[
+ {
+  "row_number": 2,
+  "status": "ready",
+  "clean": {
+   "email": "helen.price@example.com",
+   "first_name": "Helen",
+   "last_name": "Price",
+   "phone": "+442079460151",
+   "company": "Price Interiors",
+   "job_title": null,
+   "lifecycle_stage": "customer",
+   "country": "GB",
+   "signup_date": "2022-01-31",
+   "contract_value": "14500.00"
+  }
+ },
+ {
+  "row_number": 3,
+  "status": "ready",
+  "clean": {
+   "email": "ivan.petrov@example.com",
+   "first_name": "Ivan",
+   "last_name": "Petrov",
+   "phone": "+12025550152",
+   "company": "Petrov Machines",
+   "job_title": null,
+   "lifecycle_stage": "lead",
+   "country": "US",
+   "signup_date": "2024-07-04",
+   "contract_value": "990.50"
+  }
+ },
+ {
+  "row_number": 4,
+  "status": "ready",
+  "clean": {
+   "email": "julia.weiss@example.org",
+   "first_name": "Julia",
+   "last_name": "Weiss",
+   "phone": "+12025550153",
+   "company": "Weiss Verlag",
+   "job_title": null,
+   "lifecycle_stage": "qualified",
+   "country": "DE",
+   "signup_date": "2024-02-29",
+   "contract_value": "6100.00"
+  }
+ },
+ {
+  "row_number": 5,
+  "status": "ready",
+  "clean": {
+   "email": "karim.aziz@example.org",
+   "first_name": "Karim",
+   "last_name": "Aziz",
+   "phone": null,
+   "company": "Aziz Travel",
+   "job_title": null,
+   "lifecycle_stage": "churned",
+   "country": "AE",
+   "signup_date": "2020-10-12",
+   "contract_value": "3000.00"
+  }
+ },
+ {
+  "row_number": 6,
+  "status": "needs_fix",
+  "clean": {
+   "email": null,
+   "first_name": "Laura",
+   "last_name": "Bennett",
+   "phone": "+442079460155",
+   "company": "Bennett Law",
+   "job_title": null,
+   "lifecycle_stage": "customer",
+   "country": "GB",
+   "signup_date": "2023-09-09",
+   "contract_value": "27000.00"
+  }
+ }
+]

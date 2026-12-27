@@ -1,0 +1,32 @@
+{
+ "email": [
+  "E-Mail"
+ ],
+ "first_name": [
+  "Ansprechpartner"
+ ],
+ "last_name": [
+  "Ansprechpartner"
+ ],
+ "phone": [
+  "Durchwahl"
+ ],
+ "company": [
+  "Firma"
+ ],
+ "job_title": [
+  "Stellung"
+ ],
+ "lifecycle_stage": [
+  "Kundenstatus"
+ ],
+ "country": [
+  "Land"
+ ],
+ "signup_date": [
+  "Kunde seit"
+ ],
+ "contract_value": [
+  "Auftragswert"
+ ]
+}

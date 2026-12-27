@@ -1,0 +1,6 @@
+First,Last,Email (old),Email (current),Phone,Account,Stage,Last contacted,Customer since,Deal value
+Maya,Cohen,maya.c@example.org,maya.cohen@example.com,+1 202-555-0121,Cohen Print,customer,2025-08-19,2021-02-03,5400.00
+Owen,Hughes,,owen.hughes@example.com,+44 20 7946 0122,Hughes Marine,lead,2025-09-01,2025-08-30,1200.00
+Lena,Fischer,lfischer@example.net,lena.fischer@example.com,+1 202-555-0123,Fischer Optics,churned,2023-01-11,2019-07-22,8800.00
+Raj,Patel,raj@example.net,raj.patel@example.com,+1 202-555-0124,Patel Freight,customer,2025-10-05,2020-12-15,23999.99
+Zoe,Martin,zoe@example.org,zoe.martin@example.com,N/A,Martin Crafts,qualified,2025-10-06,2025-01-09,760.00

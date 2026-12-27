@@ -1,0 +1,82 @@
+[
+ {
+  "row_number": 2,
+  "status": "ready",
+  "clean": {
+   "email": "diane.ortiz@example.com",
+   "first_name": "Diane",
+   "last_name": "Ortiz",
+   "phone": "+12025550131",
+   "company": "Harbor Foods",
+   "job_title": "VP Supply",
+   "lifecycle_stage": "customer",
+   "country": "US",
+   "signup_date": null,
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 3,
+  "status": "ready",
+  "clean": {
+   "email": "marcus.webb@example.com",
+   "first_name": "Marcus",
+   "last_name": "Webb",
+   "phone": "+12025550132",
+   "company": "Peak Outdoor",
+   "job_title": "Buyer",
+   "lifecycle_stage": "customer",
+   "country": "US",
+   "signup_date": null,
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 4,
+  "status": "ready",
+  "clean": {
+   "email": "fiona.grant@example.com",
+   "first_name": "Fiona",
+   "last_name": "Grant",
+   "phone": "+442079460133",
+   "company": "Tidewater Ltd",
+   "job_title": "Finance Lead",
+   "lifecycle_stage": "churned",
+   "country": "GB",
+   "signup_date": null,
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 5,
+  "status": "ready",
+  "clean": {
+   "email": "peter.shaw@example.com",
+   "first_name": "Peter",
+   "last_name": "Shaw",
+   "phone": "+442079460134",
+   "company": "Quill Books",
+   "job_title": "Owner",
+   "lifecycle_stage": "lead",
+   "country": "GB",
+   "signup_date": null,
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 6,
+  "status": "ready",
+  "clean": {
+   "email": "nora.quinn@example.com",
+   "first_name": "Nora",
+   "last_name": "Quinn",
+   "phone": "+12025550135",
+   "company": "Bright Dental",
+   "job_title": "Office Manager",
+   "lifecycle_stage": "lead",
+   "country": "US",
+   "signup_date": null,
+   "contract_value": null
+  }
+ }
+]

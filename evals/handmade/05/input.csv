@@ -1,0 +1,6 @@
+Invoice No.,Bill To,Legal Entity,Billing Email,Start,Contract Total (USD),VAT %,Seats
+20231,"Alvarez, Carmen",Alvarez Realty LLC,carmen.alvarez@example.com,14-Mar-2023,"$18,000.00",0,25
+20232,"Nguyen, Bao",Nguyen Imports,bao.nguyen@example.com,02-Apr-2023,"$3,450.75",0,4
+20233,"Stone, Harriet",Stone & Vale,harriet.stone@example.org,29-Jun-2022,"$102,000.00",20,140
+20234,"Kaya, Emre",Kaya Textiles,emre.kaya@example.org,11-Dec-2021,"$7,125.00",20,12
+20235,"Doyle, Sean",Doyle Brewing,sean.doyle@example.net,05-Jan-2024,$640.00,20,1

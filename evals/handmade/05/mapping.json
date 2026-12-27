@@ -1,0 +1,24 @@
+{
+ "email": [
+  "Billing Email"
+ ],
+ "first_name": [
+  "Bill To"
+ ],
+ "last_name": [
+  "Bill To"
+ ],
+ "phone": [],
+ "company": [
+  "Legal Entity"
+ ],
+ "job_title": [],
+ "lifecycle_stage": [],
+ "country": [],
+ "signup_date": [
+  "Start"
+ ],
+ "contract_value": [
+  "Contract Total (USD)"
+ ]
+}

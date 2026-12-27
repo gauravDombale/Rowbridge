@@ -1,0 +1,30 @@
+{
+ "email": [
+  "E-Mail Address"
+ ],
+ "first_name": [
+  "Person"
+ ],
+ "last_name": [
+  "Person"
+ ],
+ "phone": [
+  "Direct Dial"
+ ],
+ "company": [
+  "Client Name"
+ ],
+ "job_title": [],
+ "lifecycle_stage": [
+  "Pipeline"
+ ],
+ "country": [
+  "Market"
+ ],
+ "signup_date": [
+  "Won/Opened On"
+ ],
+ "contract_value": [
+  "TCV"
+ ]
+}

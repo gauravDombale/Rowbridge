@@ -1,0 +1,24 @@
+{
+ "email": [
+  "Mail"
+ ],
+ "first_name": [
+  "FName"
+ ],
+ "last_name": [
+  "LName"
+ ],
+ "phone": [
+  "Tel"
+ ],
+ "company": [
+  "Org"
+ ],
+ "job_title": [],
+ "lifecycle_stage": [],
+ "country": [],
+ "signup_date": [],
+ "contract_value": [
+  "Amt"
+ ]
+}

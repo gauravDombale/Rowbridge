@@ -1,0 +1,32 @@
+{
+ "email": [
+  "Courriel"
+ ],
+ "first_name": [
+  "Prénom"
+ ],
+ "last_name": [
+  "Nom de famille"
+ ],
+ "phone": [
+  "Tél."
+ ],
+ "company": [
+  "Société"
+ ],
+ "job_title": [
+  "Fonction"
+ ],
+ "lifecycle_stage": [
+  "Statut"
+ ],
+ "country": [
+  "Pays"
+ ],
+ "signup_date": [
+  "Inscrit le"
+ ],
+ "contract_value": [
+  "Montant annuel"
+ ]
+}

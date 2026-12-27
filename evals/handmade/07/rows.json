@@ -1,0 +1,82 @@
+[
+ {
+  "row_number": 2,
+  "status": "ready",
+  "clean": {
+   "email": "alice.nguyen@example.com",
+   "first_name": "Alice",
+   "last_name": "Nguyen",
+   "phone": null,
+   "company": "Northwind Labs",
+   "job_title": "Analyst",
+   "lifecycle_stage": null,
+   "country": "CA",
+   "signup_date": "2022-08-17",
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 3,
+  "status": "ready",
+  "clean": {
+   "email": "bruno.silva@example.com",
+   "first_name": "Bruno",
+   "last_name": "Silva",
+   "phone": null,
+   "company": "Silva Coffee",
+   "job_title": "Owner",
+   "lifecycle_stage": null,
+   "country": "BR",
+   "signup_date": "2023-02-28",
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 4,
+  "status": "ready",
+  "clean": {
+   "email": "clara.jensen@example.org",
+   "first_name": "Clara",
+   "last_name": "Jensen",
+   "phone": null,
+   "company": "Jensen Bikes",
+   "job_title": "Mechanic",
+   "lifecycle_stage": null,
+   "country": "DK",
+   "signup_date": "2021-05-06",
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 5,
+  "status": "ready",
+  "clean": {
+   "email": "david.mensah@example.org",
+   "first_name": "David",
+   "last_name": "Mensah",
+   "phone": null,
+   "company": "Mensah Solar",
+   "job_title": "Sales Lead",
+   "lifecycle_stage": null,
+   "country": "GH",
+   "signup_date": "2024-10-13",
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 6,
+  "status": "ready",
+  "clean": {
+   "email": "elif.demir@example.net",
+   "first_name": "Elif",
+   "last_name": "Demir",
+   "phone": null,
+   "company": "Demir Glass",
+   "job_title": "Designer",
+   "lifecycle_stage": null,
+   "country": "TR",
+   "signup_date": "2020-11-30",
+   "contract_value": null
+  }
+ }
+]

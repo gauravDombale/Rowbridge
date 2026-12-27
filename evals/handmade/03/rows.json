@@ -1,0 +1,82 @@
+[
+ {
+  "row_number": 2,
+  "status": "ready",
+  "clean": {
+   "email": "maya.cohen@example.com",
+   "first_name": "Maya",
+   "last_name": "Cohen",
+   "phone": "+12025550121",
+   "company": "Cohen Print",
+   "job_title": null,
+   "lifecycle_stage": "customer",
+   "country": null,
+   "signup_date": "2021-02-03",
+   "contract_value": "5400.00"
+  }
+ },
+ {
+  "row_number": 3,
+  "status": "ready",
+  "clean": {
+   "email": "owen.hughes@example.com",
+   "first_name": "Owen",
+   "last_name": "Hughes",
+   "phone": "+442079460122",
+   "company": "Hughes Marine",
+   "job_title": null,
+   "lifecycle_stage": "lead",
+   "country": null,
+   "signup_date": "2025-08-30",
+   "contract_value": "1200.00"
+  }
+ },
+ {
+  "row_number": 4,
+  "status": "ready",
+  "clean": {
+   "email": "lena.fischer@example.com",
+   "first_name": "Lena",
+   "last_name": "Fischer",
+   "phone": "+12025550123",
+   "company": "Fischer Optics",
+   "job_title": null,
+   "lifecycle_stage": "churned",
+   "country": null,
+   "signup_date": "2019-07-22",
+   "contract_value": "8800.00"
+  }
+ },
+ {
+  "row_number": 5,
+  "status": "ready",
+  "clean": {
+   "email": "raj.patel@example.com",
+   "first_name": "Raj",
+   "last_name": "Patel",
+   "phone": "+12025550124",
+   "company": "Patel Freight",
+   "job_title": null,
+   "lifecycle_stage": "customer",
+   "country": null,
+   "signup_date": "2020-12-15",
+   "contract_value": "23999.99"
+  }
+ },
+ {
+  "row_number": 6,
+  "status": "ready",
+  "clean": {
+   "email": "zoe.martin@example.com",
+   "first_name": "Zoe",
+   "last_name": "Martin",
+   "phone": null,
+   "company": "Martin Crafts",
+   "job_title": null,
+   "lifecycle_stage": "qualified",
+   "country": null,
+   "signup_date": "2025-01-09",
+   "contract_value": "760.00"
+  }
+ }
+]

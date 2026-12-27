@@ -1,0 +1,8 @@
+{
+ "seed": null,
+ "damages": [
+  "French headers and values",
+  "amounts with spaces and commas"
+ ],
+ "ambiguous": {}
+}
