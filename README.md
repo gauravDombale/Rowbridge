@@ -23,6 +23,14 @@ The number that matters is the silent error rate: wrong values in rows marked re
 | Rowbridge, questions answered | 0.40% [0.09%, 0.76%] | 98.87% [97.70%, 99.75%] | 93.18% [82.63%, 100.00%] | 2.5 |
 <!-- results:end -->
 
+**These are development results.** The final run, on 30 test files and 10 handmade ones that nothing was tuned on, is not finished, so there is no number for it. A free Groq key allows 200,000 tokens a day, which is too few to do it in one day. To finish it, run these two commands again each day until both print a table. Saved answers are not asked for again.
+
+```bash
+cd backend
+PYTHONPATH=.. uv run python -m evals.run --live --final --split handmade
+PYTHONPATH=.. uv run python -m evals.run --live --final --split test
+```
+
 Rowbridge runs with a script that answers its questions from the answer files, as a careful person would. A careless person would get worse results. Generated code was switched off. Every number comes from a file in `evals/results/`, and `make compare` shows the models side by side.
 
 ## Try it

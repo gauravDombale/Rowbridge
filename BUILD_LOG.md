@@ -122,7 +122,7 @@ What was built differently from `AGENTS.md` as first written, and why. Everythin
 - A free key allows 8,000 tokens a minute. A second import right after the first waited, and its call took 38 seconds.
 - 664 unit tests, the 45 integration tests without the sandbox, lint, types and `make eval-check` pass. The web and sandbox code did not change, so their tests were not run again.
 
-## Model choice and final run, 27 December 2026
+## Model choice, 27 December 2026
 
 - The owner asked for Groq with a free key, no public launch, and for the rest to be finished without further questions. So the models compared in phase 5 are Groq's two, not Claude's three, and phase 8 is left out. The deployment files stay, and have never run on a real server.
 - Dev cases, 20 files:
@@ -138,3 +138,4 @@ What was built differently from `AGENTS.md` as first written, and why. Everythin
 - Found by the live runs and fixed: the runner used a new event loop for each file, which broke the client's connections; Groq's answer 400 for broken JSON counted as an outage; so did 413, for a request over the free limit.
 - The browser tests start 5 to 7 imports, and one address may start 20 a day. After three runs on one day they need `IMPORTS_PER_DAY_PER_IP=200 make e2e`.
 - `web/e2e/record-demo.mts` plays the demo of section 18 and saves its pictures, which became `docs/demo.gif`.
+- **The final run of phase 9 is not finished.** Groq's daily limit stopped it after 8 of the 10 handmade files, and none of the 30 test files was started. The owner chose to stop there. The answers so far are in `evals/recordings/`, nothing was scored, and nobody looked at how they did. The README has the commands to finish it. The published numbers are for the dev cases.
