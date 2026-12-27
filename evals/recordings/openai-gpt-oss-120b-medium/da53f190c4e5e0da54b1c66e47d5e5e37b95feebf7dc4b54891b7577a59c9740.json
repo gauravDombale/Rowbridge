@@ -1,0 +1,126 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Contact Email"
+   },
+   "confidence": "high",
+   "evidence": "Column 'Contact Email' has 100% email_share and samples are valid email addresses.",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_part",
+    "source": "Contact Name",
+    "separator": ", ",
+    "index": 1
+   },
+   "confidence": "high",
+   "evidence": "Column 'Contact Name' contains names in 'Last, First' format; splitting by ', ' and taking index 1 yields the first name.",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_part",
+    "source": "Contact Name",
+    "separator": ", ",
+    "index": 0
+   },
+   "confidence": "high",
+   "evidence": "Column 'Contact Name' contains names in 'Last, First' format; splitting by ', ' and taking index 0 yields the last name.",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Direct Line",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "low",
+   "evidence": "Column 'Direct Line' has 100% phone_share and mixes US and UK numbers; region cannot be inferred from the data.",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Account Name"
+   },
+   "confidence": "high",
+   "evidence": "Column 'Account Name' contains company names; direct copy is appropriate.",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Job Title"
+   },
+   "confidence": "high",
+   "evidence": "Column 'Job Title' contains job titles; direct copy is appropriate.",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No column matches the expected lifecycle stage values (lead, qualified, customer, churned).",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "copy",
+    "source": "Location"
+   },
+   "confidence": "high",
+   "evidence": "Column 'Location' contains ISO 3166-1 alpha-2 country codes (IN, GB, US); direct copy fits.",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Registered",
+    "formats": [
+     "%Y-%m-%d",
+     "%d %b %Y",
+     "%d/%m/%Y",
+     "%m/%d/%Y"
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "Column 'Registered' has mixed date formats including ISO; parsing with the listed formats converts to required YYYY-MM-DD.",
+   "alternatives": [
+    "Last Contacted"
+   ]
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Contract Amount",
+    "decimal": ".",
+    "thousands": ","
+   },
+   "confidence": "high",
+   "evidence": "Column 'Contract Amount' contains numbers with commas as thousands separators and a period as decimal; parsing yields a standard decimal string with two places.",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 3725,
+ "output_tokens": 1807,
+ "milliseconds": 2907,
+ "cost_usd": "0.00251222"
+}

@@ -1,0 +1,186 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Correo electrónico"
+   },
+   "confidence": "high",
+   "evidence": "Header and samples show email addresses",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Nombre completo",
+    "part": "first"
+   },
+   "confidence": "medium",
+   "evidence": "Full name column with first and last names; split on space",
+   "alternatives": [
+    "Nombre completo"
+   ]
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Nombre completo",
+    "part": "last"
+   },
+   "confidence": "medium",
+   "evidence": "Full name column with first and last names; split on space",
+   "alternatives": [
+    "Nombre completo"
+   ]
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Teléfono",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "high",
+   "evidence": "International phone numbers with country codes",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Empresa_2"
+   },
+   "confidence": "high",
+   "evidence": "Column contains company names",
+   "alternatives": [
+    "Empresa"
+   ]
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Cargo"
+   },
+   "confidence": "high",
+   "evidence": "Column header and values are job titles",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "Estado",
+    "pairs": [
+     {
+      "from": "New",
+      "to": "lead"
+     },
+     {
+      "from": "Cold lead",
+      "to": "lead"
+     },
+     {
+      "from": "In negotiation",
+      "to": "lead"
+     },
+     {
+      "from": "SQL",
+      "to": "qualified"
+     },
+     {
+      "from": "Active customer",
+      "to": "customer"
+     },
+     {
+      "from": "Won",
+      "to": "customer"
+     },
+     {
+      "from": "Former client",
+      "to": "churned"
+     },
+     {
+      "from": "Cancelled",
+      "to": "churned"
+     }
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "Values correspond to lead/qualified/customer/churned stages",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "map_values",
+    "source": "País",
+    "pairs": [
+     {
+      "from": "United Kingdom",
+      "to": "GB"
+     },
+     {
+      "from": "UK",
+      "to": "GB"
+     },
+     {
+      "from": "U.S.",
+      "to": "US"
+     },
+     {
+      "from": "USA",
+      "to": "US"
+     },
+     {
+      "from": "India",
+      "to": "IN"
+     },
+     {
+      "from": "Bharat",
+      "to": "IN"
+     }
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "Country names mapped to ISO alpha‑2 codes",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Fecha de alta",
+    "formats": [
+     "%Y-%m-%d"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "ISO‑8601 dates in column; header indicates signup date",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Importe",
+    "decimal": ".",
+    "thousands": ","
+   },
+   "confidence": "high",
+   "evidence": "Currency values with €/$ signs, commas as thousands and period as decimal",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 2942,
+ "output_tokens": 2234,
+ "milliseconds": 4407,
+ "cost_usd": "0.002557"
+}

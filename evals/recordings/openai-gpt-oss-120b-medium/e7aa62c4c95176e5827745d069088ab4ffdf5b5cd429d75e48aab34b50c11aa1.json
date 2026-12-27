@@ -1,0 +1,138 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Primary Email"
+   },
+   "confidence": "high",
+   "evidence": "Column Primary Email has email_share 1.0 and sample values are valid email addresses",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Contact Name",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "Contact Name values are in \"Last, First\" format (e.g., \"Morgan, Clifford\")",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Contact Name",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "Contact Name values are in \"Last, First\" format (e.g., \"Morgan, Clifford\")",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Direct Line",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "high",
+   "evidence": "Direct Line column has phone_share 1.0 with international formats (+44, +1) suitable for E.164 parsing",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Organization"
+   },
+   "confidence": "high",
+   "evidence": "Organization column contains company names; matches target description",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Job Title"
+   },
+   "confidence": "high",
+   "evidence": "Job Title column contains role titles matching target",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "Customer Type",
+    "pairs": [
+     {
+      "from": "Qualified",
+      "to": "qualified"
+     },
+     {
+      "from": "Customer",
+      "to": "customer"
+     },
+     {
+      "from": "Lead",
+      "to": "lead"
+     },
+     {
+      "from": "Churned",
+      "to": "churned"
+     }
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Customer Type column values exactly correspond to allowed lifecycle stages (case difference only)",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "copy",
+    "source": "Location"
+   },
+   "confidence": "high",
+   "evidence": "Location column values are ISO 3166-1 alpha-2 codes (GB, US, FR)",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Registered",
+    "formats": [
+     "%Y-%m-%d"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Registered column dates are in ISO format YYYY-MM-DD as shown in samples and date_shares",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Deal Value",
+    "decimal": ".",
+    "thousands": ","
+   },
+   "confidence": "high",
+   "evidence": "Deal Value column contains euro amounts with \"€\" sign, commas as thousands separators and period as decimal separator",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 4251,
+ "output_tokens": 1489,
+ "milliseconds": 2426,
+ "cost_usd": "0.00246002"
+}

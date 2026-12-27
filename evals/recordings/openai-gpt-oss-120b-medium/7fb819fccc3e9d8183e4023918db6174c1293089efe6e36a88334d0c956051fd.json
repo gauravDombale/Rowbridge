@@ -1,0 +1,120 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Correo electrónico"
+   },
+   "confidence": "high",
+   "evidence": "Column contains email addresses (email_share = 1.0) and matches the required lowercase, valid syntax format.",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "copy",
+    "source": "Nombre"
+   },
+   "confidence": "high",
+   "evidence": "Column holds given names (samples: Christian, Patricia, James…) and matches the first‑name requirement.",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "copy",
+    "source": "Apellido"
+   },
+   "confidence": "high",
+   "evidence": "Column holds family names (samples: Stone, Jenkins, Mullins…) and matches the last‑name requirement.",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Teléfono",
+    "default_region": null,
+    "region_source": "country"
+   },
+   "confidence": "medium",
+   "evidence": "Phone column contains mixed US/UK formats; a separate country column provides region info, allowing reliable parsing to E.164.",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No column appears to contain company names; column values are job titles, personal names, or IDs.",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Cargo"
+   },
+   "confidence": "high",
+   "evidence": "Column lists job titles (e.g., Senior Finance, Chief Sales) matching the required field.",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No column provides lifecycle stage values such as lead, qualified, customer, churned.",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "copy",
+    "source": "País"
+   },
+   "confidence": "high",
+   "evidence": "Column contains ISO 3166‑1 alpha‑2 country codes (GB, US, ES).",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Fecha de alta",
+    "formats": [
+     "%Y-%m-%d",
+     "%d/%m/%Y",
+     "%m/%d/%Y"
+    ]
+   },
+   "confidence": "low",
+   "evidence": "Date samples include both ISO (YYYY‑MM‑DD) and DMY/M/DY formats; date order is ambiguous.",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Importe",
+    "decimal": ".",
+    "thousands": ","
+   },
+   "confidence": "high",
+   "evidence": "Column holds monetary amounts with commas as thousands separators and two decimal places (e.g., \"230,502.50\").",
+   "alternatives": [
+    "Record ID"
+   ]
+  }
+ ],
+ "input_tokens": 3705,
+ "output_tokens": 1952,
+ "milliseconds": 3025,
+ "cost_usd": "0.00260857"
+}

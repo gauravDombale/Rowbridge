@@ -1,0 +1,119 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Correo electrónico"
+   },
+   "confidence": "high",
+   "evidence": "Header matches and column has 100% email share",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "copy",
+    "source": "Nombre"
+   },
+   "confidence": "high",
+   "evidence": "Column name and samples are first‑name strings",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "copy",
+    "source": "Apellido"
+   },
+   "confidence": "high",
+   "evidence": "Column name and samples are surnames",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Teléfono",
+    "default_region": null,
+    "region_source": "country"
+   },
+   "confidence": "medium",
+   "evidence": "Phone column contains international numbers; region derived from País column",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Empresa_2"
+   },
+   "confidence": "high",
+   "evidence": "Column contains full company names",
+   "alternatives": [
+    "Empresa"
+   ]
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Cargo"
+   },
+   "confidence": "high",
+   "evidence": "Column values are job titles",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No column matches the required set of lifecycle values",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "copy",
+    "source": "País"
+   },
+   "confidence": "high",
+   "evidence": "Column contains ISO 3166‑1 alpha‑2 country codes",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Fecha de alta",
+    "formats": [
+     "%Y-%m-%d"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "All samples follow YYYY‑MM‑DD format",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Importe",
+    "decimal": ".",
+    "thousands": ","
+   },
+   "confidence": "high",
+   "evidence": "Values have £ sign, commas as thousands separator and period as decimal",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 2906,
+ "output_tokens": 1454,
+ "milliseconds": 2126,
+ "cost_usd": "0.00199132"
+}

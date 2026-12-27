@@ -1,0 +1,140 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "eml"
+   },
+   "confidence": "high",
+   "evidence": "Column 'eml' contains valid email addresses.",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "cust_nm",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "Column 'cust_nm' values are 'Last, First' format; splitting yields first name.",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "cust_nm",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "Column 'cust_nm' values are 'Last, First' format; splitting yields last name.",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "ph",
+    "default_region": "GB",
+    "region_source": null
+   },
+   "confidence": "medium",
+   "evidence": "Column 'ph' has UK local numbers (020); region inferred as GB but not explicit.",
+   "alternatives": [
+    "ph_2"
+   ]
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "co"
+   },
+   "confidence": "high",
+   "evidence": "Column 'co' contains company names.",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "jt"
+   },
+   "confidence": "high",
+   "evidence": "Column 'jt' contains job titles.",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "stg",
+    "pairs": [
+     {
+      "from": "Churned",
+      "to": "churned"
+     },
+     {
+      "from": "Lead",
+      "to": "lead"
+     },
+     {
+      "from": "Qualified",
+      "to": "qualified"
+     },
+     {
+      "from": "Customer",
+      "to": "customer"
+     }
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Column 'stg' contains the four expected lifecycle stages; mapping to lowercase matches target.",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No source column provides country information.",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "reg_dt",
+    "formats": [
+     "%d %B %Y",
+     "%d %b %Y"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Column 'reg_dt' dates match formats '14 Dec 2023' and '14 December 2023'.",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "amt",
+    "decimal": ",",
+    "thousands": "."
+   },
+   "confidence": "high",
+   "evidence": "Column 'amt' uses comma as decimal separator and period as thousands separator.",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 2809,
+ "output_tokens": 2330,
+ "milliseconds": 3301,
+ "cost_usd": "0.00258127"
+}

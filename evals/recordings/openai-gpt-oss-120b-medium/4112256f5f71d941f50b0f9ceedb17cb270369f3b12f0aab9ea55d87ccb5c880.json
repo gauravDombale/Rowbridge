@@ -1,0 +1,123 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Contact Email"
+   },
+   "confidence": "high",
+   "evidence": "email_share=1.0 in Contact Email column",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_part",
+    "source": "Full Name",
+    "separator": ", ",
+    "index": 1
+   },
+   "confidence": "high",
+   "evidence": "Full Name samples are \"Last, First\" format",
+   "alternatives": [
+    "Owner"
+   ]
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_part",
+    "source": "Full Name",
+    "separator": ", ",
+    "index": 0
+   },
+   "confidence": "high",
+   "evidence": "Full Name samples are \"Last, First\" format",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Mobile",
+    "default_region": null,
+    "region_source": "country"
+   },
+   "confidence": "medium",
+   "evidence": "Mobile column contains international numbers with leading +; Location column can provide country code",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Organization"
+   },
+   "confidence": "high",
+   "evidence": "Organization column contains company names",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Job Title"
+   },
+   "confidence": "high",
+   "evidence": "Job Title column contains job titles",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "Pipeline Stage values (Won, Prospect, etc.) do not match expected set (lead, qualified, customer, churned)",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "Location column mixes full country names and codes; cannot reliably map to ISO alpha‑2 without additional logic",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Registered",
+    "formats": [
+     "%d %b %Y",
+     "%d %B %Y"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Registered column date_shares show formats %d %b %Y and %d %B %Y",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Annual Spend",
+    "decimal": ".",
+    "thousands": ","
+   },
+   "confidence": "medium",
+   "evidence": "Annual Spend samples include \"$\" and commas; parse_number can extract numeric value after stripping currency symbol",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 3485,
+ "output_tokens": 1845,
+ "milliseconds": 3336,
+ "cost_usd": "0.00246"
+}

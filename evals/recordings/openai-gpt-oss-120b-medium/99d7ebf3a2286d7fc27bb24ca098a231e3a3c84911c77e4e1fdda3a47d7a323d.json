@@ -1,0 +1,153 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "E-Mail-Adresse"
+   },
+   "confidence": "high",
+   "evidence": "email_share 1.0, column contains valid email addresses",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Ansprechpartner",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "samples are full names with first and last parts",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Ansprechpartner",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "samples are full names with first and last parts",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Telefon",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "medium",
+   "evidence": "phone_share 1.0 but country cannot be inferred from data",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "no source column matches company information",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Funktion"
+   },
+   "confidence": "high",
+   "evidence": "distinct values are job titles",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "Status",
+    "pairs": [
+     {
+      "from": "New",
+      "to": "lead"
+     },
+     {
+      "from": "Prospect",
+      "to": "lead"
+     },
+     {
+      "from": "SQL",
+      "to": "lead"
+     },
+     {
+      "from": "In negotiation",
+      "to": "qualified"
+     },
+     {
+      "from": "Active customer",
+      "to": "customer"
+     },
+     {
+      "from": "Client",
+      "to": "customer"
+     },
+     {
+      "from": "Cancelled",
+      "to": "churned"
+     },
+     {
+      "from": "Former client",
+      "to": "churned"
+     }
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "status values mapped to lifecycle stages based on business meaning",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "no source column provides country information",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Angelegt am",
+    "formats": [
+     "%d %B %Y",
+     "%d %b %Y"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "date_shares indicate formats day month year with full or abbreviated month",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Vertragswert",
+    "decimal": ".",
+    "thousands": ","
+   },
+   "confidence": "high",
+   "evidence": "currency signs present and number_share 1.0, format uses commas as thousands separator",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 4161,
+ "output_tokens": 1835,
+ "milliseconds": 2883,
+ "cost_usd": "0.00267598"
+}

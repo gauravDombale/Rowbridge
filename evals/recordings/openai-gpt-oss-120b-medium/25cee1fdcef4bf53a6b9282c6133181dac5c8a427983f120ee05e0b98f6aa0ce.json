@@ -1,0 +1,140 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "eml"
+   },
+   "confidence": "high",
+   "evidence": "Column 'eml' has email_share 1.0 and sample values are valid email addresses.",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "copy",
+    "source": "fname"
+   },
+   "confidence": "high",
+   "evidence": "Column 'fname' contains typical first‑name values (e.g., \"Molly\").",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "copy",
+    "source": "l_name"
+   },
+   "confidence": "high",
+   "evidence": "Column 'l_name' contains typical last‑name values (e.g., \"Macdonald\").",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "ph",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "medium",
+   "evidence": "Column 'ph' has phone_share 1.0; samples are international numbers with various separators.",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "co_2"
+   },
+   "confidence": "high",
+   "evidence": "Column 'co_2' contains company names (e.g., \"Leach PLC\").",
+   "alternatives": [
+    "co"
+   ]
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "pos"
+   },
+   "confidence": "high",
+   "evidence": "Column 'pos' holds job titles/positions (e.g., \"Junior Data\").",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "stg",
+    "pairs": [
+     {
+      "from": "Customer",
+      "to": "customer"
+     },
+     {
+      "from": "Churned",
+      "to": "churned"
+     },
+     {
+      "from": "Lead",
+      "to": "lead"
+     },
+     {
+      "from": "Qualified",
+      "to": "qualified"
+     }
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Column 'stg' matches the required set after lower‑casing.",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "copy",
+    "source": "ctry"
+   },
+   "confidence": "high",
+   "evidence": "Column 'ctry' contains ISO 3166‑1 alpha‑2 codes (GB, US, DE).",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "crt_dt",
+    "formats": [
+     "%Y-%m-%d",
+     "%d/%m/%Y",
+     "%m/%d/%Y"
+    ]
+   },
+   "confidence": "low",
+   "evidence": "Column 'crt_dt' shows ambiguous date order; multiple formats observed.",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "amt",
+    "decimal": ",",
+    "thousands": "."
+   },
+   "confidence": "medium",
+   "evidence": "Column 'amt' contains monetary values with European formatting (e.g., \"85.282,95 €\").",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 4166,
+ "output_tokens": 1722,
+ "milliseconds": 2828,
+ "cost_usd": "0.0025974"
+}

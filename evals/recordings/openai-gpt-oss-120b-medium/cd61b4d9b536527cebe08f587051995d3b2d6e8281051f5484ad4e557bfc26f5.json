@@ -1,0 +1,141 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "e-mail addr"
+   },
+   "confidence": "medium",
+   "evidence": "Email column contains mixed‑case addresses; copy preserves value but lower‑casing is required by target spec",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "cust_nm",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "Samples are in \"Last, First\" order, allowing reliable extraction of first name",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "cust_nm",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "Samples are in \"Last, First\" order, allowing reliable extraction of last name",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "tel_no",
+    "default_region": null,
+    "region_source": "country"
+   },
+   "confidence": "medium",
+   "evidence": "Phone numbers include international prefixes; country column can provide region, but exact region mapping is not guaranteed",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "co"
+   },
+   "confidence": "high",
+   "evidence": "Company names match target format directly",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "jt"
+   },
+   "confidence": "high",
+   "evidence": "Job titles are plain text matching target expectations",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "lc_stage",
+    "pairs": [
+     {
+      "from": "Lead",
+      "to": "lead"
+     },
+     {
+      "from": "Qualified",
+      "to": "qualified"
+     },
+     {
+      "from": "Customer",
+      "to": "customer"
+     },
+     {
+      "from": "Churned",
+      "to": "churned"
+     }
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Source values are the exact set required, differing only by capitalisation",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "copy",
+    "source": "ctry"
+   },
+   "confidence": "high",
+   "evidence": "Country codes already in ISO‑3166‑1 alpha‑2 format",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "reg_dt",
+    "formats": [
+     "%Y-%m-%d",
+     "%b %d, %Y",
+     "%d/%m/%Y",
+     "%m/%d/%Y"
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "Column contains multiple date representations; listed formats cover observed samples",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "acv",
+    "decimal": ",",
+    "thousands": "."
+   },
+   "confidence": "medium",
+   "evidence": "Values use period as thousands separator and comma for decimals (e.g., \"33.588,00\")",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 3276,
+ "output_tokens": 1812,
+ "milliseconds": 3029,
+ "cost_usd": "0.0023676"
+}

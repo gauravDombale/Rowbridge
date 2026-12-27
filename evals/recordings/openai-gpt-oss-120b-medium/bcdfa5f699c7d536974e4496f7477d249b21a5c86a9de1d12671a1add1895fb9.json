@@ -1,0 +1,141 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Correo electrónico"
+   },
+   "confidence": "high",
+   "evidence": "All values are valid email addresses (email_share=1.0)",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Nombre completo",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "Full name formatted as \"Lastname, Firstname\"; splitting yields first name",
+   "alternatives": [
+    "Owner"
+   ]
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Nombre completo",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "Full name formatted as \"Lastname, Firstname\"; splitting yields last name",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Teléfono",
+    "default_region": null,
+    "region_source": "country"
+   },
+   "confidence": "medium",
+   "evidence": "Phone numbers include international prefixes; country column can provide region",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Empresa"
+   },
+   "confidence": "high",
+   "evidence": "Company names present, no transformation needed",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Cargo"
+   },
+   "confidence": "high",
+   "evidence": "Job titles are plain text",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "Estado",
+    "pairs": [
+     {
+      "from": "Churned",
+      "to": "churned"
+     },
+     {
+      "from": "Qualified",
+      "to": "qualified"
+     },
+     {
+      "from": "Customer",
+      "to": "customer"
+     },
+     {
+      "from": "Lead",
+      "to": "lead"
+     }
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Values match allowed stages, only case differs",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "copy",
+    "source": "País"
+   },
+   "confidence": "high",
+   "evidence": "ISO alpha‑2 country codes present",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Fecha de alta",
+    "formats": [
+     "%Y-%m-%d",
+     "%d/%m/%Y"
+    ]
+   },
+   "confidence": "low",
+   "evidence": "Date column contains mixed formats; date_order ambiguous",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Importe",
+    "decimal": ",",
+    "thousands": "."
+   },
+   "confidence": "high",
+   "evidence": "Numbers use ',' as decimal and '.' as thousands separator",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 5371,
+ "output_tokens": 2038,
+ "milliseconds": 3317,
+ "cost_usd": "0.00321941"
+}

@@ -1,0 +1,142 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Contact Details"
+   },
+   "confidence": "high",
+   "evidence": "Column name and sample values are valid email addresses.",
+   "alternatives": [
+    "Contact Details"
+   ]
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "nm",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "Column contains full names; splitting yields first name.",
+   "alternatives": [
+    "Owner"
+   ]
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "nm",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "Column contains full names; splitting yields last name.",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "ph",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "high",
+   "evidence": "All values contain international prefixes (+1, +44) and phone_share is 1.0.",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "org"
+   },
+   "confidence": "high",
+   "evidence": "Column name and sample values are company names.",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "pos"
+   },
+   "confidence": "high",
+   "evidence": "Column contains job titles.",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "stg",
+    "pairs": [
+     {
+      "from": "Qualified",
+      "to": "qualified"
+     },
+     {
+      "from": "Customer",
+      "to": "customer"
+     },
+     {
+      "from": "Churned",
+      "to": "churned"
+     },
+     {
+      "from": "Lead",
+      "to": "lead"
+     }
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Column values match the allowed lifecycle stages, only case differs.",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No column provides ISO 3166‑1 alpha‑2 country codes.",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "reg_dt",
+    "formats": [
+     "%d %b %Y",
+     "%d %B %Y"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Date column uses day‑month‑year formats as shown by date_shares.",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "amt",
+    "decimal": ",",
+    "thousands": "."
+   },
+   "confidence": "high",
+   "evidence": "Values use dot as thousands separator and comma as decimal separator.",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 4388,
+ "output_tokens": 1299,
+ "milliseconds": 2211,
+ "cost_usd": "0.00237033"
+}
