@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+  --page: #f4f6f5;
+  --panel: #ffffff;
+  --ink: #14211c;
+  --soft: #4d5b55;
+  --line: #d3dbd7;
+  --accent: #0a6350;
+  --on-accent: #ffffff;
+  --tint: #e2efea;
+  --before: #8f3f0b;
+  --alarm: #a8221d;
+  --alarm-tint: #fbeae8;
+  --note: #6b4a00;
+  --note-tint: #fbf1d9;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0f1614;
+    --panel: #18211e;
+    --ink: #e8efec;
+    --soft: #a5b4ad;
+    --line: #33403b;
+    --accent: #6fd3ba;
+    --on-accent: #08241d;
+    --tint: #1d3a32;
+    --before: #f0a878;
+    --alarm: #ff9d94;
+    --alarm-tint: #3c1c1a;
+    --note: #f0cd7c;
+    --note-tint: #352a10;
+  }
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-tint: var(--tint);
+  --color-before: var(--before);
+  --color-alarm: var(--alarm);
+  --color-alarm-tint: var(--alarm-tint);
+  --color-note: var(--note);
+  --color-note-tint: var(--note-tint);
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+@layer components {
+  .button {
+    @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-md bg-accent px-4 font-medium text-on-accent disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .button-quiet {
+    @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-md border border-line bg-panel px-4 font-medium text-ink hover:border-accent disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .field {
+    @apply min-h-11 w-full rounded-md border border-soft bg-panel px-3 text-ink;
+  }
+
+  .panel {
+    @apply rounded-lg border border-line bg-panel;
+  }
+}
