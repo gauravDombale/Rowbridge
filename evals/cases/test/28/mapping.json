@@ -1,0 +1,30 @@
+{
+ "email": [
+  "Business Email"
+ ],
+ "first_name": [
+  "Forename"
+ ],
+ "last_name": [
+  "Family Name"
+ ],
+ "phone": [
+  "Best Way To Call"
+ ],
+ "company": [
+  "Institution"
+ ],
+ "job_title": [
+  "Role"
+ ],
+ "lifecycle_stage": [
+  "Relationship"
+ ],
+ "country": [],
+ "signup_date": [
+  "Onboarded"
+ ],
+ "contract_value": [
+  "Yearly Fee"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "email": [
+  "Write To"
+ ],
+ "first_name": [
+  "Representative"
+ ],
+ "last_name": [
+  "Representative"
+ ],
+ "phone": [
+  "Cell"
+ ],
+ "company": [
+  "Business"
+ ],
+ "job_title": [
+  "Occupation"
+ ],
+ "lifecycle_stage": [
+  "Standing"
+ ],
+ "country": [
+  "Based In"
+ ],
+ "signup_date": [
+  "First Seen"
+ ],
+ "contract_value": [
+  "Total Booked"
+ ]
+}

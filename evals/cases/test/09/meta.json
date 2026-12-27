@@ -1,0 +1,15 @@
+{
+ "seed": 5008,
+ "damages": [
+  "ambiguous_dates",
+  "blank_tokens",
+  "foreign_headers",
+  "mixed_currencies",
+  "phones_without_codes",
+  "repeated_headers"
+ ],
+ "ambiguous": {
+  "signup_date": "day_first",
+  "contract_value": "plain"
+ }
+}

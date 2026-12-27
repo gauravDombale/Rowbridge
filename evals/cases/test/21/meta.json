@@ -1,0 +1,12 @@
+{
+ "seed": 5020,
+ "damages": [
+  "foreign_headers",
+  "joined_names",
+  "misleading_headers",
+  "odd_encoding",
+  "phones_without_codes",
+  "title_rows"
+ ],
+ "ambiguous": {}
+}

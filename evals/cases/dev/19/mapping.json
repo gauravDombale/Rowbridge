@@ -1,0 +1,32 @@
+{
+ "email": [
+  "Primary Email"
+ ],
+ "first_name": [
+  "Contact Name"
+ ],
+ "last_name": [
+  "Contact Name"
+ ],
+ "phone": [
+  "Direct Line"
+ ],
+ "company": [
+  "Organization"
+ ],
+ "job_title": [
+  "Job Title"
+ ],
+ "lifecycle_stage": [
+  "Customer Type"
+ ],
+ "country": [
+  "Location"
+ ],
+ "signup_date": [
+  "Registered"
+ ],
+ "contract_value": [
+  "Deal Value"
+ ]
+}

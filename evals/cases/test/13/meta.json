@@ -1,0 +1,12 @@
+{
+ "seed": 5012,
+ "damages": [
+  "blank_tokens",
+  "joined_names",
+  "planted_instructions",
+  "renamed_headers",
+  "repeated_headers",
+  "value_synonyms"
+ ],
+ "ambiguous": {}
+}

@@ -1,0 +1,71 @@
+eml,amt,co,ctry,Last Contacted,l_name,Record ID,ph,Owner,co,crt_dt,stg,fname,pos
+molly.macdonald0@example.org,"85.282,95 €",B2B,GB,2026-11-02,Macdonald,100000,+44 20 7946 0756,Sam,Leach PLC,10/01/2024,Customer,Molly,Junior Data
+karen.watts1@example.net,"31.572,50 €",B2C,GB,2026-10-08,Watts,100007,+44 20 7946 0151,Sam,"Noble, Williams and Page",04/06/2025,Churned,Karen,Lead Sales
+sandra.peters17@example.com,"121.773,50 €",B2C,US,2026-10-25,Peters,100014,+1 202-555-0103,Alex,"Lopez, Salinas and Reed",2021-10-01,Lead,Sandra,Head of Operations
+Leon.Benson2@Example.Net,"75.690,95 €",B2C,GB,2026-11-30,Benson,100021,+44 20 7946 0184,Sam,"Slater, Russell and Thomas",2021-04-03,Customer,Leon,Senior Finance
+carol.harding3@example.org,"239.658,50 $",B2C,GB,2026-10-28,Harding,100028,+44 20 7946 0533,Kim,Hall-Finch,2026-08-06,Churned,Carol,Chief Finance
+Dariusz.Weller4@Example.Org,"131.002,50 €",B2C,DE,2026-10-28,Weller,100035,,Kim,Trupp Schenk e.G.,2026-02-06,Churned,Dariusz,Head of Finance
+malcolm.rowe5@example.net,"67.953,00 $",B2C,GB,2026-11-03,Rowe,100042,+44 20 7946 0296,Kim,Ross-Atkins,2026-01-11,Customer,Malcolm,Head of Operations
+Michelle.Callahan6@Example.Com,"139.800,00 $",B2C,US,2026-11-18,Callahan,100049,+1 202.555.0170,Kim,Wolf-Figueroa,08/07/2026,Churned,Michelle,Lead Operations
+alison.whitehead7@example.net,"181.049,00 $",Partner,GB,2026-11-05,Whitehead,100056,+44 20 7946 0341,Alex,Ellis-Walker,2020-03-01,Customer,Alison,Head of Sales
+joan.rogers8@example.org,"194.568,00 $",Partner,GB,2026-10-30,Rogers,100063,+44 20 7946 0696,Kim,Thomas-Brown,2019-10-04,Customer,Joan,Head of Sales
+marion.richards9@example.org,"244.533,95 $",B2B,GB,2026-10-09,Richards,100070,+44 20 7946 0477,Kim,King PLC,2024-05-03,Churned,Marion,Junior Finance
+philipp.junken10@example.net,"26.515,50 $",Partner,DE,2026-11-26,Junken,100077,,Alex,Hendriks Zimmer AG,2026-07-06,Qualified,Philipp,Senior Finance
+marie.hayward11@example.net,"178.895,50 $",B2B,GB,2026-10-26,Hayward,100084,+44 20 7946 0199,Alex,"Taylor, Singh and Thorpe",01/08/2023,Qualified,Marie,Senior Sales
+john.kaur12@example.com,"102.242,50 $",B2C,GB,2026-10-22,Kaur,100091,+44 20 7946 0229,Sam,Jones LLC,2018-11-05,Lead,John,Junior Sales
+carmen.stevens13@example.org,"188.887,50 $",Partner,US,2026-10-03,Stevens,100098,+1 (202) 555-0189,Sam,Beard-Barker,2020-10-01,Churned,Carmen,Senior Product
+Dorothy.Morley14@Example.Org,"62.421,00 $",Partner,GB,2026-11-06,Morley,100105,+44 20 7946 0695,Alex,"Steele, Newman and Harris",2025-05-05,Customer,Dorothy,Head of Finance
+amanda.walters15@example.com,"181.746,50 $",B2B,US,2026-11-27,Walters,100112,+1 202-555-0195,Alex,Lee LLC,2019-03-06,Churned,Amanda,Head of Operations
+knud.klemt45@example.org,"76.536,95 $",B2C,DE,2026-11-30,Klemt,100119,,Sam,Freudenberger Johann GmbH,02/08/2024,Customer,Knud,Senior Data
+theda.zimmer16@example.net,"125.117,50 €",Partner,DE,2026-10-21,Zimmer,100126,,Kim,Schmidt AG & Co. OHG,2021-02-06,Lead,Theda,Chief Product
+Sandra.Peters17@Example.Com,"121.773,50 $",B2B,US,2026-10-05,Peters,100133,+1 202-555-0103,Kim,"Lopez, Salinas and Reed",01/10/2021,Lead,Sandra,Lead Operations
+molly.macdonald0@example.org,"85.282,95 $",Partner,GB,2026-10-03,Macdonald,100140,+44 20 7946 0756,Kim,Leach PLC,10/01/2024,Customer,Molly,Senior Product
+Roberto.Cox18@Example.Com,"108.673,00 $",Partner,US,2026-11-27,Cox,100147,+1 202.555.0100,Kim,Rios Ltd,2021-03-06,Qualified,Roberto,Head of Data
+Dean.Richards19@Example.Com,"194.579,95 €",Partner,GB,2026-11-24,Richards,100154,+44 20 7946 0590,Sam,Smith-Webb,2023-06-09,Customer,Dean,Junior Data
+hayley.graham20@example.net,"154.270,95 $",B2B,GB,2026-10-06,Graham,100161,+44 20 7946 0690,Alex,James Inc,2020-12-12,Lead,Hayley,Chief Finance
+betty.gonzalez21@example.org,"10.647,95 €",Partner,US,2026-10-21,Gonzalez,100168,+1 202.555.0138,Alex,Todd-Howard,04/03/2022,Churned,Betty,Lead Finance
+douglas.lane22@example.org,"211.589,50 $",Partner,GB,2026-11-03,Lane,100175,+44 20 7946 0025,Sam,Parker Group,2025-10-05,Customer,Douglas,Lead Data
+paulgerhard.riehl28@example.net,"19.545,95 $",Partner,DE,2026-11-02,Riehl,100182,,Alex,Rogge KG,2022-01-07,Customer,Paul-Gerhard,Chief Product
+ashley.howard23@example.com,"172.967,95 $",B2C,GB,2026-11-28,Howard,100189,+44 20 7946 0268,Alex,"Martin, O'Neill and Bibi",08/11/2020,Lead,Ashley,Senior Data
+kristen.vasquez24@example.com,"148.875,00 €",Partner,US,2026-11-30,Vasquez,100196,+1 202-555-0184,Sam,Scott-Martin,02/11/2022,Qualified,Kristen,Junior Product
+christine.barnett25@example.net,"226.891,95 $",Partner,US,2026-10-13,Barnett,100203,+1 202-555-0180,Kim,Reeves-Harris,2024-09-04,Churned,Christine,Junior Data
+emmerich.ruppersberger26@example.net,"55.409,95 $",Partner,DE,2026-10-06,Ruppersberger,100210,,Kim,Schmidt GmbH & Co. OHG,2024-05-09,Churned,Emmerich,Lead Data
+darren.henderson27@example.org,"195.885,00 $",Partner,GB,2026-11-10,Henderson,100217,+44 20 7946 0784,Kim,Parker-Smith,2025-10-03,Qualified,Darren,Head of Finance
+paulgerhard.riehl28@example.net,"19.545,95 €",B2C,DE,2026-11-14,Riehl,100224,,Kim,Rogge KG,2022-01-07,Customer,Paul-Gerhard,Senior Finance
+stephen.macdonald29@example.net,"103.682,00 €",Partner,GB,2026-11-22,Macdonald,100231,+44 20 7946 0530,Sam,Brown and Sons,07/08/2021,Lead,Stephen,Junior Data
+joshua.howe30@example.org,"30.966,00 €",B2C,US,2026-10-19,Howe,100238,+1 (202) 555-0156,Alex,"Duncan, Weaver and Larsen",2024-12-02,Customer,Joshua,Junior Data
+selma.huhn31@example.net,"85.542,00 €",B2B,DE,2026-11-17,Huhn,100245,,Alex,Franke,04/06/2021,Customer,Selma,Chief Sales
+selma.huhn31@example.net,"85.542,00 $",B2C,DE,2026-10-07,Huhn,100252,,Alex,Franke,04/06/2021,Customer,Selma,Chief Sales
+Tony.Steele32@Example.Net,"166.926,95 $",B2B,GB,2026-11-09,Steele,100259,+44 20 7946 0844,Alex,Evans and Sons,11/08/2026,Churned,Tony,Senior Data
+justina.ebert33@example.com,"224.219,50 $",B2B,DE,2026-11-11,Ebert,100266,,Sam,Davids,06/01/2020,Churned,Justina,Chief Finance
+patricia.carr34@example.org,"85.201,50 $",Partner,GB,2026-10-29,Carr,100273,+44 20 7946 0700,Sam,Brown-Joyce,10/03/2019,Qualified,Patricia,Lead Operations
+joseph.williams35@example.com,"119.158,50 €",B2B,US,2026-11-12,Williams,100280,+1 202-555-0174,Sam,"Simon, Nelson and Long",10/03/2020,Churned,Joseph,Head of Sales
+kevin.smith36@example.org,"131.139,00 $",B2B,US,2026-10-14,Smith,100287,+1 202-555-0152,Sam,Cook-Merritt,2021-10-02,Lead,Kevin,Lead Data
+andrej.stahr37@example.com,"49.278,00 $",B2C,DE,2026-11-05,Stahr,100294,,Alex,Weiß GbR,11/05/2022,Qualified,Andrej,Head of Sales
+nigel.nicholls38@example.com,"71.932,00 $",Partner,GB,2026-11-21,Nicholls,100301,+44 20 7946 0387,Sam,"Hayward, Fletcher and Barrett",2024-07-06,Qualified,Nigel,Chief Product
+suzanne.clark39@example.com,"205.623,00 €",B2B,GB,2026-11-25,Clark,100308,+44 20 7946 0970,Alex,Baker PLC,2023-05-05,Customer,Suzanne,Lead Operations
+annelise.tintzmann40@example.com,"84.190,95 €",B2C,DE,2026-10-15,Tintzmann,100315,,Alex,Mielcarek Freudenberger KGaA,2024-10-04,Qualified,Annelise,Lead Sales
+catherine.ramos41@example.net,"199.059,00 €",B2B,US,2026-10-17,Ramos,100322,+1 (202) 555-0177,Alex,Rogers-House,2019-05-05,Lead,Catherine,Lead Operations
+Tonya.Nelson42@Example.Net,"180.484,95 $",Partner,US,2026-10-12,Nelson,100329,+1 202.555.0106,Sam,Contreras Ltd,2026-06-01,Qualified,Tonya,Lead Product
+ralfpeter.wahner43@example.org,"205.006,00 $",B2B,DE,2026-11-16,Wähner,100336,,Kim,Binner GmbH & Co. KG,05/12/2022,Churned,Ralf-Peter,Chief Sales
+albert.price44@example.net,"120.957,00 $",Partner,GB,2026-10-23,Price,100343,+44 20 7946 0937,Kim,"Conway, Hunter and Payne",2020-07-05,Churned,Albert,Senior Data
+knud.klemt45@example.org,"76.536,95 $",B2C,DE,2026-10-23,Klemt,100350,,Sam,Freudenberger Johann GmbH,2024-08-02,Customer,Knud,Head of Data
+jenny.holt46@example.org,"104.522,50 $",B2B,DE,2026-10-19,Holt,100357,,Alex,Zänker Fröhlich GmbH,04/03/2023,Customer,Jenny,Junior Operations
+tracy.thompson47@example.net,"248.809,00 $",Partner,GB,2026-11-30,Thompson,100364,+44 20 7946 0308,Sam,Coleman-Moore,2025-05-02,Customer,Tracy,Chief Finance
+derek.green48@example.net,"140.233,95 $",B2C,US,2026-10-15,Green,100371,+1 (202) 555-0152,Kim,"Bradley, Herman and Young",04/05/2020,Qualified,Derek,Junior Product
+kimberly.harris49@example.com,"6.336,95 $",Partner,US,2026-11-28,Harris,100378,+1 202.555.0195,Sam,Morse Inc,2021-09-05,Churned,Kimberly,Chief Operations
+paula.sutton57@example.net,"128.481,95 €",B2C,GB,2026-11-20,Sutton,100385,+44 20 7946 0127,Sam,"Walton, Bennett and Harris",07/03/2024,Churned,Paula,Chief Operations
+paige.jones50@example.net,"217.281,95 €",Partner,GB,2026-11-15,Jones,100392,+44 20 7946 0505,Sam,"Walker, Brady and Morris",2022-03-02,Qualified,Paige,Chief Operations
+eleanor.hart51@example.com,"244.266,50 $",Partner,GB,2026-10-23,Hart,100399,+44 20 7946 0726,Sam,"Morley, Brown and Randall",2018-11-06,Qualified,Eleanor,Head of Operations
+david.ballard52@example.org,"1.584,95 $",B2B,US,2026-10-16,Ballard,100406,+1 202-555-0199,Alex,"Brown, Butler and Peterson",2023-01-07,Churned,David,Lead Product
+gunther.riehl53@example.org,"107.206,00 €",B2B,DE,2026-10-04,Riehl,100413,,Kim,Lübs AG,05/08/2022,Customer,Günther,Senior Data
+Carlos.Klemm54@Example.Org,"125.675,50 $",B2C,DE,2026-11-08,Klemm,100420,,Sam,Zahn Stiftung & Co. KG,09/05/2025,Customer,Carlos,Chief Operations
+eric.fischer55@example.net,"191.110,00 €",Partner,US,2026-11-26,Fischer,100427,+1 202-555-0123,Alex,Strong LLC,2023-05-11,Customer,Eric,Junior Data
+michael.barron56@example.com,"249.969,00 €",Partner,US,2026-11-25,Barron,100434,+1 (202) 555-0195,Sam,Sullivan LLC,2025-03-05,Churned,Michael,Lead Sales
+paula.sutton57@example.net,"128.481,95 $",B2B,GB,2026-11-29,Sutton,100441,+44 20 7946 0127,Alex,"Walton, Bennett and Harris",2024-03-07,Churned,Paula,Senior Finance
+pamela.winter58@example.net,"210.780,50 €",B2B,GB,2026-11-20,Winter,100448,+44 20 7946 0638,Alex,Smith Inc,2024-05-09,Lead,Pamela,Junior Product
+james.hunter59@example.org,"36.583,95 €",B2C,GB,2026-11-07,Hunter,100455,+44 20 7946 0011,Sam,Ward PLC,2023-04-05,Qualified,James,Senior Data
+siegmar.peukert60@example.net,"125.938,00 €",Partner,DE,2026-11-22,Peukert,100462,,Kim,Stey GmbH,2026-09-04,Customer,Siegmar,Lead Sales
+kim.cameron61@example.net,"248.324,50 €",B2C,GB,2026-10-25,Cameron,100469,+44 20 7946 0479,Alex,Morris-Francis,02/09/2025,Churned,Kim,Senior Operations
+christopher.lopez62@example.com,"120.155,50 $",B2C,US,2026-11-11,Lopez,100476,+1 202.555.0133,Alex,Rogers and Sons,07/01/2019,Lead,Christopher,Chief Operations
+cynthia.harrison63@example.org,"139.393,95 $",B2B,US,2026-11-01,Harrison,100483,+1 (202) 555-0103,Alex,Lane-Galloway,2026-04-01,Qualified,Cynthia,Lead Data

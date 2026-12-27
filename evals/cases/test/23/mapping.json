@@ -1,0 +1,30 @@
+{
+ "email": [
+  "em_addr"
+ ],
+ "first_name": [
+  "cntct"
+ ],
+ "last_name": [
+  "cntct"
+ ],
+ "phone": [
+  "Best Way To Call"
+ ],
+ "company": [
+  "acct"
+ ],
+ "job_title": [
+  "desig"
+ ],
+ "lifecycle_stage": [
+  "cust_st"
+ ],
+ "country": [],
+ "signup_date": [
+  "since_dt"
+ ],
+ "contract_value": [
+  "val"
+ ]
+}

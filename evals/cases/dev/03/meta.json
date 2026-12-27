@@ -1,0 +1,12 @@
+{
+ "seed": 1002,
+ "damages": [
+  "currency_signs",
+  "duplicates",
+  "foreign_headers",
+  "joined_names",
+  "mixed_dates",
+  "odd_encoding"
+ ],
+ "ambiguous": {}
+}

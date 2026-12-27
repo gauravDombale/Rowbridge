@@ -1,0 +1,56 @@
+lc_stage;acv;e-mail addr;org;cust_nm;tel_no;reg_dt;pos
+Churned;157.821,95 $;aaron.cooke0@example.net;Bailey LLC;Aaron Cooke;202.555.0188;2023-11-06;Junior Data
+Customer;195.806,95 $;francisco.williams1@example.com;Nguyen LLC;Francisco Williams;(202) 555-0101;2021-01-17;Chief Product
+Churned;28.178,95 $;denise.george2@example.net;Carpenter-Pierce;Denise George;202.555.0122;2025-04-01;Senior Operations
+Lead;158.516,95 $;rebecca.freeman3@example.net;Cain-Horn;Rebecca Freeman;(202) 555-0103;2019-10-19;Senior Product
+Customer;149.246,50 $;johnny.newman4@example.com;Rodgers-Dillon;Johnny Newman;(202) 555-0129;2023-09-14;Senior Operations
+Lead;178.225,50 $;ronald.norman5@example.com;Nguyen-George;Ronald Norman;202.555.0143;2020-12-05;Junior Finance
+Qualified;191.529,95 $;katelyn.anderson6@example.com;Garcia, Walsh and Reid;Katelyn Anderson;202-555-0147;2022-08-05;Junior Sales
+Lead;227.192,50 $;austin.weber7@example.com;Webb, Brandt and Vance;Austin Weber;202.555.0113;2023-10-04;Senior Data
+Customer;9.538,50 $;shannon.martinez8@example.com;James-Collins;Shannon Martinez;(202) 555-0112;2024-01-23;Lead Data
+Lead;185.402,50 $;lisa.choi9@example.com;Gillespie, Adams and Rodriguez;Lisa Choi;202-555-0123;2021-03-23;Senior Product
+Churned;207.950,50 $;evan.brown10@example.com;Bowen-Patterson;Evan Brown;202.555.0130;2026-08-11;Junior Finance
+Qualified;116.859,00 $;christopher.pacheco11@example.org;Mann-Mcclain;Christopher Pacheco;202-555-0163;2023-11-16;Junior Sales
+Qualified;166.049,50 $;john.norman12@example.com;Wilkerson Group;John Norman;202.555.0155;2019-10-22;Junior Sales
+Qualified;24.414,00 $;angela.chapman13@example.com;Smith Inc;Angela Chapman;202-555-0131;2020-03-04;Chief Product
+Churned;203.444,00 $;dorothy.adams14@example.net;Clark-Hess;Dorothy Adams;(202) 555-0139;2023-04-08;Senior Finance
+Churned;203.444,00 $;dorothy.adams14@example.net;Clark-Hess;Dorothy Adams;202.555.0139;2023-04-08;Chief Data
+Customer;224.485,95 $;willie.benson15@example.net;Tate-Henderson;Willie Benson;(202) 555-0162;2018-09-15;Lead Sales
+Customer;27.259,50 $;laura.patrick16@example.net;Carson, Reyes and Peterson;Laura Patrick;(202) 555-0161;2020-02-27;Senior Product
+Churned;194.430,50 $;carlos.king17@example.net;Allen-Coleman;Carlos King;202-555-0148;2022-10-19;Senior Sales
+Customer;119.681,50 $;heather.glover18@example.com;Little, Ray and Santos;Heather Glover;202-555-0138;2025-10-01;Lead Product
+Customer;22.225,50 $;janice.pearson19@example.net;Gilbert, Sanders and Jones;Janice Pearson;202.555.0194;2019-06-11;Junior Product
+Churned;187.799,95 $;kelly.lucas20@example.com;Valencia Inc;Kelly Lucas;(202) 555-0157;2019-06-25;Chief Sales
+Qualified;137.685,00 $;jimmy.tucker21@example.org;Huber-Cole;Jimmy Tucker;(202) 555-0151;2022-08-31;Chief Sales
+Churned;53.386,95 $;scott.edwards22@example.net;Santos, Benjamin and Nelson;Scott Edwards;202-555-0109;2020-11-22;Lead Finance
+Customer;49.575,95 $;Daniel.Stewart23@Example.Org;Watkins and Sons;Daniel Stewart;(202) 555-0196;2019-09-27;Chief Data
+Churned;112.114,50 $;jeffrey.hughes24@example.com;Myers LLC;Jeffrey Hughes;(202) 555-0128;2025-05-14;Chief Operations
+Qualified;161.053,50 $;kevin.daniels25@example.net;Torres Ltd;Kevin Daniels;202-555-0110;2019-07-21;Junior Product
+Lead;157.932,00 $;julie.patton26@example.com;Powell Group;Julie Patton;(202) 555-0107;2018-09-24;Chief Data
+Qualified;49.710,50 $;janet.james27@example.com;Watts and Sons;Janet James;(202) 555-0190;2020-02-05;Chief Product
+Churned;187.799,95 $;kelly.lucas20@example.com;Valencia Inc;Kelly Lucas;(202) 555-0157;2019-06-25;Senior Data
+Qualified;79.995,00 $;david.stuart28@example.org;Hill-Logan;David Stuart;202.555.0172;2020-07-26;Lead Sales
+Qualified;234.106,50 $;teresa.shea29@example.net;Kelly Ltd;Teresa Shea;(202) 555-0179;2024-03-22;Chief Product
+Customer;143.436,95 $;zachary.farley30@example.net;Wilson, Kelley and Schneider;Zachary Farley;(202) 555-0168;2022-08-15;Junior Finance
+Customer;95.912,00 $;matthew.hernandez31@example.com;Jensen, Martinez and Alvarado;Matthew Hernandez;202.555.0158;2020-02-12;Chief Finance
+Lead;86.622,50 $;alicia.vasquez32@example.org;Werner-Morgan;Alicia Vasquez;(202) 555-0164;2026-04-11;Chief Data
+Churned;187.799,95 $;kelly.lucas20@example.com;Valencia Inc;Kelly Lucas;202-555-0157;2019-06-25;Senior Finance
+Customer;29.523,50 $;mary.wang33@example.com;Morris Ltd;Mary Wang;(202) 555-0102;2024-02-28;Lead Finance
+Lead;50.198,95 $;christopher.kim34@example.com;Bell-Strickland;Christopher Kim;202-555-0177;2023-11-13;Senior Product
+Lead;10.288,00 $;gavin.ortega35@example.com;Hill-Jones;Gavin Ortega;202.555.0191;2019-12-31;Head of Product
+Customer;64.192,00 $;daryl.vasquez45@example.net;Morgan-Martin;Daryl Vasquez;202-555-0128;2022-01-25;Junior Finance
+Lead;230.723,95 $;henry.wiley36@example.net;Scott, Miller and Carrillo;Henry Wiley;(202) 555-0150;2020-05-28;Lead Operations
+Lead;68.048,50 $;martin.raymond37@example.net;Ward-Sheppard;Martin Raymond;202-555-0152;2026-03-31;Head of Sales
+Qualified;166.049,50 $;john.norman12@example.com;Wilkerson Group;John Norman;(202) 555-0155;2019-10-22;Head of Sales
+Lead;125.952,00 $;rebecca.flores38@example.org;Taylor, Deleon and Clark;Rebecca Flores;202.555.0132;2026-06-18;Senior Finance
+Churned;236.489,00 $;james.morales39@example.com;Pruitt, Cox and Jackson;James Morales;202-555-0170;2021-01-28;Lead Product
+Lead;4.443,00 $;chad.lambert40@example.com;Calderon-Goodman;Chad Lambert;202.555.0145;2021-05-05;Junior Product
+Customer;195.806,95 $;francisco.williams1@example.com;Nguyen LLC;Francisco Williams;202-555-0101;2021-01-17;Lead Product
+Customer;138.362,00 $;donna.reeves41@example.org;Rhodes-Perkins;Donna Reeves;(202) 555-0130;2025-10-09;Junior Finance
+Customer;91.877,00 $;Alexander.Rodriguez42@Example.Net;Williams, Rosario and Armstrong;Alexander Rodriguez;202-555-0102;2025-01-06;Chief Product
+Qualified;30.113,00 $;robert.ruiz43@example.org;English-Hall;Robert Ruiz;(202) 555-0121;2019-05-31;Head of Finance
+Churned;33.981,95 $;karen.joyce44@example.com;Spencer LLC;Karen Joyce;202.555.0163;2025-05-20;Head of Sales
+Customer;64.192,00 $;daryl.vasquez45@example.net;Morgan-Martin;Daryl Vasquez;202.555.0128;2022-01-25;Lead Product
+Qualified;68.344,95 $;wendy.pope46@example.com;Jenkins, Conrad and Bryant;Wendy Pope;202-555-0126;2020-08-10;Lead Operations
+Customer;128.423,50 $;derek.mejia47@example.com;Washington PLC;Derek Mejia;(202) 555-0167;2020-01-30;Senior Operations
+Qualified;41.964,00 $;Madison.Pacheco48@Example.Com;Fuller, Gonzalez and Adams;Madison Pacheco;(202) 555-0154;2022-07-28;Junior Finance

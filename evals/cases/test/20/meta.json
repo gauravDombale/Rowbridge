@@ -1,0 +1,12 @@
+{
+ "seed": 5019,
+ "damages": [
+  "abbreviated_headers",
+  "european_numbers",
+  "odd_delimiter",
+  "repeated_headers",
+  "title_rows",
+  "value_synonyms"
+ ],
+ "ambiguous": {}
+}

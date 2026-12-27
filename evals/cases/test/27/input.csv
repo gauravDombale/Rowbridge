@@ -1,0 +1,73 @@
+﻿Statut|Montant du contrat|Poste|Date d'inscription|Société|Courriel|Numéro de téléphone|Nom de famille|Prénom
+Lead|€196,851.95|Junior Data|2022-10-05|None|gareth.gregory0@example.com|020 7946 0751|Gregory|Gareth
+ |€201,625.95|Senior Operations|-|Douglas, Ashton and Nicholls|jacqueline.harrison1@example.org|020 7946 0785|Harrison|Jacqueline
+Customer|€15,386.00|Senior Product|07/05/2019|Johnson-Clayton|janice.chambers2@example.net|020 7946 0418|Chambers|Janice
+Lead|€59,583.95|Head of Data|2019-06-06|Roberts-Gilbert|maria.howard3@example.org|020 7946 0303|Howard|Maria
+Lead|€100,579.50|Chief Data|2021-08-06|Gibbons PLC|lewis.glover4@example.org|NA|Glover|Lewis
+Customer|€194,662.95|Senior Finance|10/01/2022|Cook LLC|lauren.lee5@example.org||Lee|Lauren
+Churned|€37,615.00|Junior Finance|2022-06-04|Butcher PLC|glenn.jones6@example.net|020 7946 0217|Jones|Glenn
+Qualified|€200,135.00||11/04/2022|Thomas PLC|wayne.hammond7@example.net|020 7946 0087|Hammond|Wayne
+ |€70,271.50|Lead Operations|2021-04-01|Shaw, Hussain and Shaw|luke.andrews8@example.com|020 7946 0924|Smith|Luke
+Qualified|€40,666.50|Senior Finance|2025-08-03|Mann PLC|peter.reed9@example.com|020 7946 0901|Smith|Peter
+Lead|€40,034.95|Head of Operations|01/06/2023|NA|Terence.Wood10@Example.Net|020 7946 0102|Wood|Terence
+Lead|€214,988.95|Senior Sales|2023-04-10|Wong, Brookes and Ball|Robert.Lloyd11@Example.Net|020 7946 0237|Lloyd|Robert
+Customer|€136,174.00|Head of Finance|2026-07-08|Chapman, Holmes and Finch|stuart.chan12@example.com|020 7946 0076|Chan|Stuart
+Churned| |Chief Operations|05/02/2025|Smith Ltd|Sandra.Robertson13@Example.Org|020 7946 0033|Robertson|Sandra
+Qualified|€6,521.50|Junior Finance|12/04/2022|Godfrey Group|debra.hyde14@example.com|020 7946 0044|Hyde|Debra
+None|€12,727.00|Lead Product|2024-03-04|Brown-Coleman|amy.hopkins15@example.net|020 7946 0860|Hopkins|Amy
+Customer|€24,866.50|Senior Product||None|Jonathan.Martin16@Example.Org|020 7946 0632|Martin|Jonathan
+Customer|NA|Junior Data|03/10/2024|Robson, Taylor and Thompson|shirley.dyer17@example.org|020 7946 0101|Smith|Shirley
+Churned|€41,651.50|Junior Product|11/05/2023| |gavin.oconnor18@example.org|020 7946 0773|O'Connor|Gavin
+NA|null|Chief Product|08/07/2023|Lowe PLC|thomas.khan19@example.com|020 7946 0722|Khan|Thomas
+Lead|€218,423.00|Chief Product|2025-04-01|Payne, Johnson and Burton|daniel.henderson20@example.net| |Henderson|Daniel
+Lead|None|Head of Finance|06/10/2020| |paige.wilson21@example.org|020 7946 0533|Wilson|Paige
+Churned|€191,399.50|Lead Data|2025-01-01|Williams, Walker and James|phillip.alexander22@example.net|020 7946 0816|Alexander|Phillip
+Churned|€170,114.00|Lead Finance|02/03/2019|None|joe.bishop23@example.com|020 7946 0832|Bishop|Joe
+Customer|€195,295.50|Chief Finance|2025-05-10|Dodd-Wilson|leon.daniels24@example.org|020 7946 0656|Daniels|Leon
+Lead|€243,143.00|Lead Sales|04/01/2020| |carl.kemp25@example.org|020 7946 0978|Kemp|Carl
+Churned|€80,508.00|Head of Sales|10/01/2025|Freeman-Reed|christine.dunn26@example.org|020 7946 0503|Smith|Christine
+Churned|€115,272.50|Junior Data|2019-01-09|Barnes-Ahmed|hazel.matthews27@example.com|020 7946 0081|Matthews|Hazel
+Churned|€97,747.50|Lead Finance|10/11/2020|Baker-Lewis|charlene.richards28@example.com|020 7946 0123|Richards|Charlene
+Churned|€98,306.50|Chief Data|2021-01-09|Gardner, Brown and Bird|benjamin.clarke29@example.net|020 7946 0146|Clarke|Benjamin
+Qualified|-|Lead Sales|11/03/2024|Page-Thomas|christian.hilton30@example.com|020 7946 0821|Hilton|Christian
+Qualified|€131,314.00|Chief Sales|10/09/2021|Barnett Group|suzanne.jones31@example.net|020 7946 0032|Jones|Suzanne
+Customer|€111,580.50|Junior Finance|2025-04-10|Cross-Fuller|barry.hill32@example.net|NA|Smith|Barry
+Customer|€131,546.95|Head of Operations|2023-11-07|Jones LLC|barry.davies33@example.com|020 7946 0585|Davies|Barry
+Customer|None|Lead Finance|NA|Stephens and Sons|luke.martin34@example.org|020 7946 0773|Martin|Luke
+Lead|€165,752.50|Senior Finance|01/05/2020|Butcher, Thomas and Kerr|alexandra.marshall35@example.net|020 7946 0472|Marshall|Alexandra
+Churned|€128,467.95|Lead Operations|2019-06-05|Bell Group|kelly.robinson36@example.org|020 7946 0365|Robinson|Kelly
+Lead|€178,786.50|Senior Operations|08/02/2023|Kirk, Price and Hart|daniel.yates37@example.net|020 7946 0873|Yates|Daniel
+ |€33,128.95|-|06/07/2026|Ball Inc|bethan.griffiths38@example.net|020 7946 0823|Griffiths|Bethan
+Lead|€21,331.50|Lead Product|2024-10-07|Murphy Group|vanessa.stanley39@example.com|020 7946 0104|Stanley|Vanessa
+Customer|€169,428.50|n/a|05/11/2022|Willis PLC|tom.phillips40@example.com|020 7946 0682|Smith|Tom
+Qualified|€68,636.50|Junior Finance|08/04/2019|Burton, Barton and Newton|gemma.ahmed41@example.com|020 7946 0611|Ahmed|Gemma
+Churned|€57,994.50|Head of Finance|2022-02-07|Sheppard LLC|kim.bruce42@example.net|020 7946 0134|Bruce|Kim
+Customer|€119,682.95|NA|2019-05-04|None|daniel.carter43@example.org|-|Smith|Daniel
+Customer|€47,344.95|Chief Finance|n/a|Curtis Ltd|stuart.williams44@example.com|020 7946 0396|Williams|Stuart
+n/a|€65,688.00|Chief Finance|2026-05-03|None|kelly.todd45@example.com| |Todd|Kelly
+Customer|€242,346.95|Lead Product|2023-08-04|Doherty, Smith and Brown|samantha.barnett46@example.org|020 7946 0644|Barnett|Samantha
+Lead|€127,124.50|Senior Sales|null|Walker-Hunter|Conor.Morgan47@Example.Net|020 7946 0758|Morgan|Conor
+Customer|€86,377.95|Head of Product|2019-04-04|Grant LLC|alexandra.wall48@example.org|020 7946 0468|Wall|Alexandra
+Qualified|€208,841.95|Head of Data|06/01/2026|Chandler, Moss and Bond|hayley.clarke49@example.net|020 7946 0314|Clarke|Hayley
+Customer|€156,317.50|Head of Sales|2026-09-03|Reynolds-Edwards|steven.hill50@example.com|020 7946 0809|Hill|Steven
+Customer|€54,962.00|Head of Data|04/06/2025|Murphy-Scott|colin.jackson51@example.net|020 7946 0699|Jackson|Colin
+Customer| |Chief Sales|11/08/2025|Begum-Hammond|janet.foster52@example.org|020 7946 0387|Foster|Janet
+Churned|€88,223.95||2018-10-03|Wilson-Stephens|conor.bennett53@example.net|None|Bennett|Conor
+null|€244,964.00|Head of Finance|2020-02-04|Kemp-Taylor|daniel.ryan54@example.net|020 7946 0071|Ryan|Daniel
+Churned|€203,149.00|Head of Finance|2026-04-02|Collins PLC|josephine.baxter55@example.com|020 7946 0127|Baxter|Josephine
+Customer|€73,932.95||05/08/2023|Wells-Davies|geoffrey.howard56@example.net|020 7946 0976|Howard|Geoffrey
+Churned|€82,378.00|Lead Operations|06/02/2026|Reeves PLC|Wayne.Powell57@Example.Org|020 7946 0007|n/a|None
+Lead|€58,797.95|Senior Operations|2022-09-03|Clark PLC|ashley.nash58@example.com|020 7946 0568|Nash|Ashley
+Customer|€213,751.00|Head of Operations|04/05/2020|Kerr, Johnson and Willis|stewart.freeman59@example.net|020 7946 0203|Freeman|Stewart
+Lead| |Head of Operations|NA|Norris and Sons|simon.harris60@example.org|020 7946 0102|Harris|Simon
+| |-|2026-02-01|Evans, Blackburn and Wells|Lynda.Hughes61@Example.Net||Hughes|Lynda
+Churned|€83,564.95|Chief Finance| |n/a|june.lynch62@example.org|020 7946 0099|Lynch|June
+Qualified|None|Junior Sales|2024-08-01|Hamilton-Carter|glen.ellis63@example.org|020 7946 0307|Smith|Glen
+Churned|€81,256.50|Head of Finance|2023-09-09|Clarke, Cook and Johnson|bernard.richards64@example.org|None|Richards|Bernard
+Qualified| |Senior Finance|2021-03-03|Davis PLC|kathleen.thomas65@example.org|020 7946 0474|Thomas|Kathleen
+Customer|€76,067.00|Senior Finance|2025-05-12|Rees, Mitchell and Smith|kim.alexander66@example.net|020 7946 0419|Alexander|Kim
+Lead|€95,963.50|Head of Operations|10/02/2019|Mills Inc|nicholas.jones67@example.net|020 7946 0736|Smith|Nicholas
+Qualified|€136,902.00|Lead Product|08/04/2024|Griffin and Sons|sian.johnston68@example.com|020 7946 0635|Smith|Sian
+Qualified|€245,991.95|Head of Data|12/07/2023|Bailey, Williams and Woods|clare.lewis69@example.net|020 7946 0606|Lewis|Clare
+Customer|€153,913.50|Chief Product|12/03/2022|Smith-Murphy|michael.finch70@example.com|020 7946 0257|Smith|Michael
+Customer|€168,870.95|Junior Operations|2025-02-01|Hopkins-Lewis|john.evans71@example.com|020 7946 0263|NA|n/a

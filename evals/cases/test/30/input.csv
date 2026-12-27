@@ -1,0 +1,78 @@
+Courriel|Record ID|Montant du contrat|Nom de famille|Owner|Prénom|Last Contacted|Statut|Numéro de téléphone|Date d'inscription
+charles.palmer0@example.com|100000|$71,284.50|Palmer|Alex|Charles|2026-11-13|Lead|(202) 555-0174|2021-05-06
+patricia.parrish1@example.org|100007|$50,249.50|Parrish|Kim|Patricia|2026-11-01|Customer|202.555.0155|06/01/2021
+ryan.goodman2@example.com|100014|$212,042.95|Goodman|Sam|Ryan|2026-10-22|Qualified|202-555-0118|01/10/2023
+larry.ramos3@example.net|100021|$120,190.00|Ramos|Alex|Larry|2026-11-20|Churned|(202) 555-0196|02/12/2022
+Destiny.Kaiser4@Example.Net|100028|$240,899.50|Kaiser|Sam|Destiny|2026-11-06|Lead|202-555-0145|10/02/2020
+Emily.Walker5@Example.Net|100035|$159,526.95|Walker|Sam|Emily|2026-10-23|Qualified|202.555.0187|2021-07-11
+david.nguyen6@example.net|100042|$183,673.95|Nguyen|Alex|David|2026-11-19|Churned|202-555-0145|04/03/2021
+joseph.fuller7@example.com|100049|$108,210.50|Fuller|Sam|Joseph|2026-11-16|Churned|202.555.0165|08/05/2020
+wesley.sullivan8@example.org|100056|$128,096.95|Sullivan|Alex|Wesley|2026-10-12|Qualified|202-555-0158|12/11/2018
+eddie.thompson9@example.org|100063|$59,033.95|Thompson|Sam|Eddie|2026-10-20|Churned|202-555-0156|2025-01-01
+shelley.johnson10@example.com|100070|$19,342.50|Johnson|Kim|Shelley|2026-11-24|Churned|202-555-0122|2021-10-11
+jason.harrison11@example.org|100077|$111,683.50|Harrison|Sam|Jason|2026-11-25|Qualified|(202) 555-0121|2019-04-02
+elizabeth.shields12@example.org|100084|$176,736.00|Shields|Kim|Elizabeth|2026-10-15|Churned|(202) 555-0171|12/10/2023
+angela.young13@example.net|100091|$110,843.50|Young|Sam|Angela|2026-10-27|Churned|202.555.0162|02/10/2019
+jennifer.day14@example.org|100098|$139,140.95|Day|Kim|Jennifer|2026-10-11|Lead|202.555.0182|10/02/2020
+hunter.allen15@example.net|100105|$14,405.50|Allen|Alex|Hunter|2026-11-17|Churned|(202) 555-0170|2023-03-11
+glen.boone16@example.com|100112|$199,199.50|Boone|Sam|Glen|2026-11-07|Churned|202.555.0116|2024-10-02
+james.davis17@example.net|100119|$42,800.95|Davis|Sam|James|2026-10-07|Qualified|202.555.0106|2020-06-04
+jessica.jones18@example.com|100126|$201,468.00|Jones|Sam|Jessica|2026-11-23|Churned|202-555-0188|2021-05-03
+brenda.carpenter19@example.org|100133|$49,524.50|Carpenter|Alex|Brenda|2026-11-08|Customer|(202) 555-0165|2020-10-05
+manuel.watts20@example.org|100140|$28,120.95|Watts|Sam|Manuel|2026-11-16|Churned|(202) 555-0176|2022-03-03
+Robert.Brooks21@Example.Net|100147|$27,257.50|Brooks|Sam|Robert|2026-10-30|Churned|202-555-0165|2021-02-07
+randall.baxter22@example.org|100154|$40,916.00|Baxter|Alex|Randall|2026-11-22|Churned|(202) 555-0149|05/08/2020
+samantha.harris23@example.com|100161|$216,015.50|Harris|Alex|Samantha|2026-10-30|Lead|(202) 555-0162|2021-05-01
+james.smith24@example.com|100168|$144,029.50|Smith|Alex|James|2026-11-14|Lead|(202) 555-0119|2019-08-01
+amanda.wong25@example.net|100175|$111,525.50|Wong|Sam|Amanda|2026-10-21|Churned|202.555.0119|11/04/2025
+bruce.melton26@example.net|100182|$89,307.95|Melton|Alex|Bruce|2026-11-17|Qualified|202-555-0100|04/04/2020
+donna.martin27@example.net|100189|$21,134.00|Martin|Alex|Donna|2026-10-05|Lead|202.555.0157|2025-02-02
+david.levine28@example.org|100196|$100,717.00|Levine|Alex|David|2026-11-04|Lead|(202) 555-0122|02/05/2026
+Holly.Trujillo29@Example.Org|100203|$76,300.95|Trujillo|Kim|Holly|2026-11-08|Customer|202.555.0117|2018-09-03
+jill.miller30@example.org|100210|$245,821.00|Miller|Alex|Jill|2026-11-28|Churned|202.555.0186|2022-12-04
+valerie.jones31@example.org|100217|$4,267.95|Jones|Sam|Valerie|2026-11-04|Churned|(202) 555-0108|04/02/2025
+melissa.watkins32@example.org|100224|$241,180.50|Watkins|Sam|Melissa|2026-10-03|Churned|(202) 555-0120|01/06/2025
+connie.holloway33@example.com|100231|$100,101.95|Holloway|Alex|Connie|2026-10-28|Customer|(202) 555-0183|2025-08-06
+justin.rosario34@example.com|100238|$217,087.50|Rosario|Sam|Justin|2026-11-07|Customer|202-555-0188|2025-01-06
+bethany.robinson35@example.net|100245|$179,807.00|Robinson|Alex|Bethany|2026-11-08|Churned|202-555-0120|06/01/2025
+laura.stewart36@example.org|100252|$242,578.00|Stewart|Sam|Laura|2026-11-15|Customer|202.555.0120|2020-04-06
+sean.cook37@example.com|100259|$214,962.95|Cook|Kim|Sean|2026-10-18|Qualified|202-555-0121|10/03/2024
+elizabeth.klein38@example.net|100266|$38,573.50|Klein|Alex|Elizabeth|2026-10-18|Qualified|202-555-0167|07/10/2025
+karen.price39@example.net|100273|$174,252.95|Price|Sam|Karen|2026-10-28|Lead|202.555.0146|2022-07-01
+timothy.mcdonald40@example.com|100280|$234,884.00|Mcdonald|Alex|Timothy|2026-10-07|Qualified|202-555-0174|2024-06-06
+stacy.parrish41@example.net|100287|$247,423.00|Parrish|Sam|Stacy|2026-11-08|Lead|202.555.0159|09/12/2024
+timothy.everett42@example.com|100294|$175,529.50|Everett|Alex|Timothy|2026-11-20|Lead|202.555.0170|2020-06-07
+william.patel43@example.net|100301|$235,726.95|Patel|Sam|William|2026-10-07|Churned|202-555-0189|03/08/2024
+jessica.fry44@example.org|100308|$195,305.50|Fry|Sam|Jessica|2026-10-28|Lead|202.555.0100|2020-01-07
+julian.bolton45@example.org|100315|$30,758.50|Bolton|Alex|Julian|2026-10-03|Customer|202.555.0148|2023-10-02
+karina.durham46@example.org|100322|$109,325.00|Durham|Alex|Karina|2026-10-24|Customer|202.555.0111|2021-09-06
+cameron.taylor47@example.org|100329|$18,247.00|Taylor|Alex|Cameron|2026-11-15|Qualified|202-555-0186|09/03/2021
+hector.lewis48@example.org|100336|$66,218.00|Lewis|Sam|Hector|2026-11-13|Qualified|202.555.0160|2025-04-05
+diana.jones49@example.org|100343|$205,396.95|Jones|Kim|Diana|2026-10-29|Lead|202-555-0104|2022-02-03
+phillip.webb50@example.net|100350|$237,675.00|Webb|Sam|Phillip|2026-10-11|Lead|202-555-0132|10/01/2021
+joseph.meyer51@example.net|100357|$112,990.00|Meyer|Sam|Joseph|2026-11-24|Qualified|202-555-0161|11/01/2018
+evan.johnson52@example.net|100364|$35,607.00|Johnson|Alex|Evan|2026-11-16|Churned|(202) 555-0188|01/03/2024
+tiffany.burton53@example.net|100371|$70,062.00|Burton|Sam|Tiffany|2026-10-14|Customer|202.555.0194|02/08/2026
+brittany.franklin54@example.org|100378|$51,811.50|Franklin|Alex|Brittany|2026-10-04|Churned|202-555-0161|11/03/2025
+michael.garza55@example.org|100385|$87,039.50|Garza|Alex|Michael|2026-11-16|Customer|(202) 555-0119|11/12/2024
+dominic.bryant56@example.com|100392|$181,828.95|Bryant|Sam|Dominic|2026-10-23|Lead|202.555.0174|2026-05-02
+jennifer.hill57@example.com|100399|$136,819.50|Hill|Sam|Jennifer|2026-11-19|Customer|(202) 555-0142|03/03/2022
+autumn.salinas58@example.com|100406|$248,471.00|Salinas|Kim|Autumn|2026-10-12|Lead|202.555.0143|09/02/2021
+alexis.johnson59@example.net|100413|$142,754.95|Johnson|Kim|Alexis|2026-11-17|Qualified|(202) 555-0165|2021-11-10
+marco.dickerson60@example.org|100420|$186,167.50|Dickerson|Alex|Marco|2026-11-23|Lead|202.555.0113|04/01/2026
+gabriel.phillips61@example.org|100427|$249,252.50|Phillips|Kim|Gabriel|2026-11-15|Lead|202.555.0151|2022-10-10
+sophia.romero62@example.net|100434|$172,164.95|Romero|Sam|Sophia|2026-11-07|Churned|(202) 555-0177|2021-05-02
+randall.oneill63@example.com|100441|$57,151.95|Oneill|Sam|Randall|2026-10-17|Lead|202.555.0108|2023-01-07
+robert.finley64@example.net|100448|$195,851.00|Finley|Kim|Robert|2026-10-12|Lead|202.555.0129|2020-03-09
+allison.williams65@example.org|100455|$249,209.00|Williams|Sam|Allison|2026-10-20|Churned|(202) 555-0181|2024-04-04
+michael.lopez66@example.com|100462|$160,857.00|Lopez|Alex|Michael|2026-11-09|Lead|202.555.0186|2023-06-01
+carrie.pacheco67@example.net|100469|$101,610.50|Pacheco|Kim|Carrie|2026-11-28|Customer|202.555.0147|02/11/2020
+denise.green68@example.net|100476|$162,338.50|Green|Sam|Denise|2026-11-19|Qualified|202-555-0168|2025-12-09
+stephanie.jones69@example.net|100483|$169,460.50|Jones|Sam|Stephanie|2026-10-21|Qualified|202.555.0179|2024-09-06
+daniel.stafford70@example.com|100490|$15,132.00|Stafford|Kim|Daniel|2026-10-20|Lead|202-555-0107|2020-12-09
+erin.lamb71@example.org|100497|$9,312.00|Lamb|Kim|Erin|2026-11-12|Customer|(202) 555-0173|12/04/2024
+michael.daniels72@example.org|100504|$40,656.95|Daniels|Alex|Michael|2026-11-02|Churned|202-555-0171|12/02/2022
+thomas.singh73@example.org|100511|$140,708.95|Singh|Kim|Thomas|2026-10-05|Churned|202-555-0118|2020-09-03
+Jimmy.Elliott74@Example.Com|100518|$211,319.50|Elliott|Alex|Jimmy|2026-10-15|Customer|202.555.0167|12/09/2019
+michael.adams75@example.org|100525|$106,281.50|Adams|Alex|Michael|2026-11-24|Lead|202.555.0109|2025-01-06
+eric.price76@example.net|100532|$46,733.95|Price|Kim|Eric|2026-10-18|Customer|202.555.0196|2019-02-03

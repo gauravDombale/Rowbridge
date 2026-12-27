@@ -1,0 +1,15 @@
+{
+ "seed": 1010,
+ "damages": [
+  "abbreviated_headers",
+  "currency_signs",
+  "duplicates",
+  "european_numbers",
+  "joined_names",
+  "odd_delimiter",
+  "phones_without_country"
+ ],
+ "ambiguous": {
+  "phone": "US"
+ }
+}

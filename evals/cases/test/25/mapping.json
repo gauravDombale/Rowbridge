@@ -1,0 +1,30 @@
+{
+ "email": [
+  "Electronic Mail_2"
+ ],
+ "first_name": [
+  "Attendee"
+ ],
+ "last_name": [
+  "Attendee"
+ ],
+ "phone": [
+  "Telephone"
+ ],
+ "company": [
+  "Employer"
+ ],
+ "job_title": [
+  "Designation"
+ ],
+ "lifecycle_stage": [
+  "Funnel Step"
+ ],
+ "country": [
+  "Based In"
+ ],
+ "signup_date": [
+  "Member Since"
+ ],
+ "contract_value": []
+}

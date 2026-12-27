@@ -1,0 +1,13 @@
+{
+ "seed": 5025,
+ "damages": [
+  "abbreviated_headers",
+  "currency_signs",
+  "european_numbers",
+  "joined_names",
+  "repeated_headers",
+  "title_rows",
+  "value_synonyms"
+ ],
+ "ambiguous": {}
+}

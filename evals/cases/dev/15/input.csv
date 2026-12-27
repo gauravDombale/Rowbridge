@@ -1,0 +1,69 @@
+Customers, all regions;;;;;;;;;
+Apellido;Importe;Nombre;Teléfono;Empresa;Fecha de alta;Cargo;País;Empresa;Correo electrónico
+Gonzalez;£96,918.95;Kristen;+1 202-555-0192;B2B;2024-06-13;Junior Operations;US;Bruce LLC;kristen.gonzalez0@example.net
+Cochran;£198,905.50;Douglas;+1 202.555.0131;B2B;2020-12-20;Junior Operations;US;Hawkins PLC;douglas.cochran1@example.net
+Wright;£9,017.50;Irene;+44 20 7946 0364;B2B;2019-09-23;Chief Data;GB;Thomas, Stevenson and Hughes;irene.wright2@example.org
+Borde;£191,082.00;Anthony;;B2C;2020-03-27;Chief Operations;IN;Chokshi Traders Private Limited;anthony.borde3@example.com
+Richards;£226,957.50;Mohamed;+44 20 7946 0225;B2B;2020-11-14;Senior Sales;GB;Burrows, Thompson and Bradshaw;mohamed.richards4@example.net
+Hunter;£164,798.95;Zachary;+1 (202) 555-0106;B2C;2021-05-21;Chief Data;US;Austin PLC;zachary.hunter5@example.com
+Lynn;£94,106.00;Thomas;+1 (202) 555-0109;B2C;2018-09-21;Lead Product;US;Moore PLC;thomas.lynn6@example.org
+Fisher;£195,760.50;Barry;+44 20 7946 0033;B2B;2025-10-23;Chief Finance;GB;Jones-Woodward;barry.fisher7@example.org
+Narayanan;£196,286.00;Daniel;;Partner;2026-09-07;Chief Finance;IN;Ganesh Foods Pvt. Ltd.;daniel.narayanan8@example.com
+Reddy;£4,257.95;Ojas;;B2C;2022-02-26;Head of Operations;IN;Raja Pharmaceuticals;ojas.reddy9@example.com
+Deo;£110,201.50;Aachal;;B2B;2025-07-01;Head of Sales;IN;Dar Pharmaceuticals Pvt. Ltd.;aachal.deo10@example.com
+Parker;£111,250.50;Kirsty;+44 20 7946 0423;Partner;2026-03-10;Junior Finance;GB;Donnelly, Field and Richards;kirsty.parker11@example.com
+Elliott;£145,651.95;Rachel;+1 202-555-0124;B2B;2024-09-26;Chief Operations;US;Sampson, Turner and Mejia;rachel.elliott12@example.org
+Atkins;£69,625.00;Jordan;+44 20 7946 0299;Partner;2022-01-09;Junior Finance;GB;Barber Ltd;jordan.atkins13@example.com
+Jones;£60,485.50;Catherine;+44 20 7946 0490;B2B;2022-05-24;Chief Sales;GB;Woods-Cook;catherine.jones14@example.com
+Puri;£85,829.95;Vihaan;;B2B;2020-02-21;Junior Sales;IN;Dutta Enterprises;vihaan.puri15@example.org
+Bradley;£239,182.95;Alexandra;+44 20 7946 0411;B2C;2026-10-22;Senior Sales;GB;Fletcher-Cook;Alexandra.Bradley16@Example.Org
+Salazar;£197,089.00;Anthony;+1 202.555.0140;B2B;2020-08-14;Chief Product;US;Green, Crawford and Bennett;anthony.salazar17@example.org
+Martinez;£69,277.00;Alexandra;+1 202-555-0154;B2C;2022-03-25;Junior Operations;US;Brown, Marquez and Sanders;alexandra.martinez18@example.com
+Garcia;£39,832.95;Bruce;+1 (202) 555-0167;B2B;2021-03-08;Chief Operations;US;Taylor LLC;bruce.garcia19@example.com
+Anderson;£232,086.00;Christine;+1 202.555.0104;Partner;2023-02-03;Head of Data;US;Garcia and Sons;christine.anderson20@example.com
+Field;£191,988.00;Terence;+44 20 7946 0377;Partner;2023-10-04;Lead Finance;GB;McKenzie, Marshall and Roberts;terence.field21@example.net
+Knowles;£167,728.00;Jake;+44 20 7946 0988;B2B;2021-06-04;Lead Sales;GB;Vincent, Williams and Howe;jake.knowles22@example.net
+Barker;£160,471.50;Terence;+44 20 7946 0075;B2C;2022-11-13;Lead Data;GB;Bennett, Boyle and Lloyd;terence.barker23@example.org
+Hall;£121,258.00;Nicole;+44 20 7946 0575;B2C;2022-08-15;Chief Product;GB;Powell PLC;nicole.hall24@example.net
+Chavez;£122,674.00;Katherine;+1 202-555-0142;B2C;2025-05-04;Head of Sales;US;Moreno, Cox and Silva;katherine.chavez25@example.org
+Zavala;£132,965.00;Dawn;+1 (202) 555-0107;B2C;2022-03-09;Senior Sales;US;Larson-Clark;dawn.zavala26@example.net
+Howard;£25,882.50;Christian;+44 20 7946 0776;B2B;2025-07-26;Junior Product;GB;Nixon-Potts;christian.howard27@example.net
+Berry;£167,878.95;Kevin;+1 202.555.0194;B2B;2025-01-02;Lead Sales;US;Woods-Dunn;kevin.berry28@example.net
+Deshpande;£230,787.00;Naksh;;B2C;2019-12-20;Chief Finance;IN;Nanda Pharmaceuticals;naksh.deshpande29@example.org
+Velazquez;£64,356.50;Stephen;+1 (202) 555-0137;B2B;2026-01-09;Junior Finance;US;Riddle Ltd;Stephen.Velazquez30@Example.Org
+Dalal;£42,141.95;Oscar;;B2C;2018-11-27;Junior Product;IN;Ghosh Pharmaceuticals Pvt. Ltd.;oscar.dalal31@example.net
+Young;£89,454.95;Kirsty;+44 20 7946 0916;B2B;2021-08-27;Head of Finance;GB;Atkins, Rose and Norris;kirsty.young32@example.org
+Middleton;£226,526.95;Bradley;+44 20 7946 0175;B2C;2025-04-17;Senior Operations;GB;Parker, Dean and Kelly;bradley.middleton33@example.org
+Bradley;£68,894.00;Wendy;+44 20 7946 0174;Partner;2020-09-01;Senior Finance;GB;Evans-Gregory;Wendy.Bradley34@Example.Com
+Evans;£142,210.00;Paul;+44 20 7946 0199;Partner;2021-01-06;Senior Operations;GB;Williams and Sons;paul.evans35@example.net
+Chauhan;£193,904.50;Sathvik;;B2C;2021-02-26;Head of Operations;IN;Bumb Constructions Private Limited;sathvik.chauhan36@example.org
+Walker;£78,290.95;Beth;+44 20 7946 0298;B2C;2025-07-26;Lead Operations;GB;May-Walton;beth.walker37@example.org
+Burns;£140,203.50;Rhys;+44 20 7946 0038;B2C;2025-06-10;Senior Sales;GB;Patel Group;rhys.burns38@example.org
+Wright;£92,449.00;Bruce;+44 20 7946 0883;B2C;2023-05-11;Chief Operations;GB;Gregory-Hughes;bruce.wright39@example.org
+Smith;£163,556.50;Lorraine;+44 20 7946 0729;B2B;2025-05-09;Senior Operations;GB;Ellis-Edwards;lorraine.smith40@example.net
+Dar;£106,555.95;Ikbal;;B2C;2020-06-20;Lead Finance;IN;Nagy Agencies;ikbal.dar41@example.net
+Mcconnell;£79,597.00;Steven;+1 202-555-0193;B2B;2020-11-22;Senior Sales;US;Banks LLC;steven.mcconnell42@example.com
+Bhattacharyya;£193,201.50;Sanaya;;B2C;2023-01-27;Junior Sales;IN;Pandey Constructions Pvt. Ltd.;sanaya.bhattacharyya43@example.net
+Cardenas;£241,882.95;Maria;+1 202-555-0157;B2C;2025-10-12;Chief Product;US;Perry Inc;maria.cardenas44@example.com
+Sunder;£19,429.95;Omya;;B2B;2022-09-21;Junior Operations;IN;Dada Agencies Pvt. Ltd.;omya.sunder45@example.com
+Thompson;£232,340.50;Scott;+44 20 7946 0861;Partner;2022-01-10;Junior Data;GB;Jones-Bentley;scott.thompson46@example.com
+Kurian;£215,129.00;Kala;;Partner;2022-11-13;Senior Product;IN;Vala Enterprises;kala.kurian47@example.net
+Berry;£212,870.50;Christopher;+1 202-555-0149;B2C;2019-01-29;Lead Data;US;Stone, Bates and Baird;christopher.berry48@example.org
+Bennett;£57,037.00;Cameron;+1 202.555.0131;B2B;2019-06-25;Head of Product;US;Gallagher, Lucas and Harvey;cameron.bennett49@example.com
+Ashton;£145,741.50;Marian;+44 20 7946 0347;B2C;2019-09-02;Junior Finance;GB;Walker, Evans and Shepherd;Marian.Ashton50@Example.Org
+Page;£197,099.95;Jennifer;+1 202-555-0178;Partner;2024-04-24;Head of Product;US;Craig-Bradley;jennifer.page51@example.com
+Thompson;£73,004.00;Travis;+1 (202) 555-0160;B2C;2020-12-09;Lead Finance;US;Boyd, Gilbert and Hensley;travis.thompson52@example.net
+Olsen;£76,176.95;Daniel;+1 202.555.0104;Partner;2021-03-26;Head of Product;US;Moore, Powell and Delacruz;Daniel.Olsen53@Example.Com
+Austin;£178,730.00;Antony;+44 20 7946 0187;B2B;2022-08-02;Lead Product;GB;Watson, Allen and Hobbs;antony.austin54@example.net
+Bell;£35,078.95;Nicholas;+1 202.555.0102;B2B;2026-06-22;Junior Operations;US;York, Ramos and Gardner;nicholas.bell55@example.com
+Kennedy;£225,920.95;Dawn;+44 20 7946 0855;Partner;2024-04-04;Lead Operations;GB;Moore, Wilkinson and Harvey;dawn.kennedy56@example.com
+Hayes;£72,285.95;Richard;+1 202.555.0147;B2B;2023-05-09;Junior Sales;US;Henderson LLC;richard.hayes57@example.org
+May;£236,810.00;Nicole;+44 20 7946 0634;Partner;2023-08-28;Chief Product;GB;Dyer, O'Connor and Brown;Nicole.May58@Example.Com
+Turner;£91,395.95;Christopher;+44 20 7946 0329;Partner;2020-12-19;Junior Data;GB;Brown-Matthews;christopher.turner59@example.com
+Magar;£83,419.95;David;;B2B;2019-07-17;Chief Operations;IN;Dada & Sons;david.magar60@example.net
+Holloway;£167,319.50;Dorothy;+44 20 7946 0742;Partner;2023-09-06;Chief Finance;GB;Wright, Jones and Davis;dorothy.holloway61@example.org
+Montgomery;£218,458.00;Todd;+1 (202) 555-0147;B2B;2019-09-29;Junior Finance;US;Green-Colon;todd.montgomery62@example.com
+Schwartz;£179,606.95;Jill;+1 202-555-0116;B2C;2022-10-05;Junior Sales;US;Ewing, Powell and Harmon;jill.schwartz63@example.org
+O'Neill;£247,853.00;Colin;+44 20 7946 0264;Partner;2020-01-14;Senior Operations;GB;Hale, Wood and Morley;colin.oneill64@example.net
+Reed;£231,208.95;Jonathan;+1 202.555.0165;B2C;2026-11-06;Chief Product;US;Thomas-Jimenez;jonathan.reed65@example.org
+Suri;£119,136.00;Yauvani;;Partner;2019-02-03;Lead Sales;IN;Chakraborty Agencies;yauvani.suri66@example.org

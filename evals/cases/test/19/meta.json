@@ -1,0 +1,13 @@
+{
+ "seed": 5018,
+ "damages": [
+  "european_numbers",
+  "last_first_names",
+  "misleading_headers",
+  "phones_without_codes",
+  "planted_instructions",
+  "renamed_headers",
+  "title_rows"
+ ],
+ "ambiguous": {}
+}

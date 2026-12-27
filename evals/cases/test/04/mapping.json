@@ -1,0 +1,30 @@
+{
+ "email": [
+  "Electronic Mail"
+ ],
+ "first_name": [
+  "Person"
+ ],
+ "last_name": [
+  "Person"
+ ],
+ "phone": [
+  "Daytime Contact Number"
+ ],
+ "company": [
+  "Employer"
+ ],
+ "job_title": [],
+ "lifecycle_stage": [
+  "Relationship"
+ ],
+ "country": [
+  "Nation"
+ ],
+ "signup_date": [
+  "Member Since"
+ ],
+ "contract_value": [
+  "Yearly Fee"
+ ]
+}

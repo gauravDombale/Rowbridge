@@ -1,0 +1,14 @@
+{
+ "seed": 5027,
+ "damages": [
+  "misleading_headers",
+  "mixed_currencies",
+  "mixed_dates",
+  "phones_without_country",
+  "renamed_headers"
+ ],
+ "ambiguous": {
+  "phone": "GB",
+  "contract_value": "plain"
+ }
+}

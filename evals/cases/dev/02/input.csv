@@ -1,0 +1,67 @@
+ph,Email,Record ID,Owner,Last Contacted,reg_dt,amt,org,stg,Contact Details,nm,pos
++1 (202) 555-0163,yes,100000,Sam,2026-10-17,02 Dec 2018,-,Mcpherson-Lawrence,Qualified,todd.hunter0@example.net,Todd Hunter,Chief Operations
++1 202.555.0187,no,100007,Alex,2026-10-22,23 Sep 2019,"114.016,95",Williams PLC,Customer,jeffrey.collier1@example.org,Jeffrey Collier,None
++1 (202) 555-0150,no,100014,Sam,2026-11-17,09 Oct 2020,"43.653,50", ,Customer,angela.long2@example.net,Angela Long,Senior Finance
++1 (202) 555-0177,yes,100021,Alex,2026-11-08,11 Mar 2025,"151.979,50","Young, Richardson and Terrell",Churned,james.benjamin3@example.com,James Smith,Junior Sales
++44 20 7946 0454,yes,100028,Alex,2026-11-21,26 Apr 2025,"15.588,50",Lloyd-Haynes,Lead,patrick.harrison4@example.net,Patrick Harrison,Junior Product
++44 20 7946 0704,no,100035,Alex,2026-10-15,NA,"10.907,95", ,Qualified,guy.taylor5@example.com,Guy Taylor,Head of Product
++1 (202) 555-0175,no,100042,Alex,2026-10-07,28 Mar 2024,NA,Baker-Sawyer,Lead,willie.sutton6@example.net,Willie Sutton,Head of Data
+NA,no,100049,Sam,2026-11-22,None,"236.292,95",Smith-Jackson,Churned,Brenda.Wong7@Example.Net,-,Junior Sales
++1 (202) 555-0103,yes,100056,Sam,2026-11-24,18 Dec 2023,"52.892,95","Rowe, Franklin and Wolfe",Churned,Nichole.Powers8@Example.Com,Nichole Powers,Junior Sales
+null,no,100063,Alex,2026-10-15,11 Sep 2022,"138.662,50",Torralba y Ibáñez S.A.,,dario.blanes9@example.com,Darío Smith,Senior Product
++44 20 7946 0258,no,100070,Alex,2026-10-07,19 Jul 2026,"79.214,95",Parsons-Riley,Churned,katie.dobson10@example.org,Katie Dobson,Head of Data
+None,yes,100077,Kim,2026-11-12,17 Feb 2023,"33.178,95",Hnos Guillén S.L.,Customer,emelina.zurita11@example.net,Emelina Zurita,Junior Sales
++44 20 7946 0802,no,100084,Alex,2026-10-15,16 Jan 2026,"16.541,00",Noble-Harrison,null,maureen.hughes12@example.com,Maureen Smith,Head of Product
++1 202.555.0192,yes,100091,Alex,2026-10-18,17 Oct 2025,"134.471,50",Peterson LLC,Qualified,alisha.hart13@example.com,Alisha Hart,Junior Sales
++44 20 7946 0895,no,100098,Kim,2026-11-14,04 Dec 2020,"55.144,50",Marshall and Sons,,kerry.lee14@example.net,Kerry Smith,Senior Data
+n/a,yes,100105,Sam,2026-11-17,01 Apr 2021,"63.241,00",Comercial ST S.C.P,n/a,aurea.colomer15@example.com,Áurea Colomer,Senior Sales
++44 20 7946 0610,yes,100112,Kim,2026-10-04,NA,"193.821,95",Clarke-Williams,Customer,gerald.burrows16@example.com,Gerald Burrows,Senior Finance
+,no,100119,Sam,2026-10-16,-,"75.578,50","Schmidt, Powell and Garner",Customer,christian.west17@example.net,Christian West,Lead Sales
++44 20 7946 0446,no,100126,Alex,2026-10-23,13 Jul 2026,"241.753,95","Oliver, Jordan and Smith",NA,robert.hope18@example.com,Robert Smith,Junior Data
++44 20 7946 0527,no,100133,Sam,2026-11-23,08 Oct 2025,"122.994,00",Wells-Rowley,Churned,dominic.taylor19@example.net,Dominic Taylor,Chief Finance
+ ,no,100140,Kim,2026-10-26,04 Feb 2025,-,Consultoría UNT S.L.L.,Customer,nydia.calzada20@example.com,Nydia Calzada,Chief Operations
+None,no,100147,Kim,2026-10-29,26 Nov 2018,"79.604,95","Clarke, Hunt and Robinson",Churned,glenn.spencer21@example.com,Glenn Spencer,Senior Product
++1 202.555.0171,yes,100154,Kim,2026-10-18,13 Sep 2022,"48.177,50",Bray-Houston,Churned,maria.young22@example.com,Maria Young,Senior Finance
++1 (202) 555-0128,no,100161,Kim,2026-10-11,13 Mar 2020,"233.579,95","Garcia, Hicks and Mccullough",Customer,mark.hughes23@example.com,Mark Hughes,Senior Product
++44 20 7946 0127,yes,100168,Kim,2026-10-13,27 Nov 2022,"53.345,50",,NA,antony.smith24@example.org,Antony Smith,Chief Sales
++44 20 7946 0467,no,100175,Alex,2026-11-13,01 Nov 2022,"106.050,95",Ellis Inc,Qualified,katie.warren25@example.net,Katie Warren,Senior Product
+,yes,100182,Kim,2026-11-13,16 Nov 2021,"123.538,00",Hermanos Cañellas S.A.U,Lead,ignacia.coronado26@example.com,Ignacia Coronado,Senior Data
+-,yes,100189,Sam,2026-11-18,08 Nov 2024, ,Compañía del Noroeste S.Com.,-,delfina.chaves27@example.com,Delfina Chaves,Senior Finance
++44 20 7946 0632,yes,100196,Alex,2026-11-09,21 Dec 2022,"155.506,00","Saunders, Davidson and Craig",Customer,Dominic.Payne28@Example.Com,Dominic Payne,Senior Product
+n/a,no,100203,Kim,2026-11-22,16 Oct 2019,-,"Baker, Kelly and Walker",Customer,diane.west29@example.com,Diane West,-
++1 202-555-0113,no,100210,Sam,2026-11-09,null,"242.632,95",Barnes-Keller,Customer,levi.hill30@example.net,Levi Hill,-
++44 20 7946 0721,no,100217,Sam,2026-11-22,21 Jul 2022,"124.313,00",Sullivan PLC,Qualified,brenda.jackson31@example.org,Brenda Jackson,Junior Sales
+-,yes,100224,Kim,2026-10-24,-,"133.534,00",Fábrica del Norte S.L.U.,Churned,Gregorio.Ledesma32@Example.Com,Gregorio Ledesma,Head of Product
++44 20 7946 0666,yes,100231,Kim,2026-11-08,02 Jan 2026,"232.239,00","Hall, King and Humphreys",Customer,charlie.birch33@example.net,Charlie Birch,Chief Sales
++44 20 7946 0633,yes,100238,Kim,2026-11-09,17 May 2020,"128.599,95",Lawson-Bennett,Lead,Martyn.Cooper34@Example.Org,Martyn Smith,Chief Product
++1 202.555.0101,yes,100245,Kim,2026-11-04,03 Oct 2019,"246.009,00",Burton-Smith,,richard.martin35@example.org,Richard Smith,Junior Product
+null,yes,100252,Kim,2026-10-06,15 Nov 2021,"179.724,00",Casal y Pintor S.C.P,Churned,tania.rodriguez36@example.com,Tania Rodríguez,Chief Finance
+NA,yes,100259,Alex,2026-10-25,20 Oct 2023,"174.024,00",Morata y asociados S.Coop.,Customer,jacinta.marin37@example.com,Jacinta Smith,Senior Data
++1 (202) 555-0184,no,100266,Alex,2026-11-15,22 Jul 2023,"246.365,50",,Customer,daniel.hernandez38@example.org,Daniel Hernandez,Senior Operations
+None,no,100273,Kim,2026-11-03,23 Oct 2026,"202.945,95",Servicios XWE S.L.,Qualified,tadeo.campo39@example.com,Tadeo Campo,Lead Sales
++44 20 7946 0806,no,100280,Kim,2026-11-13,30 Sep 2018,"189.854,00","Carpenter, Wood and McDonald",Qualified,douglas.wright40@example.org,Douglas Wright,Senior Sales
+,no,100287,Alex,2026-11-24,03 Jun 2019,n/a,n/a,n/a,che.castells41@example.org,Che Castells,Lead Data
++44 20 7946 0045,yes,100294,Alex,2026-11-16,03 Apr 2022,"124.720,50","Bibi, Rose and Dennis",Churned,tracy.dickinson42@example.net,Tracy Dickinson,Chief Data
+NA,no,100301,Kim,2026-10-08,30 Apr 2021,"138.758,95",Minería BA S.L.,Lead,bautista.serrano43@example.org,Bautista Serrano,Junior Data
++44 20 7946 0347,yes,100308,Sam,2026-10-16,09 Nov 2021,None,"Harding, Smith and Carter",Lead,george.davies44@example.net,George Davies,Head of Product
++44 20 7946 0708,yes,100315,Kim,2026-10-05,12 Sep 2024,"1.468,50",North-Moore,Customer,abigail.smith45@example.com,Abigail Smith,Junior Operations
+NA,no,100322,Sam,2026-11-18,-,"24.814,00",Farmaceútica SWQC S.C.P,None,josue.molina46@example.com,Josué Molina,Lead Product
++44 20 7946 0565,no,100329,Alex,2026-11-28,11 Nov 2022,"18.753,00",Martin LLC,Lead,max.taylor47@example.net,Max Taylor,Chief Sales
++1 (202) 555-0130,no,100336,Kim,2026-10-31,23 Jul 2023,"212.362,50","Fields, Smith and Miles",Customer,robert.porter48@example.com,Robert Porter,Senior Finance
+ ,yes,100343,Sam,2026-10-04,n/a,"14.119,95",Turner-Marsden,Churned,lesley.bishop49@example.org,Lesley Bishop,n/a
++44 20 7946 0833,no,100350,Sam,2026-11-14,-,"120.875,95",Dean Ltd,Churned,simon.chapman50@example.net,Simon Chapman,Lead Operations
++44 20 7946 0540,no,100357,Sam,2026-11-14,08 Apr 2020,"71.310,50","Miah, Harris and Hawkins",null,shane.ahmed51@example.com,null,null
++44 20 7946 0223,yes,100364,Sam,2026-11-24,,"54.990,50",Cook-Kerr,Customer,NA, ,Junior Finance
++1 202.555.0171,yes,100371,Sam,2026-11-17,-,"143.734,00",Crawford-Cherry,Qualified,sharon.fernandez53@example.net,Sharon Fernandez,Senior Data
++44 20 7946 0686,yes,100378,Alex,2026-11-19,22 Jan 2019,"231.340,95",Smith-Hughes,Churned,leanne.ali54@example.org,Leanne Ali,Chief Sales
++44 20 7946 0646,no,100385,Alex,2026-10-21,14 May 2020,"169.220,50","Stevenson, Smart and Edwards",Churned,andrew.frost55@example.com,Andrew Frost,Junior Data
+null,no,100392,Kim,2026-11-23,14 Aug 2022,"5.514,00",Hermanos Segura S.A.,-,simon.fortuny56@example.org,Simón Fortuny,Chief Data
++44 20 7946 0067,no,100399,Kim,2026-10-08,22 Jul 2023,"185.204,95",Reynolds Ltd,Qualified,adrian.coles57@example.net,Adrian Smith,Senior Product
++44 20 7946 0348,yes,100406,Kim,2026-11-01,18 Jun 2021,"186.175,95",Jenkins-Burns,Customer,robin.long58@example.net,Robin Long,Lead Finance
+-,yes,100413,Sam,2026-10-12,19 Jul 2025,"56.851,50",Berger Group,Customer,john.lopez59@example.com, ,Junior Product
++1 (202) 555-0115,no,100420,Sam,2026-11-10,25 Oct 2021,"35.003,00",n/a,Lead,barbara.dougherty60@example.net,Barbara Dougherty,Chief Operations
+None,no,100427,Sam,2026-10-04,10 Nov 2021,"11.709,95",Desarrollo Ibérica S.A.,Churned,rosamaria.azorin61@example.org,Rosa María Azorin,Head of Operations
+-,yes,100434,Alex,2026-10-17,23 Jan 2026,"170.442,95",null,Qualified,josemanuel.iborra62@example.org,José Manuel Iborra,Chief Sales
++1 (202) 555-0180,yes,100441,Alex,2026-11-12,20 Nov 2018,"211.305,50",Cox and Sons, ,christine.graham63@example.com,Christine Graham,Chief Finance
++1 202-555-0191,yes,100448,Alex,2026-10-31,16 Dec 2023,"29.340,50",Mahoney-Hawkins,Qualified,greg.hernandez64@example.org,Greg Smith,Chief Product
++44 20 7946 0696,no,100455,Alex,2026-11-20,27 Jan 2021,"33.649,95",Wood Group,null,heather.russell65@example.org,Heather Smith,Chief Operations

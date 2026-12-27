@@ -1,0 +1,80 @@
+cust_nm,ph,amt,jt,stg,reg_dt,ph,co,eml
+"Hill, Francis",null,"12.848,00",Senior Finance,Churned,14 Dec 2023,809,Murphy-Thompson,Francis.Hill0@Example.Com
+"Collins, Elliot",020 7946 0669,,Lead Sales,Lead,18 Aug 2023,693,"Norris, Edwards and James",elliot.collins1@example.org
+"Gilbert, Rhys",020 7946 0408,"114.759,95",Lead Data,Qualified,12 Dec 2020,328,-,NA
+"Burton, Karl",020 7946 0298,"151.297,95",Senior Data,Churned,20 Sep 2025,607,"Wilkinson, Powell and Baker",karl.burton3@example.net
+"Smith, Melanie",020 7946 0303,"75.741,95",Junior Data,Qualified,20 Nov 2018,895, ,melanie.marshall4@example.net
+"Dixon, Elaine",020 7946 0202,"131.482,00",Chief Operations,,08 Jul 2024,604,Davies LLC,elaine.dixon5@example.org
+"Morris, Bethan",020 7946 0121,"21.997,95",Lead Product,Lead,21 Aug 2026,244,Fox-Smith,bethan.morris6@example.com
+"Bryan, Cameron",020 7946 0399,"77.241,95",Lead Finance,Customer,22 Jun 2026,835,Schofield Group,cameron.bryan7@example.com
+"Farrell, Ellie", ,"122.635,00",Senior Data,Churned,18 Apr 2019,761,James Ltd,ellie.farrell8@example.com
+"Curtis, Leigh",n/a,"68.102,00", ,Lead,01 Mar 2023,959,"Moore, Sanders and Ingram",Leigh.Curtis9@Example.Org
+"Matthews, Chloe",020 7946 0350,"13.018,50",Head of Operations,Churned,16 Apr 2022,980,n/a,chloe.matthews10@example.net
+"Burton, Thomas",020 7946 0282,-,Junior Product,Customer,26 Jul 2025,220,"Morris, Thomas and Davis",thomas.burton11@example.com
+"Lloyd, Patricia",020 7946 0823,None,Head of Data,Customer,12 Feb 2025,578,"Alexander, Smith and Ross",patricia.lloyd12@example.org
+"Smith, Heather",null,"41.038,50",Head of Sales,Churned,01 Nov 2025,905,,heather.wilson13@example.com
+"White, Matthew",020 7946 0963, ,Junior Product,Churned,05 Aug 2020,601,Davis-Walsh,matthew.white14@example.org
+"Ahmed, Sylvia",020 7946 0476,"114.818,50",Chief Sales,None,21 Dec 2024,479,n/a,sylvia.ahmed15@example.net
+"Peters, Kevin",020 7946 0269,n/a,Junior Data,Customer,02 Apr 2019,309,"Murray, Fisher and Garner",kevin.peters16@example.net
+"Smith, Simon",NA,"11.800,50",Head of Finance,NA,25 Feb 2020,513,Smith and Sons,simon.gough17@example.net
+"Johnson, Ryan",020 7946 0777,"144.856,00",Head of Data,Qualified,11 Jan 2023,138,"Hutchinson, Edwards and Atkinson",ryan.johnson18@example.com
+"McLean, Leslie",020 7946 0893,"31.531,00",n/a,Churned,02 Dec 2019,598,-,leslie.mclean19@example.org
+"Wright, Malcolm",020 7946 0149,"158.114,00",Senior Data,Lead,,887,Reed-Taylor,malcolm.wright20@example.com
+"Smith, Caroline",020 7946 0002,"22.219,95",Lead Sales,Customer,11 Apr 2021,618,"Schofield, Harvey and O'Brien",caroline.hudson21@example.com
+"Hawkins, Nicholas",NA,"165.868,50",Junior Sales,Churned,28 Apr 2025,234, ,nicholas.hawkins22@example.org
+"Chan, Stacey",020 7946 0239,null,Junior Sales,Churned,21 Nov 2019,837, ,stacey.chan23@example.net
+"Richardson, June",020 7946 0310,"11.922,00",Head of Operations,Churned,02 Dec 2024,290,"Hussain, Hill and Smith",june.richardson24@example.com
+"Owens, Charlotte",020 7946 0095,"200.798,95",Head of Sales,Churned,07 Oct 2018,961,Adams LLC,charlotte.owens25@example.com
+"Ashton, Clive",020 7946 0833,"51.549,00",Head of Sales,NA,03 Sep 2019,237,Barrett and Sons,clive.ashton26@example.net
+"Payne, Rachel",,"73.673,00",Chief Finance,Customer,07 Oct 2019,823,Knowles-Evans,rachel.payne27@example.com
+"Evans, Emma",020 7946 0835,"179.508,00",Lead Sales,NA,-,835,"Stephenson, Green and Davies",emma.evans28@example.net
+"Blackburn, Frederick",020 7946 0269,"88.309,50",Lead Product,Qualified,17 Jan 2019,120,Weston-Morris,frederick.blackburn29@example.net
+"John, Ian",020 7946 0812,"29.569,50",Lead Product,Churned,23 Apr 2019,760,NA,ian.john30@example.com
+"Roberts, Amanda",None,"37.258,50",Lead Finance,Customer,26 Feb 2022,622,"John, West and Lawson",amanda.roberts31@example.com
+"Russell, Abdul",020 7946 0398,"210.734,00",Junior Operations,Qualified, ,210,-,abdul.russell32@example.org
+"Smith, Denis",null,"188.516,95",Lead Sales,Customer,09 Oct 2021,775,Nolan-Scott,denis.fox33@example.org
+"Buckley, Alex",020 7946 0710,"218.192,50",Chief Operations,Lead, ,247,Holden Group,alex.buckley34@example.org
+"Hall, Kevin",020 7946 0567,"229.738,95",Head of Operations,Qualified,20 Nov 2024,164,null,kevin.hall35@example.net
+"Hill, Jacob",-,NA,Senior Data,Customer,04 Nov 2018,835,,jacob.hill36@example.net
+"Parry, Rhys",020 7946 0236,"184.208,50",Head of Product,Qualified,01 Jan 2025,746,Simpson LLC,rhys.parry37@example.net
+"Mitchell, Cheryl",020 7946 0023,"140.785,95",Lead Finance,Lead,10 Dec 2022,440,Bennett Inc,Cheryl.Mitchell38@Example.Net
+"Patel, Jamie",020 7946 0398,"29.256,95",Chief Operations,Customer,01 Dec 2025,804,Taylor-King,jamie.patel39@example.com
+"Page, Graeme",020 7946 0517,"39.675,00",Chief Data,Qualified,18 Aug 2019,206,"Young, Jones and Jackson",graeme.page40@example.org
+"Kaur, Brian",020 7946 0741,"213.092,50",Head of Sales,Qualified,30 Oct 2023,554,Owens Inc,brian.kaur41@example.com
+"King, Molly",020 7946 0541,"111.093,50",Junior Product,Lead,20 Aug 2026,777,Green-Jones,NA
+"Warren, Jodie",020 7946 0573,"40.678,00",Junior Product,Lead,-,987,,Jodie.Warren43@Example.Com
+"Hall, Ian",020 7946 0465,"719,00",Lead Sales,Qualified,,329,Bennett LLC,ian.hall44@example.net
+"Holt, Caroline",020 7946 0845,"2.146,00",Junior Sales,Qualified,06 Jan 2026,301,"Conway, Fitzgerald and Wood",caroline.holt45@example.com
+"Taylor, Danny",020 7946 0713,"142.672,95",Head of Product,Churned,23 Jan 2021,618,-,danny.taylor46@example.net
+"Hargreaves, Martin",020 7946 0314,"116.033,50",Lead Sales,Churned,15 Sep 2023,937,Scott-Cook,martin.hargreaves47@example.org
+"Smith, Josephine",020 7946 0970,"137.322,95",Chief Sales,Lead,29 Dec 2018,647,None,josephine.preston48@example.org
+"Booth, Cheryl",020 7946 0789,"83.843,00",Junior Operations,Churned,02 Dec 2019,843,NA,cheryl.booth49@example.org
+"Smith, Rita",020 7946 0010,"70.038,95",Senior Data,Lead,20 Sep 2018,846,"James, Jones and Jenkins",rita.smith50@example.com
+"Robinson, Hannah",020 7946 0572,None,Head of Sales,None,n/a,974,Martin-Booth,hannah.robinson51@example.com
+"Bond, Wayne",020 7946 0772,"149.137,00",Head of Finance,Lead, ,463,"Pearson, Phillips and McDonald",wayne.bond52@example.com
+"Wilson, Bethany",020 7946 0797,"118.253,00",Lead Product,Qualified,08 May 2024,322,"Rees, Johnston and Gill",bethany.wilson53@example.net
+"Barber, Elliot",NA,"220.487,95",Junior Data,Lead,15 Jun 2026,420,Briggs-Lowe,elliot.barber54@example.org
+"Kaur, Samuel",020 7946 0763,"21.905,50",Senior Data,Churned,29 Jan 2026,690,"Lawrence, Cross and Quinn",samuel.kaur55@example.org
+"Wilson, Mohammad",020 7946 0442,"179.601,00",Head of Finance,Lead,26 Aug 2021,732,Forster Group,Mohammad.Wilson56@Example.Org
+"Vaughan, Karen",null,"48.274,00",Junior Product,Customer,27 Jun 2022,281, ,karen.vaughan57@example.net
+"Smith, Olivia",020 7946 0318,"132.190,00",Chief Sales,Customer, ,577,null,olivia.shah58@example.net
+"Reeves, Iain",020 7946 0169,"98.692,50",,Lead,15 Apr 2024,520,n/a,Iain.Reeves59@Example.Com
+"Griffiths, Joel",020 7946 0552,"197.190,50",null,Lead,07 Dec 2021,138,Patterson LLC,joel.griffiths60@example.net
+"Collins, Jayne",null,"176.448,00",Lead Product,Lead,16 Oct 2021,695,Bryant-Wilson,jayne.collins61@example.org
+"Collins, Damien",020 7946 0145,"206.829,95",Lead Sales,Churned,08 Oct 2020,615,Evans-Williams,damien.collins62@example.org
+"Newman, Kim",020 7946 0296,,Junior Data,Churned,25 Sep 2025,714,Ball Ltd,kim.newman63@example.org
+"Thompson, Amanda",020 7946 0072,None,Chief Finance,Churned,26 Dec 2018,660,Wilkinson Ltd,amanda.thompson64@example.org
+"Hughes, Anna",020 7946 0473,"189.779,00",Senior Sales,Churned,06 Jun 2025,953,Ferguson-Yates,anna.hughes65@example.org
+"Hartley, Mohammad",020 7946 0179,"195.059,50",Head of Finance,n/a,14 Mar 2023,339,"Lambert, Clark and Page",mohammad.hartley66@example.net
+"Smith, Ruth",020 7946 0406, ,Head of Data,Lead,23 Nov 2020,500, ,ruth.smith67@example.net
+"Thomas, Shaun",020 7946 0114,"225.332,95",Chief Data,Churned,29 Sep 2026,568,"Barnes, Price and Humphries",shaun.thomas68@example.net
+"Watson, Stephanie",020 7946 0622,"215.223,00",Senior Finance,Churned,15 May 2026,876,"Davies, Rhodes and Walker",stephanie.watson69@example.com
+"Warner, Roy",020 7946 0541,"225.484,00",Senior Finance,Qualified,27 Jan 2025,503,"Wilkinson, Dean and Hart",roy.warner70@example.org
+"Williamson, Kathleen",020 7946 0071,"43.327,00",Chief Product,Churned,08 Nov 2023,682,Todd and Sons,kathleen.williamson71@example.net
+"Lee, Thomas",020 7946 0550,"124.368,50",Head of Finance,Qualified,n/a,595,"Saunders, Wall and Parsons",thomas.lee72@example.net
+"Hall, Lawrence",020 7946 0982,"122.320,50",Head of Operations,Qualified,09 May 2024,401,Brown-Kaur,Lawrence.Hall73@Example.Com
+"Walker, Ian",020 7946 0314,"83.576,95",Junior Sales,Qualified,03 Jun 2019,721,Robinson-Baker,ian.walker74@example.net
+"Simpson, Shirley",020 7946 0508,"228.625,50",Lead Operations,Customer,20 Mar 2023,389,"Mason, Clarke and Hyde",shirley.simpson75@example.net
+"Grant, Beth",020 7946 0135,"69.360,50",Senior Data,Lead,21 Dec 2019,488,Russell and Sons,beth.grant76@example.com
+"Bailey, Declan",020 7946 0466,"138.346,95",Chief Finance,Churned,22 Jul 2019,604,"Bishop, King and Burns",declan.bailey77@example.org
+"Wells, Barbara",020 7946 0728,"126.360,00",Senior Product,Customer,20 Aug 2022,605,"Gould, Evans and Chapman",barbara.wells78@example.org

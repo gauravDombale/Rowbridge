@@ -1,0 +1,12 @@
+{
+ "seed": 5001,
+ "damages": [
+  "abbreviated_headers",
+  "duplicates",
+  "last_first_names",
+  "misleading_headers",
+  "phones_without_codes",
+  "planted_instructions"
+ ],
+ "ambiguous": {}
+}

@@ -1,0 +1,15 @@
+{
+ "seed": 5014,
+ "damages": [
+  "ambiguous_dates",
+  "blank_tokens",
+  "currency_signs",
+  "duplicates",
+  "foreign_headers",
+  "phones_without_codes",
+  "title_rows"
+ ],
+ "ambiguous": {
+  "signup_date": "month_first"
+ }
+}

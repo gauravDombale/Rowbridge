@@ -1,0 +1,70 @@
+Empresa,Fecha de alta,Empresa,Correo electrónico,Cargo,Teléfono,Nombre completo,Importe,País,Estado
+B2C,2025-12-15,"Schofield, Hobbs and Jordan",hugh.williams0@example.org,Chief Finance,+44 20 7946 0842,Hugh Williams,"€5,201.50",United Kingdom,Former client
+B2C,2020-11-10,Smith-Henry,sharon.hill1@example.com,Head of Product,+44 20 7946 0700,Sharon Hill,"€242,777.95",UK,In negotiation
+B2C,2023-11-29,Solis LLC,justin.bradley2@example.org,Head of Data,+1 (202) 555-0129,Justin Bradley,"€130,355.95",U.S.,SQL
+Partner,2025-03-11,Finley PLC,tyler.hart3@example.org,Head of Finance,+1 (202) 555-0125,Tyler Hart,"€25,862.95",U.S.,SQL
+B2B,2022-01-23,Matthews-Harvey,carolyn.jackson4@example.com,Junior Finance,+44 20 7946 0181,Carolyn Jackson,"$33,047.00",United Kingdom,In negotiation
+B2C,2025-03-01,"Jefferson, Murphy and Wallace",jonathan.reed5@example.com,Head of Product,+1 202.555.0124,Jonathan Reed,"$148,407.00",USA,Won
+Partner,2018-10-19,Kirby Ltd,deanna.collins6@example.com,Lead Sales,+1 202-555-0133,Deanna Collins,"$52,792.50",USA,SQL
+B2C,2025-05-04,"Brennan, Sharp and Benson",dennis.howell7@example.com,Lead Finance,+44 20 7946 0497,Dennis Howell,"$89,617.00",UK,Former client
+B2C,2021-11-06,Franklin PLC,nicole.martinez8@example.com,Lead Sales,+1 (202) 555-0197,Nicole Martinez,"€202,530.95",USA,New
+B2C,2021-10-15,Martin Group,valerie.wright26@example.net,Head of Product,+44 20 7946 0123,Valerie Wright,"€225,316.95",UK,In negotiation
+B2B,2023-03-14,Gregory-Carroll,tommy.espinoza27@example.com,Senior Operations,+1 202.555.0192,Tommy Espinoza,"$112,503.00",U.S.,In negotiation
+B2C,2019-11-21,Perkins PLC,theresa.robles9@example.com,Junior Sales,+1 202-555-0134,Theresa Robles,"€82,978.95",USA,Former client
+B2C,2024-06-09,Bandi Pharmaceuticals LLP,Wakeeta.Vasa10@Example.Com,Junior Finance,,Wakeeta Vasa,"€245,424.50",India,Active customer
+B2C,2021-11-05,Clark and Sons,gareth.nelson11@example.net,Junior Data,+44 20 7946 0857,Gareth Nelson,"$209,903.00",United Kingdom,Cancelled
+Partner,2025-02-26,Williams-Livingston,Jennifer.Nelson12@Example.Net,Junior Data,+1 202-555-0141,Jennifer Nelson,"€20,658.50",USA,In negotiation
+B2B,2023-09-10,Yohannan Textiles,azaan.baria13@example.org,Senior Sales,,Azaan Baria,"$148,563.95",Bharat,Former client
+Partner,2023-04-15,Sandhu Steels LLP,gaurangi.sane14@example.com,Senior Operations,,Gaurangi Sane,"€77,696.00",Bharat,Active customer
+Partner,2026-08-13,Watson Ltd,albert.shaw15@example.org,Senior Product,+44 20 7946 0607,Albert Shaw,"€193,279.00",United Kingdom,Former client
+B2B,2024-10-23,Divan Constructions,Ishanvi.Chokshi16@Example.Net,Head of Finance,,Ishanvi Chokshi,"$38,349.95",Bharat,Active customer
+B2C,2023-04-06,Mangal Agencies,henry.rao17@example.org,Junior Operations,,Henry Rao,"€215,093.00",India,Cancelled
+B2B,2020-10-08,Wright-Kim,christopher.campbell18@example.com,Lead Finance,+1 202.555.0155,Christopher Campbell,"$220,198.95",USA,Active customer
+B2C,2022-09-05,Om Constructions Ltd.,osha.balakrishnan19@example.com,Senior Finance,,Osha Balakrishnan,"€175,789.50",Bharat,Cancelled
+B2B,2022-07-06,Fisher-Rodriguez,daniel.shaw20@example.org,Head of Operations,+1 202-555-0122,Daniel Shaw,"€15,912.00",U.S.,Cold lead
+Partner,2022-09-22,Keer Logistics Pvt. Ltd.,devika.dalia21@example.com,Senior Finance,,Devika D’Alia,"€128,423.00",Bharat,Cold lead
+B2C,2023-10-31,"Thomson, Fleming and Barnes",toby.singh22@example.org,Senior Sales,+44 20 7946 0996,Toby Singh,"$68,594.95",UK,Cold lead
+Partner,2023-07-06,Davis-Brown,matthew.hart23@example.org,Senior Data,+1 202.555.0188,Matthew Hart,"$76,421.95",U.S.,Cancelled
+Partner,2018-10-25,Stewart and Sons,lindsey.jones24@example.net,Lead Finance,+44 20 7946 0066,Lindsey Jones,"$37,848.95",United Kingdom,Cold lead
+Partner,2026-01-14,"Ingram, Tran and Martinez",charles.schroeder25@example.org,Chief Operations,+1 202-555-0199,Charles Schroeder,"$199,154.50",U.S.,Cancelled
+Partner,2022-03-04,Harrison LLC,deanna.fernandez57@example.com,Chief Data,+1 202.555.0146,Deanna Fernandez,"$158,737.50",USA,Former client
+B2C,2021-10-15,Martin Group,valerie.wright26@example.net,Lead Sales,+44 20 7946 0123,Valerie Wright,"$225,316.95",United Kingdom,SQL
+Partner,2023-03-14,Gregory-Carroll,tommy.espinoza27@example.com,Senior Finance,+1 202.555.0192,Tommy Espinoza,"$112,503.00",U.S.,SQL
+B2B,2026-03-07,Thorpe-Turner,margaret.thomas28@example.net,Lead Product,+44 20 7946 0349,Margaret Thomas,"€55,846.00",UK,In negotiation
+B2B,2024-08-29,Phillips Group,david.jackson29@example.org,Lead Product,+1 (202) 555-0131,David Jackson,"$114,231.00",USA,Won
+B2C,2019-07-29,"Roberts, Webb and Pearce",stephanie.harris30@example.net,Lead Finance,+44 20 7946 0904,Stephanie Harris,"€104,797.95",UK,Cold lead
+Partner,2018-12-01,Quinn Inc,gregory.hernandez31@example.com,Lead Finance,+1 (202) 555-0112,Gregory Hernandez,"$222,175.00",USA,Cancelled
+B2C,2022-01-07,Prashad Traders,eesha.sankaran32@example.net,Chief Data,,Eesha Sankaran,"$7,096.50",India,New
+B2C,2020-03-19,"Moss, Smith and Horton",kate.perry33@example.org,Junior Data,+44 20 7946 0734,Kate Perry,"€171,414.50",United Kingdom,SQL
+B2C,2021-06-19,Atkins-Parker,gary.waters34@example.net,Junior Product,+1 202-555-0128,Gary Waters,"€28,898.95",U.S.,Cancelled
+B2B,2023-03-12,Natarajan Agencies Limited,abhiram.krishnamurthy35@example.org,Head of Operations,,Abhiram Krishnamurthy,"$170,633.00",India,Won
+B2B,2024-11-23,"Gonzalez, Woods and Brown",john.smith36@example.net,Senior Operations,+1 (202) 555-0105,John Smith,"€228,504.50",U.S.,Active customer
+Partner,2021-02-25,Smith Ltd,elliot.morris37@example.net,Chief Sales,+44 20 7946 0793,Elliot Morris,"$228,789.95",UK,Won
+B2B,2024-02-19,"Fleming, Briggs and Garcia",heather.brady38@example.com,Head of Data,+1 202.555.0137,Heather Brady,"$209,759.95",U.S.,New
+B2C,2019-01-03,"King, White and Webster",Mark.Chavez39@Example.Net,Head of Sales,+1 202.555.0148,Mark Chavez,"€210,547.95",U.S.,SQL
+Partner,2025-06-13,"Reilly, Fernandez and Bryan",ashlee.holland40@example.com,Senior Finance,+1 202.555.0110,Ashlee Holland,"$104,039.00",USA,Cold lead
+B2C,2023-04-18,Robinson-King,kylie.washington41@example.org,Head of Data,+1 202-555-0190,Kylie Washington,"€84,918.00",USA,New
+Partner,2022-04-30,Phillips-Dennis,carl.smith42@example.com,Junior Sales,+44 20 7946 0469,Carl Smith,"€172,628.95",UK,Active customer
+B2C,2026-08-30,Shaffer and Sons,benjamin.ward43@example.com,Junior Product,+1 202-555-0112,Benjamin Ward,"€77,772.95",USA,Former client
+B2B,2023-12-06,Smith-Williams,kevin.brown44@example.org,Senior Sales,+1 202.555.0199,Kevin Brown,"$157,232.95",U.S.,Won
+B2C,2024-06-02,Hawkins-Hughes,grace.taylor45@example.net,Junior Finance,+44 20 7946 0017,Grace Taylor,"€203,126.00",United Kingdom,SQL
+B2C,2026-11-06,Sparks-Jenkins,lindsay.clark46@example.org,Head of Sales,+1 (202) 555-0167,Lindsay Clark,"€56,692.50",U.S.,SQL
+B2C,2024-08-25,Kamdar Chemicals,amara.char47@example.org,Senior Finance,,Amara Char,"€24,199.50",Bharat,Former client
+B2C,2023-09-10,Yohannan Textiles,azaan.baria13@example.org,Lead Sales,,Azaan Baria,"$148,563.95",India,Cancelled
+B2B,2023-11-04,"Doyle, Bradford and Alexander",christina.atkins48@example.com,Head of Operations,+1 202-555-0116,Christina Atkins,"€102,266.95",U.S.,Active customer
+Partner,2021-01-31,Mani Pharmaceuticals,bhavini.sant49@example.com,Junior Finance,,Bhavini Sant,"$185,807.95",India,Cancelled
+Partner,2024-10-28,Smart LLC,victor.lee50@example.com,Lead Product,+44 20 7946 0270,Victor Lee,"$62,815.00",UK,New
+B2B,2022-07-05,Hunt Group,allan.hughes51@example.com,Lead Finance,+44 20 7946 0435,Allan Hughes,"€234,440.95",United Kingdom,Former client
+Partner,2026-09-14,"Chaney, Nguyen and Coleman",brenda.turner52@example.com,Head of Sales,+1 (202) 555-0123,Brenda Turner,"$219,190.00",U.S.,In negotiation
+B2B,2025-01-29,Ellis Ltd,danielle.khan53@example.org,Lead Sales,+44 20 7946 0096,Danielle Khan,"€141,759.95",UK,SQL
+B2B,2024-08-13,Jordan LLC,patrick.taylor54@example.com,Lead Product,+44 20 7946 0484,Patrick Taylor,"€40,832.00",UK,Cancelled
+B2C,2024-04-28,Vig Industries,daksha.master55@example.org,Senior Product,,Daksha Master,"€115,337.50",India,Active customer
+Partner,2021-07-21,Butler-Singh,glenn.wright56@example.net,Chief Sales,+44 20 7946 0518,Glenn Wright,"$155,131.00",United Kingdom,Cancelled
+B2B,2022-03-04,Harrison LLC,deanna.fernandez57@example.com,Junior Product,+1 202-555-0146,Deanna Fernandez,"€158,737.50",U.S.,Former client
+B2C,2020-02-25,Butcher-Anderson,aaron.houghton58@example.org,Chief Operations,+44 20 7946 0890,Aaron Houghton,"€63,156.95",United Kingdom,Former client
+Partner,2025-09-09,Hora Pharmaceuticals,jatin.prashad59@example.net,Lead Data,,Jatin Prashad,"$20,757.00",India,Cold lead
+B2C,2020-10-02,Hayes-Washington,zachary.thomas60@example.com,Lead Data,+1 202.555.0166,Zachary Thomas,"$26,008.50",USA,Won
+Partner,2023-06-08,Martin-Hunter,marc.matthews61@example.com,Junior Finance,+44 20 7946 0265,Marc Matthews,"$27,364.00",UK,SQL
+B2B,2020-05-28,Arnold-Kelly,steven.bailey62@example.org,Lead Operations,+1 (202) 555-0182,Steven Bailey,"$204,124.00",USA,Former client
+Partner,2023-04-02,Lewis-Peacock,jodie.palmer63@example.com,Junior Product,+44 20 7946 0933,Jodie Palmer,"€115,880.00",United Kingdom,New
+Partner,2020-11-20,"Hodgson, Richardson and Mitchell",james.winter64@example.org,Head of Sales,+44 20 7946 0910,James Winter,"€60,627.95",UK,In negotiation

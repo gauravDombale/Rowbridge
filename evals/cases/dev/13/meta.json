@@ -1,0 +1,14 @@
+{
+ "seed": 1012,
+ "damages": [
+  "ambiguous_dates",
+  "blank_tokens",
+  "last_first_names",
+  "phones_without_country",
+  "renamed_headers"
+ ],
+ "ambiguous": {
+  "phone": "GB",
+  "signup_date": "day_first"
+ }
+}

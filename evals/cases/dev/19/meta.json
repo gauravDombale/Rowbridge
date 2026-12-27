@@ -1,0 +1,12 @@
+{
+ "seed": 1018,
+ "damages": [
+  "blank_tokens",
+  "currency_signs",
+  "last_first_names",
+  "odd_delimiter",
+  "planted_instructions",
+  "renamed_headers"
+ ],
+ "ambiguous": {}
+}

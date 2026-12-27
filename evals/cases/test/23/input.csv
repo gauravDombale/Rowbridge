@@ -1,0 +1,76 @@
+val	since_dt	cust_st	cntct	em_addr	acct	Best Way To Call	desig	Mobile Number
+153.130,50	11 Aug 2025	Hot	Garcia, Austin	austin.garcia0@example.com	Haynes Group	(202) 555-0149	Head of Sales	275
+46.830,00	18 Mar 2021	Hot	Chavez, Felicia	felicia.chavez1@example.net	Marshall, Dean and White	202.555.0192	Junior Data	393
+217.414,95	13 Dec 2023	Enquiry	Johnson, Shane	shane.johnson2@example.net	Wheeler, Dean and Lee	202.555.0128	Senior Operations	904
+4.063,50	01 Feb 2024	Ex-customer	Brown, Kenneth	kenneth.brown3@example.net	Lopez Group	202.555.0125	Junior Operations	586
+107.222,00	10 Sep 2024	Left	Sanchez, Judy	Judy.Sanchez4@Example.Com	Edwards, Robinson and Fitzgerald	202.555.0142	Junior Product	235
+201.375,95	01 Jan 2023	Signed	Peterson, Carlos	carlos.peterson5@example.net	Russell Group	(202) 555-0160	Head of Operations	335
+92.668,50	15 Mar 2020	Hot	Watkins, Peter	peter.watkins6@example.org	Martin Ltd	202.555.0169	Lead Product	300
+249.421,95	14 Sep 2022	Left	Morgan, Mallory	mallory.morgan7@example.com	Morris, Edwards and Scott	202-555-0114	Lead Sales	439
+180.961,50	15 Oct 2025	Hot	Boyd, Carlos	carlos.boyd8@example.com	Peterson-Zuniga	(202) 555-0112	Chief Product	653
+184.232,95	08 Mar 2022	Signed	Lopez, Michael	michael.lopez9@example.net	Lee-Rice	202.555.0177	Head of Product	287
+238.941,95	12 Jan 2020	Uncontacted	Jimenez, James	james.jimenez10@example.net	Watkins Ltd	202.555.0190	Junior Operations	577
+47.995,50	02 Apr 2024	Left	Valdez, Danny	Danny.Valdez11@Example.Net	King-Mendoza	202-555-0189	Lead Operations	280
+209.392,00	25 Sep 2018	Signed	Graves, Eric	eric.graves12@example.com	Jordan PLC	202-555-0112	Senior Data	130
+98.430,95	24 May 2021	Uncontacted	Sandoval, Anthony	anthony.sandoval13@example.net	Glover LLC	(202) 555-0138	Lead Sales	312
+171.509,50	23 May 2026	Hot	Hodge, Jennifer	jennifer.hodge14@example.org	Douglas Group	(202) 555-0133	Junior Sales	967
+188.042,95	31 Mar 2025	Demo booked	Graham, Aimee	aimee.graham15@example.net	Morris-Villegas	202-555-0195	Chief Product	572
+22.147,00	03 Aug 2022	Enquiry	Allison, Stephanie	stephanie.allison16@example.net	Smith-Nichols	202-555-0151	Head of Product	325
+87.768,00	17 Jun 2022	Uncontacted	Nunez, Deborah	deborah.nunez17@example.net	Delgado, Thompson and Ramirez	202.555.0156	Lead Product	707
+210.507,95	06 Aug 2019	Ex-customer	Moore, Christopher	christopher.moore18@example.net	Garner-Young	202.555.0124	Junior Finance	305
+14.380,00	21 Jan 2024	Signed	Brown, Ricky	ricky.brown19@example.com	Russell-Hall	202-555-0100	Chief Sales	243
+6.932,50	21 Aug 2023	Uncontacted	Pope, Stephanie	stephanie.pope20@example.com	Cruz, Bowman and Andersen	202.555.0126	Lead Product	202
+185.898,95	01 Feb 2022	Uncontacted	Tucker, Jennifer	jennifer.tucker21@example.net	Brown, Miller and Grant	202.555.0133	Lead Finance	318
+119.913,00	07 Aug 2026	Signed	Diaz, Danielle	danielle.diaz22@example.org	Cobb Ltd	202.555.0162	Lead Finance	295
+61.461,95	23 Oct 2026	Enquiry	Jordan, Sonia	sonia.jordan23@example.com	Mitchell-Barnes	202.555.0159	Junior Product	236
+52.504,00	06 Jan 2021	Enquiry	Gonzalez, Joshua	joshua.gonzalez24@example.com	Rhodes, Perkins and Taylor	202-555-0107	Chief Product	451
+219.571,95	27 Mar 2024	Left	West, Andrew	Andrew.West25@Example.Net	Hernandez-Flores	(202) 555-0113	Chief Finance	249
+248.368,95	24 Feb 2024	Left	Weaver, Julian	julian.weaver26@example.net	Lara-Hamilton	202-555-0139	Chief Sales	260
+160.283,50	26 Dec 2022	Demo booked	Navarro, Katherine	katherine.navarro27@example.org	Sheppard and Sons	202-555-0128	Senior Sales	338
+168.739,95	10 Sep 2024	Ex-customer	Shields, Susan	susan.shields28@example.net	Warren, Allen and Perez	(202) 555-0195	Chief Finance	580
+57.052,00	28 Oct 2024	Left	Mayo, Deborah	deborah.mayo29@example.com	George Group	202-555-0122	Junior Product	256
+179.409,00	12 Jul 2021	Signed	Smith, Amanda	amanda.smith30@example.org	Smith-Sullivan	(202) 555-0143	Junior Finance	216
+165.023,95	03 May 2021	Uncontacted	Mayer, Amanda	amanda.mayer31@example.org	Turner, Pruitt and Welch	202.555.0191	Lead Finance	433
+201.299,95	14 Mar 2019	Demo booked	Khan, Kelli	kelli.khan32@example.org	Love, Stewart and Whitehead	(202) 555-0155	Lead Data	536
+77.838,00	20 Mar 2022	Left	Gardner, Stephanie	Stephanie.Gardner33@Example.Com	Bennett, Delacruz and Cabrera	202-555-0169	Head of Operations	265
+219.667,95	05 Jun 2023	Hot	Moore, Michael	michael.moore34@example.com	Wilson, Lopez and Jones	(202) 555-0163	Lead Finance	648
+234.865,00	20 Mar 2021	Signed	Hurst, Christopher	christopher.hurst35@example.net	Murphy, Thomas and Sherman	202.555.0162	Senior Operations	616
+58.757,50	22 Feb 2024	Ex-customer	Ferguson, Patricia	patricia.ferguson36@example.org	Hayden, Poole and Johnson	202.555.0189	Chief Finance	329
+1.709,50	20 Dec 2018	Paying	Williams, Alvin	Alvin.Williams37@Example.Com	Rios-Cook	202.555.0108	Head of Product	760
+24.570,50	01 May 2023	Uncontacted	Walton, Christopher	christopher.walton38@example.org	Perez-Smith	202-555-0178	Junior Data	505
+125.126,50	13 Dec 2020	Left	Lawrence, Logan	logan.lawrence39@example.net	Howard, Marshall and Kelly	(202) 555-0160	Chief Sales	218
+233.914,95	01 Dec 2020	Ex-customer	Holland, Caroline	caroline.holland40@example.org	Patterson Ltd	202.555.0137	Head of Operations	841
+137.642,50	07 Oct 2021	Hot	Smith, Brian	brian.smith41@example.net	Harper-Torres	(202) 555-0189	Junior Operations	492
+94.023,95	22 Jan 2026	Hot	Kennedy, Heather	Heather.Kennedy42@Example.Com	Diaz Group	(202) 555-0149	Chief Sales	687
+219.089,95	13 Feb 2024	Ex-customer	Durham, Kelsey	kelsey.durham43@example.net	Bishop, Jenkins and Hart	202-555-0105	Chief Sales	388
+135.257,00	22 Dec 2022	Left	Martin, Phillip	phillip.martin44@example.net	Robinson, Paul and Romero	202-555-0151	Lead Sales	362
+128.914,50	18 Oct 2025	Uncontacted	Torres, Jorge	jorge.torres45@example.org	Stevens, Beasley and Brown	(202) 555-0174	Head of Finance	209
+242.111,50	30 Mar 2026	Hot	Duncan, Jessica	jessica.duncan46@example.net	Smith Ltd	(202) 555-0187	Senior Sales	224
+169.435,95	24 Nov 2018	Left	Jackson, Antonio	antonio.jackson47@example.org	Harris and Sons	202.555.0129	Lead Operations	879
+70.131,50	06 Aug 2023	Enquiry	Gomez, Lindsey	lindsey.gomez48@example.com	Lee LLC	(202) 555-0155	Chief Data	202
+200.782,95	27 Dec 2025	Left	Coleman, Karina	karina.coleman49@example.com	Reyes-Archer	(202) 555-0125	Chief Product	843
+51.350,95	03 Jan 2025	Ex-customer	Alvarado, Bianca	bianca.alvarado50@example.net	Murphy-Turner	202-555-0179	Chief Operations	100
+237.707,50	08 Jun 2024	Hot	Thomas, Phillip	phillip.thomas51@example.com	Kemp, Mercer and Fox	(202) 555-0139	Senior Data	498
+205.507,00	17 Jul 2020	Left	Ochoa, Emily	emily.ochoa52@example.org	Hernandez-Arias	(202) 555-0199	Junior Sales	367
+188.410,50	16 Jan 2019	Paying	Campbell, Matthew	matthew.campbell53@example.org	Holder-Olson	(202) 555-0145	Head of Sales	676
+108.289,50	21 Nov 2025	Enquiry	Nelson, Kevin	kevin.nelson54@example.org	Howard-Hernandez	202-555-0158	Chief Sales	713
+147.698,50	26 Sep 2026	Ex-customer	Mccarthy, Jessica	jessica.mccarthy55@example.com	Proctor-Duke	202-555-0145	Senior Finance	724
+160.557,50	17 Apr 2023	Enquiry	Burns, Steven	steven.burns56@example.net	Kennedy LLC	(202) 555-0179	Senior Data	738
+218.870,95	22 Jan 2022	Hot	Cummings, Jacqueline	jacqueline.cummings57@example.net	Crawford, Lindsey and Jackson	202-555-0113	Junior Product	627
+15.360,00	07 Nov 2020	Demo booked	Burgess, Timothy	timothy.burgess58@example.net	Hanson and Sons	202.555.0105	Senior Operations	135
+38.437,00	30 Nov 2018	Demo booked	Dickerson, Daniel	daniel.dickerson59@example.org	Olson-Orr	202-555-0147	Lead Operations	991
+106.166,50	11 Nov 2021	Left	James, Daniel	daniel.james60@example.net	Gardner LLC	202-555-0135	Head of Product	694
+7.520,00	21 Dec 2020	Enquiry	Hicks, Robert	robert.hicks61@example.net	Garcia-Allen	202-555-0112	Senior Finance	700
+35.189,00	15 Oct 2025	Demo booked	Gould, Johnny	johnny.gould62@example.com	Brown, Campbell and Miller	(202) 555-0128	Junior Data	252
+89.940,95	12 Sep 2025	Paying	Mooney, Joshua	joshua.mooney63@example.net	Friedman Group	(202) 555-0167	Junior Operations	546
+112.995,00	15 Jun 2024	Left	Rose, Jeffery	jeffery.rose64@example.com	Cohen, Rogers and Hardy	(202) 555-0182	Head of Sales	817
+124.440,00	29 May 2020	Ex-customer	Thompson, Walter	Walter.Thompson65@Example.Net	Henry-Hall	202.555.0167	Head of Data	381
+23.796,50	21 Aug 2023	Signed	Howard, Kyle	kyle.howard66@example.com	Johnson Inc	202-555-0185	Junior Finance	770
+207.804,50	18 Sep 2022	Ex-customer	Waters, Ashley	ashley.waters67@example.org	Long, Davis and Henderson	(202) 555-0127	Head of Product	261
+211.128,95	09 Oct 2022	Hot	Lee, Brandon	Brandon.Lee68@Example.Net	Miller, Perry and Taylor	202.555.0172	Chief Finance	102
+118.533,50	17 Mar 2024	Enquiry	Pearson, Hannah	hannah.pearson69@example.org	Adams-Brown	202-555-0146	Senior Data	379
+121.669,00	11 Sep 2021	Uncontacted	Brown, Elizabeth	elizabeth.brown70@example.org	Stewart and Sons	(202) 555-0127	Senior Product	190
+28.565,00	19 Nov 2024	Signed	Potter, Jean	Jean.Potter71@Example.Com	Reed PLC	202-555-0170	Chief Operations	852
+47.360,00	04 Aug 2024	Uncontacted	Graham, Samantha	samantha.graham72@example.net	James Ltd	202.555.0170	Head of Finance	757
+249.515,50	25 Dec 2021	Demo booked	Russell, Robert	robert.russell73@example.net	Williamson-Harrington	202-555-0181	Lead Finance	385
+21.161,95	07 Dec 2025	Uncontacted	Krause, Jenna	Jenna.Krause74@Example.Com	Castaneda, Welch and Villa	(202) 555-0161	Lead Product	185

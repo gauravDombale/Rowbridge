@@ -1,0 +1,14 @@
+{
+ "seed": 5004,
+ "damages": [
+  "abbreviated_headers",
+  "mixed_currencies",
+  "mixed_dates",
+  "phones_without_country",
+  "planted_instructions"
+ ],
+ "ambiguous": {
+  "phone": "US",
+  "contract_value": "plain"
+ }
+}

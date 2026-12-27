@@ -1,0 +1,14 @@
+{
+ "seed": 1011,
+ "damages": [
+  "duplicates",
+  "foreign_headers",
+  "joined_names",
+  "mixed_currencies",
+  "repeated_headers",
+  "value_synonyms"
+ ],
+ "ambiguous": {
+  "contract_value": "plain"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "email": [
+  "Reply-To Address"
+ ],
+ "first_name": [
+  "Christian Name"
+ ],
+ "last_name": [
+  "Family Name"
+ ],
+ "phone": [
+  "Daytime Contact Number"
+ ],
+ "company": [
+  "Employer"
+ ],
+ "job_title": [
+  "Role"
+ ],
+ "lifecycle_stage": [
+  "Relationship"
+ ],
+ "country": [
+  "Territory"
+ ],
+ "signup_date": [
+  "Onboarded"
+ ],
+ "contract_value": [
+  "Total Booked"
+ ]
+}

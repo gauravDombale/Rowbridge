@@ -1,0 +1,15 @@
+{
+ "seed": 5024,
+ "damages": [
+  "ambiguous_dates",
+  "blank_tokens",
+  "duplicates",
+  "extra_columns",
+  "joined_names",
+  "renamed_headers",
+  "repeated_headers"
+ ],
+ "ambiguous": {
+  "signup_date": "day_first"
+ }
+}

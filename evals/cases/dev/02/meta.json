@@ -1,0 +1,12 @@
+{
+ "seed": 1001,
+ "damages": [
+  "abbreviated_headers",
+  "blank_tokens",
+  "european_numbers",
+  "extra_columns",
+  "joined_names",
+  "misleading_headers"
+ ],
+ "ambiguous": {}
+}

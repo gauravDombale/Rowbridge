@@ -1,0 +1,12 @@
+{
+ "seed": 5000,
+ "damages": [
+  "blank_tokens",
+  "currency_signs",
+  "renamed_headers",
+  "repeated_headers",
+  "title_rows",
+  "value_synonyms"
+ ],
+ "ambiguous": {}
+}

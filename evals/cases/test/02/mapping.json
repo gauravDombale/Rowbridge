@@ -1,0 +1,32 @@
+{
+ "email": [
+  "Write To"
+ ],
+ "first_name": [
+  "cntct"
+ ],
+ "last_name": [
+  "cntct"
+ ],
+ "phone": [
+  "mob"
+ ],
+ "company": [
+  "cmpy"
+ ],
+ "job_title": [
+  "desig"
+ ],
+ "lifecycle_stage": [
+  "cust_st"
+ ],
+ "country": [
+  "ctr"
+ ],
+ "signup_date": [
+  "since_dt"
+ ],
+ "contract_value": [
+  "ctr_val"
+ ]
+}

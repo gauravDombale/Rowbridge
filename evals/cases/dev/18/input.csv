@@ -1,0 +1,50 @@
+Estado	Importe	Owner	Nombre completo	País	Cargo	Fecha de alta	Correo electrónico	Last Contacted	Teléfono	Empresa	Record ID
+Churned	239.329,00	Sam	Antoine, Adrien	FR	Chief Product	01/02/2023	Adrien.Antoine0@Example.Org	2026-10-30		Lacroix Lopez S.A.	100000
+Qualified	131.620,00	Sam	Thompson, Georgia	GB	Head of Data	01/01/2026	georgia.thompson1@example.net	2026-10-21	+44 20 7946 0478	Clarke, Brookes and Edwards	100007
+Qualified	38.470,50	Sam	Daly, Dorothy	GB	Junior Product	2021-12-04	dorothy.daly2@example.com	2026-11-27	+44 20 7946 0286	Williams Ltd	100014
+Customer	204.910,00	Alex	Walker, Yvonne	GB	Senior Data	2022-06-03	yvonne.walker3@example.org	2026-10-29	+44 20 7946 0109	Lewis-Baxter	100021
+Lead	102.544,50	Kim	Texier, Chantal	FR	Chief Operations	08/03/2019	chantal.texier4@example.com	2026-11-25		Faure Launay SA	100028
+Lead	30.549,00	Kim	Laporte, Nicolas	FR	Lead Sales	2023-11-06	nicolas.laporte5@example.org	2026-11-14		Coste	100035
+Churned	149.031,00	Sam	Robinson, Judith	GB	Lead Operations	09/06/2023	judith.robinson6@example.net	2026-10-03	+44 20 7946 0701	Cooper-Pearson	100042
+Customer	185.683,95	Kim	Dyer, Michael	US	Head of Finance	2018-11-03	michael.dyer7@example.com	2026-10-27	+1 202.555.0194	Rangel Inc	100049
+Lead	109.926,95	Alex	Delattre, Jérôme	FR	Chief Finance	05/01/2024	Jerome.Delattre8@Example.Net	2026-10-12		Gros Benard et Fils	100056
+Qualified	227.518,00	Kim	Mathieu, Adrienne	FR	Head of Sales	2019-08-08	adrienne.mathieu9@example.org	2026-11-10		Alexandre Girard S.A.	100063
+Customer	84.469,95	Alex	Poirier, Olivie	FR	Junior Data	2026-07-04	Olivie.Poirier10@Example.Org	2026-11-23		Le Roux	100070
+Qualified	124.211,95	Alex	Byrd, Dawn	US	Junior Data	12/08/2020	dawn.byrd11@example.org	2026-11-16	+1 202.555.0170	Reyes PLC	100077
+Lead	239.229,50	Kim	Mahe, Michel	FR	Lead Sales	03/08/2026	michel.mahe12@example.com	2026-10-31		Delattre	100084
+Qualified	119.588,95	Sam	King, Angela	US	Junior Finance	2019-05-09	angela.king13@example.net	2026-11-06	+1 202-555-0132	Stewart-Thomas	100091
+Customer	144.815,00	Sam	Fleming, Jennifer	US	Chief Operations	09/02/2025	Jennifer.Fleming14@Example.Com	2026-10-10	+1 (202) 555-0118	Pacheco-Rios	100098
+Churned	24.935,95	Sam	Chan, David	US	Head of Sales	10/11/2021	david.chan15@example.com	2026-11-12	+1 202.555.0123	Koch, Young and Cain	100105
+Qualified	144.204,95	Kim	Cole, James	US	Senior Finance	07/08/2022	james.cole16@example.com	2026-10-10	+1 202-555-0115	Liu Inc	100112
+Churned	115.813,50	Sam	Curtis, Jack	GB	Chief Product	2025-12-01	jack.curtis17@example.com	2026-11-09	+44 20 7946 0570	Harrison-Owen	100119
+Churned	115.813,50	Kim	Curtis, Jack	GB	Chief Operations	2025-12-01	jack.curtis17@example.com	2026-10-28	+44 20 7946 0570	Harrison-Owen	100126
+Lead	55.593,50	Alex	Jones, Christopher	GB	Lead Product	04/04/2021	christopher.jones18@example.com	2026-10-13	+44 20 7946 0647	Nixon, Wood and Lloyd	100133
+Qualified	226.684,00	Kim	Miller, George	US	Head of Data	2022-03-06	george.miller39@example.org	2026-11-18	+1 (202) 555-0104	Villarreal-Gregory	100140
+Qualified	187.863,00	Kim	Walker, Gregory	GB	Senior Finance	2019-11-05	gregory.walker19@example.com	2026-11-15	+44 20 7946 0489	Price Group	100147
+Customer	180.792,50	Sam	Mendoza, Robin	US	Head of Finance	2020-12-04	robin.mendoza20@example.org	2026-10-03	+1 202-555-0182	Howard LLC	100154
+Qualified	121.549,95	Kim	Green, Ross	GB	Head of Data	07/03/2026	ross.green21@example.net	2026-11-27	+44 20 7946 0890	Johnson, Barber and Davies	100161
+Lead	130.693,95	Alex	Brooks, Ashley	US	Senior Data	01/03/2023	ashley.brooks22@example.net	2026-11-27	+1 (202) 555-0193	Smith, Foster and Hart	100168
+Customer	202.585,50	Alex	Moore, Melissa	US	Chief Product	12/01/2021	melissa.moore23@example.com	2026-11-12	+1 (202) 555-0111	Sanders, Brown and Mathis	100175
+Qualified	249.290,00	Alex	Burke, Beth	GB	Junior Sales	12/08/2021	beth.burke24@example.net	2026-11-06	+44 20 7946 0633	Farrell, Evans and Collins	100182
+Customer	171.116,00	Sam	Johnston, Lynn	GB	Head of Sales	2018-10-10	lynn.johnston25@example.net	2026-10-17	+44 20 7946 0836	Page-Murphy	100189
+Qualified	119.588,95	Kim	King, Angela	US	Junior Finance	05/09/2019	angela.king13@example.net	2026-11-27	+1 202-555-0132	Stewart-Thomas	100196
+Qualified	190.561,95	Sam	Hutchinson, Kayla	US	Chief Sales	2019-11-04	kayla.hutchinson26@example.com	2026-11-14	+1 202-555-0127	Fuentes Inc	100203
+Lead	201.877,95	Alex	Richards, Luke	GB	Chief Product	2019-08-01	Luke.Richards27@Example.Com	2026-11-05	+44 20 7946 0248	Dennis, Webb and Newman	100210
+Lead	28.276,50	Kim	Johnson, Patrick	US	Junior Sales	2026-01-07	patrick.johnson28@example.org	2026-11-30	+1 202.555.0152	Hudson LLC	100217
+Churned	249.570,50	Alex	Stanley, Randall	US	Lead Operations	2024-06-01	randall.stanley29@example.com	2026-11-25	+1 (202) 555-0135	Robertson-Hall	100224
+Customer	165.712,00	Kim	Pratt, Chelsea	GB	Chief Data	2025-03-02	chelsea.pratt30@example.com	2026-11-15	+44 20 7946 0499	Bishop, Hobbs and Nixon	100231
+Lead	230.339,00	Sam	Schneider, Katherine	US	Junior Sales	02/06/2019	katherine.schneider31@example.net	2026-10-29	+1 (202) 555-0112	Wilson-Miller	100238
+Qualified	235.627,50	Sam	Holloway, Marie	GB	Head of Product	2019-06-02	marie.holloway32@example.net	2026-10-03	+44 20 7946 0186	Clark, Hope and Bennett	100245
+Lead	74.277,95	Alex	Faure, Marianne	FR	Senior Data	2021-07-08	marianne.faure33@example.com	2026-10-11		Fischer	100252
+Lead	208.017,50	Kim	Newton, Hollie	GB	Junior Product	03/03/2021	hollie.newton34@example.com	2026-11-03	+44 20 7946 0396	Hussain-Burke	100259
+Qualified	242.867,00	Sam	Brady, Amanda	GB	Junior Data	03/03/2022	amanda.brady35@example.org	2026-11-16	+44 20 7946 0253	Saunders Group	100266
+Lead	47.927,50	Kim	Coste, Gabrielle	FR	Head of Operations	2025-03-03	gabrielle.coste36@example.org	2026-11-08		Fournier et Fils	100273
+Lead	133.022,50	Sam	Friedman, William	US	Junior Finance	2019-09-04	william.friedman37@example.net	2026-10-17	+1 (202) 555-0140	Carter Inc	100280
+Lead	202.360,50	Kim	Jones, Alison	GB	Junior Data	2019-08-07	alison.jones38@example.org	2026-11-27	+44 20 7946 0391	Jones, Sheppard and Martin	100287
+Qualified	226.684,00	Sam	Miller, George	US	Junior Data	03/06/2022	george.miller39@example.org	2026-11-11	+1 (202) 555-0104	Villarreal-Gregory	100294
+Customer	93.571,95	Sam	Scott, Luke	GB	Chief Finance	2026-01-05	luke.scott40@example.net	2026-10-06	+44 20 7946 0401	Bell-Thomas	100301
+Customer	185.973,50	Alex	Nicholson, Bethany	US	Lead Operations	2019-09-11	bethany.nicholson41@example.com	2026-10-13	+1 202-555-0194	Miller-Gonzales	100308
+Qualified	199.897,50	Sam	Fouquet, Laurent	FR	Chief Finance	2025-02-12	laurent.fouquet42@example.com	2026-11-24		Laine	100315
+Churned	68.305,00	Kim	Chauvin, Jérôme	FR	Lead Product	2020-06-08	Jerome.Chauvin43@Example.Net	2026-10-22		Lamy	100322
+Churned	210.717,95	Sam	Horton, Philip	US	Chief Finance	2025-09-11	philip.horton44@example.com	2026-11-06	+1 202-555-0146	Anderson Inc	100329
+Qualified	37.254,50	Alex	Farrell, Rachel	US	Head of Product	2021-03-04	Rachel.Farrell45@Example.Com	2026-10-16	+1 202-555-0130	Saunders-Lewis	100336

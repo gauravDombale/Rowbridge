@@ -1,0 +1,32 @@
+{
+ "email": [
+  "e-mail addr"
+ ],
+ "first_name": [
+  "cust_nm"
+ ],
+ "last_name": [
+  "cust_nm"
+ ],
+ "phone": [
+  "ph"
+ ],
+ "company": [
+  "Works For"
+ ],
+ "job_title": [
+  "jt"
+ ],
+ "lifecycle_stage": [
+  "stg"
+ ],
+ "country": [
+  "cntry_cd"
+ ],
+ "signup_date": [
+  "reg_dt"
+ ],
+ "contract_value": [
+  "acv"
+ ]
+}

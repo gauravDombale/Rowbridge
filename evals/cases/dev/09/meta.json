@@ -1,0 +1,16 @@
+{
+ "seed": 1008,
+ "damages": [
+  "foreign_headers",
+  "joined_names",
+  "mixed_currencies",
+  "odd_encoding",
+  "phones_without_country",
+  "title_rows",
+  "value_synonyms"
+ ],
+ "ambiguous": {
+  "phone": "US",
+  "contract_value": "plain"
+ }
+}

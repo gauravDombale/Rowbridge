@@ -1,0 +1,55 @@
+Full Name,Deal Value,Account Name,Country,Registered,Status,Primary Email,Primary Email,Direct Line
+"Wood, Mario","48,085.00", ,United States,"Mar 31, 2019",Cancelled,mario.wood0@example.org,no,+1 202.555.0125
+,"185,122.00",Johnson-Mitchell,Great Britain,"Jun 30, 2021",In negotiation,peter.wood25@example.org,no,+44 20 7946 0716
+"Roberts, Georgia",NA,Morris-Kelly,United Kingdom,"Apr 06, 2025",New,georgia.roberts1@example.org,yes,+44 20 7946 0731
+"Williams, Dale","42,112.50","Yates, Kennedy and Morley",United Kingdom,"Oct 29, 2018",Won,dale.williams2@example.com,no,+44 20 7946 0557
+"Yoder, Jennifer","51,042.50",-,USA,"Nov 07, 2026",Prospect,jennifer.yoder3@example.org,yes,n/a
+"Walker, Glenn","234,807.00",Allen-Collier,United Kingdom,"Apr 13, 2023",Cancelled,glenn.walker4@example.net,no,+44 20 7946 0233
+"Clayton, Warren",NA,Mueller Inc,United States,"Aug 24, 2022",-,warren.clayton5@example.org,yes,+1 (202) 555-0146
+"Curry, Julian","214,365.00","Vance, Smith and Ross",,"Apr 02, 2026",Won,julian.curry6@example.com,yes,None
+"Jones, Shelley",None,Hill Inc,null,"Jun 12, 2025",Won,shelley.jones7@example.com,yes,null
+"Peacock, Nathan",NA,"Greenwood, Williams and Parkinson",United Kingdom,"Mar 02, 2019",SQL,nathan.peacock8@example.com,no,+44 20 7946 0923
+"Smith, Roy","26,082.50",Lutz and Sons,USA,"Jul 02, 2023",SQL,roy.gilbert9@example.org,no,+1 (202) 555-0141
+"Reed, Vincent",NA,Taylor Ltd,Great Britain,"Dec 11, 2019",Prospect,vincent.reed10@example.org,no,+44 20 7946 0384
+"Johnson, Adam",n/a,Shaffer PLC,United States,"Aug 07, 2024",SQL,adam.johnson11@example.com,no,+1 (202) 555-0113
+"Randall, Nancy","169,082.95",Palmer and Sons,United States,"Jun 02, 2020",In negotiation,nancy.randall41@example.org,yes,+1 202.555.0148
+"Ford, Gregory",null,Middleton LLC,United Kingdom,"Sep 15, 2020",New,gregory.ford12@example.org,no,+44 20 7946 0214
+"Flowers, Antonio","22,482.50",Duncan-Allen,United States,"Jan 30, 2025",None,antonio.flowers13@example.com,yes,+1 202.555.0198
+"Hines, Brenda",,Robinson Inc,United States,"Oct 22, 2018",New,brenda.hines14@example.com,no,+1 202-555-0127
+"Henry, Graham","125,378.00",Rahman-Lee,Great Britain,"Apr 01, 2025",SQL,graham.henry15@example.net,yes,+44 20 7946 0543
+"Lee, Charles","196,099.95",n/a,USA,"Jan 18, 2021",Lost,charles.lee16@example.org,no,+1 202-555-0190
+"Jones, Robin","6,407.50",Taylor Group,USA,"Apr 12, 2019",In negotiation,robin.jones17@example.org,yes,+1 (202) 555-0108
+"Jensen, Martin","2,411.00",Hill LLC,United States,"Aug 05, 2023",SQL,martin.jensen18@example.com,no,+1 (202) 555-0142
+"Rattan, Damini","242,209.50",Majumdar Pharmaceuticals Pvt. Ltd.,Bharat,"Jan 29, 2020",Cancelled,None,yes,-
+"Lee, Leslie","157,930.95",Frost LLC,United Kingdom,"Aug 04, 2019",-,leslie.lee20@example.net,yes,+44 20 7946 0156
+"Johnson, Joanna","246,714.50","Bell, Frost and Clayton",United Kingdom,"Jan 06, 2023",Active customer,joanna.johnson21@example.com,yes,+44 20 7946 0260
+"Ahmed, Terence","74,826.00","Jones, Hargreaves and Lee",Great Britain,"Dec 13, 2019",Lost,terence.ahmed22@example.com,no,+44 20 7946 0185
+"Rodriguez, Jim","59,372.50",White-Wu,United States,"May 31, 2025",Lost,jim.rodriguez23@example.org,no, 
+"Robbins, George",,"Parker, White and Gonzalez",USA,"Nov 25, 2020",New,George.Robbins24@Example.Com,yes,+1 202.555.0144
+"Wood, Peter","185,122.00",Johnson-Mitchell,Great Britain,"Jun 30, 2021",SQL,peter.wood25@example.org,no,+44 20 7946 0716
+"Hargreaves, Katie","106,570.95", ,United Kingdom,"Feb 13, 2022",New,katie.hargreaves26@example.org,no,+44 20 7946 0010
+"Khurana, Theodore","204,362.95",None,Bharat,"Oct 22, 2020",Lost,theodore.khurana27@example.com,yes,null
+NA,"117,533.50",Setty Agencies Pvt. Ltd.,IND,"Apr 05, 2022",Won,None,no, 
+"Skinner, Lawrence",n/a,Campbell-Clarke,Great Britain,"Feb 10, 2024",Prospect,lawrence.skinner29@example.com,yes,+44 20 7946 0729
+"Smith, Stewart","130,532.50",Hall Ltd,United Kingdom,"Jul 12, 2026",In negotiation,stewart.perkins30@example.com,yes,+44 20 7946 0770
+"Mullins, David","65,284.00","Little, Rowe and Davis",USA,"Feb 26, 2024",Active customer,david.mullins31@example.com,yes,NA
+ ,"82,754.95",Francis Ltd,USA,"Jul 14, 2024",New,andrew.martinez32@example.com,no,NA
+"Roberts, Georgia","200,637.95",Morris-Kelly,Great Britain,,New,georgia.roberts1@example.org,no,+44 20 7946 0731
+"Smith, David","114,073.95","Ware, Bauer and Holloway",NA,"May 20, 2024",In negotiation,david.wall33@example.com,yes,NA
+"Davis, Douglas","51,165.95",Smith and Sons,n/a,"May 10, 2021",Lost,douglas.davis34@example.com,no,
+"Brooks, Ann","127,957.95","Kemp, Williams and Anderson",United Kingdom,"Mar 17, 2019",Active customer,Ann.Brooks35@Example.Org,no,+44 20 7946 0093
+"Delgado, Edwin","57,938.00","Kaufman, Cooper and Turner",United States,"Nov 30, 2022",Cancelled,edwin.delgado36@example.org,yes,+1 202.555.0107
+"Ganesan, Vedant","247,172.50",Keer Industries Pvt. Ltd.,Bharat,"Oct 25, 2020",Won,vedant.ganesan37@example.net,yes,-
+"Smith, Laura","199,594.95",Reyes and Sons,United States,"Jun 04, 2020",Prospect,laura.smith38@example.net,yes,+1 202-555-0147
+"Smith, Karl","147,808.95",n/a,United Kingdom,"Jul 28, 2020",Active customer,karl.smith39@example.net,yes,+44 20 7946 0466
+"Hunt, Laura","131,423.00","Clark, Simmons and Stewart",United States,"Aug 23, 2022",Won,laura.hunt40@example.com,yes,-
+"Randall, Nancy",NA,Palmer and Sons,USA,"Jun 02, 2020",In negotiation,nancy.randall41@example.org,no,+1 (202) 555-0148
+"Campbell, Steven","43,954.00",Mitchell-Arnold,USA,"Dec 20, 2024",In negotiation,steven.campbell42@example.org,yes,null
+"Collins, John",-,Wilkerson Inc,USA,"Nov 05, 2024",In negotiation,john.collins43@example.org,no,NA
+"Gilbert, Roy",,Lutz and Sons,USA,"Jul 02, 2023",SQL,roy.gilbert9@example.org,no,+1 202-555-0141
+"Cherian, Urishilla","162,284.50",Gulati Exports,IND,"Sep 18, 2023",In negotiation,None,no,n/a
+"Lozano, Kristin","96,549.95","Young, Sanchez and Benson",USA,"Nov 30, 2018",Active customer,null,yes,+1 202-555-0180
+"Smith, Ria","216,161.95",n/a,IND,,SQL,ria.vala46@example.net,no,n/a
+"Swaminathan, Simon","196,969.95",Rajagopalan Agencies Pvt. Ltd.,Bharat,"Apr 28, 2023",Prospect,simon.swaminathan47@example.org,no,
+"Smith, Charles","201,133.50","Foster, Campbell and Graham",USA,"Oct 01, 2019",In negotiation,charles.alexander48@example.org,no,+1 202-555-0124
+"Smith, Victoria",,Watkins Ltd,United Kingdom,"Jun 08, 2021",Won,victoria.king49@example.net,no,+44 20 7946 0590

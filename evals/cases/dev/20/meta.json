@@ -1,0 +1,14 @@
+{
+ "seed": 1019,
+ "damages": [
+  "abbreviated_headers",
+  "blank_tokens",
+  "european_numbers",
+  "last_first_names",
+  "phones_without_country",
+  "repeated_headers"
+ ],
+ "ambiguous": {
+  "phone": "GB"
+ }
+}

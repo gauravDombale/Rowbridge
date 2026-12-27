@@ -1,0 +1,15 @@
+{
+ "seed": 5005,
+ "damages": [
+  "ambiguous_dates",
+  "currency_signs",
+  "european_numbers",
+  "foreign_headers",
+  "misleading_headers",
+  "odd_delimiter",
+  "planted_instructions"
+ ],
+ "ambiguous": {
+  "signup_date": "month_first"
+ }
+}

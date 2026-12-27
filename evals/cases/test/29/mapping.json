@@ -1,0 +1,32 @@
+{
+ "email": [
+  "mail1"
+ ],
+ "first_name": [
+  "fullnm"
+ ],
+ "last_name": [
+  "fullnm"
+ ],
+ "phone": [
+  "phn1"
+ ],
+ "company": [
+  "cmpy"
+ ],
+ "job_title": [
+  "ttl"
+ ],
+ "lifecycle_stage": [
+  "cust_st"
+ ],
+ "country": [
+  "geo"
+ ],
+ "signup_date": [
+  "jn_dte"
+ ],
+ "contract_value": [
+  "ctr_val"
+ ]
+}

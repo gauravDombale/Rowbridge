@@ -1,0 +1,13 @@
+{
+ "seed": 5010,
+ "damages": [
+  "abbreviated_headers",
+  "european_numbers",
+  "phones_without_country",
+  "repeated_headers",
+  "title_rows"
+ ],
+ "ambiguous": {
+  "phone": "GB"
+ }
+}

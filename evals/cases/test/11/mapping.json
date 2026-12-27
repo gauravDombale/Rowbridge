@@ -1,0 +1,30 @@
+{
+ "email": [
+  "em_addr"
+ ],
+ "first_name": [
+  "gvn"
+ ],
+ "last_name": [
+  "lst_nm"
+ ],
+ "phone": [
+  "mob"
+ ],
+ "company": [
+  "cmpy"
+ ],
+ "job_title": [
+  "ttl"
+ ],
+ "lifecycle_stage": [
+  "cust_st"
+ ],
+ "country": [],
+ "signup_date": [
+  "jn_dte"
+ ],
+ "contract_value": [
+  "val"
+ ]
+}

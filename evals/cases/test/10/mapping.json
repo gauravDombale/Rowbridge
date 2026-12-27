@@ -1,0 +1,32 @@
+{
+ "email": [
+  "Electronic Mail"
+ ],
+ "first_name": [
+  "Attendee"
+ ],
+ "last_name": [
+  "Attendee"
+ ],
+ "phone": [
+  "Telephone"
+ ],
+ "company": [
+  "Business"
+ ],
+ "job_title": [
+  "Occupation"
+ ],
+ "lifecycle_stage": [
+  "Standing"
+ ],
+ "country": [
+  "Based In"
+ ],
+ "signup_date": [
+  "Onboarded"
+ ],
+ "contract_value": [
+  "Yearly Fee"
+ ]
+}

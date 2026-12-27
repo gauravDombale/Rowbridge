@@ -1,0 +1,738 @@
+[
+ {
+  "row_number": 2,
+  "status": "ready",
+  "clean": {
+   "email": "patricia.simmons0@example.com",
+   "first_name": "Patricia",
+   "last_name": "Simmons",
+   "phone": "+12025550147",
+   "company": "Kerr, Grant and Myers",
+   "job_title": "Chief Product",
+   "lifecycle_stage": "customer",
+   "country": "US",
+   "signup_date": "2019-01-06",
+   "contract_value": "220304.00"
+  }
+ },
+ {
+  "row_number": 3,
+  "status": "ready",
+  "clean": {
+   "email": "gerard.wagner1@example.com",
+   "first_name": "Gérard",
+   "last_name": "Wagner",
+   "phone": null,
+   "company": "Blot Hernandez S.A.R.L.",
+   "job_title": "Lead Sales",
+   "lifecycle_stage": "lead",
+   "country": "FR",
+   "signup_date": "2019-10-09",
+   "contract_value": "15512.00"
+  }
+ },
+ {
+  "row_number": 4,
+  "status": "ready",
+  "clean": {
+   "email": "natalie.johnson2@example.net",
+   "first_name": "Natalie",
+   "last_name": "Johnson",
+   "phone": "+442079460158",
+   "company": "Miller Inc",
+   "job_title": "Head of Operations",
+   "lifecycle_stage": "churned",
+   "country": "GB",
+   "signup_date": "2021-05-20",
+   "contract_value": "244999.50"
+  }
+ },
+ {
+  "row_number": 5,
+  "status": "ready",
+  "clean": {
+   "email": "julie.delaunay3@example.net",
+   "first_name": "Julie",
+   "last_name": "Delaunay",
+   "phone": null,
+   "company": "Lopez Hardy S.A.",
+   "job_title": "Head of Finance",
+   "lifecycle_stage": "churned",
+   "country": "FR",
+   "signup_date": "2020-10-21",
+   "contract_value": "81701.95"
+  }
+ },
+ {
+  "row_number": 6,
+  "status": "ready",
+  "clean": {
+   "email": "paul.santos4@example.org",
+   "first_name": "Paul",
+   "last_name": "Santos",
+   "phone": null,
+   "company": "Mckay and Sons",
+   "job_title": "Chief Product",
+   "lifecycle_stage": "customer",
+   "country": "US",
+   "signup_date": "2018-10-09",
+   "contract_value": "116332.00"
+  }
+ },
+ {
+  "row_number": 7,
+  "status": "ready",
+  "clean": {
+   "email": "emma.barrett5@example.org",
+   "first_name": "Emma",
+   "last_name": "Barrett",
+   "phone": null,
+   "company": "James-Morgan",
+   "job_title": null,
+   "lifecycle_stage": "lead",
+   "country": "GB",
+   "signup_date": "2025-12-06",
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 8,
+  "status": "ready",
+  "clean": {
+   "email": "hannah.wood6@example.com",
+   "first_name": "Hannah",
+   "last_name": "Wood",
+   "phone": null,
+   "company": "Brennan Inc",
+   "job_title": "Lead Operations",
+   "lifecycle_stage": "qualified",
+   "country": null,
+   "signup_date": "2022-04-05",
+   "contract_value": "166503.00"
+  }
+ },
+ {
+  "row_number": 9,
+  "status": "ready",
+  "clean": {
+   "email": "michelle.navarro7@example.net",
+   "first_name": "Michelle",
+   "last_name": "Navarro",
+   "phone": null,
+   "company": null,
+   "job_title": "Head of Data",
+   "lifecycle_stage": "customer",
+   "country": "FR",
+   "signup_date": "2020-09-24",
+   "contract_value": "247003.00"
+  }
+ },
+ {
+  "row_number": 10,
+  "status": "ready",
+  "clean": {
+   "email": "caroline.david8@example.org",
+   "first_name": "Caroline",
+   "last_name": "Smith",
+   "phone": null,
+   "company": "Pages",
+   "job_title": "Lead Sales",
+   "lifecycle_stage": "qualified",
+   "country": null,
+   "signup_date": "2025-03-30",
+   "contract_value": "61628.00"
+  }
+ },
+ {
+  "row_number": 11,
+  "status": "ready",
+  "clean": {
+   "email": "heather.adams9@example.com",
+   "first_name": "Heather",
+   "last_name": "Adams",
+   "phone": "+12025550137",
+   "company": "Garcia, Morgan and Cruz",
+   "job_title": "Junior Product",
+   "lifecycle_stage": null,
+   "country": "US",
+   "signup_date": "2026-01-30",
+   "contract_value": "71807.95"
+  }
+ },
+ {
+  "row_number": 12,
+  "status": "ready",
+  "clean": {
+   "email": "carol.oconnor10@example.org",
+   "first_name": "Carol",
+   "last_name": "O'Connor",
+   "phone": "+442079460743",
+   "company": "Thomas-Dyer",
+   "job_title": "Chief Operations",
+   "lifecycle_stage": "lead",
+   "country": "GB",
+   "signup_date": null,
+   "contract_value": "4437.95"
+  }
+ },
+ {
+  "row_number": 13,
+  "status": "ready",
+  "clean": {
+   "email": "bradley.hawkins11@example.net",
+   "first_name": "Bradley",
+   "last_name": "Hawkins",
+   "phone": "+442079460404",
+   "company": "Barber-Alexander",
+   "job_title": "Head of Sales",
+   "lifecycle_stage": null,
+   "country": "GB",
+   "signup_date": "2023-01-29",
+   "contract_value": "95959.95"
+  }
+ },
+ {
+  "row_number": 14,
+  "status": "needs_fix",
+  "clean": {
+   "email": "laetitia.chevallier12@example.org",
+   "first_name": null,
+   "last_name": null,
+   "phone": null,
+   "company": "Jacquot SA",
+   "job_title": "Lead Sales",
+   "lifecycle_stage": "customer",
+   "country": "FR",
+   "signup_date": "2021-04-02",
+   "contract_value": "99863.00"
+  }
+ },
+ {
+  "row_number": 15,
+  "status": "ready",
+  "clean": {
+   "email": "jacques.godard13@example.org",
+   "first_name": "Jacques",
+   "last_name": "Godard",
+   "phone": null,
+   "company": null,
+   "job_title": "Senior Sales",
+   "lifecycle_stage": "lead",
+   "country": "FR",
+   "signup_date": null,
+   "contract_value": "62010.50"
+  }
+ },
+ {
+  "row_number": 16,
+  "status": "ready",
+  "clean": {
+   "email": "chelsea.diaz14@example.org",
+   "first_name": "Chelsea",
+   "last_name": "Diaz",
+   "phone": "+12025550181",
+   "company": "Green, Reid and Cole",
+   "job_title": "Senior Finance",
+   "lifecycle_stage": "qualified",
+   "country": "US",
+   "signup_date": "2019-08-07",
+   "contract_value": "235542.00"
+  }
+ },
+ {
+  "row_number": 17,
+  "status": "ready",
+  "clean": {
+   "email": "clifford.kennedy15@example.org",
+   "first_name": "Clifford",
+   "last_name": "Kennedy",
+   "phone": "+442079460673",
+   "company": "Austin-Powell",
+   "job_title": "Lead Product",
+   "lifecycle_stage": null,
+   "country": "GB",
+   "signup_date": "2025-12-30",
+   "contract_value": "199302.95"
+  }
+ },
+ {
+  "row_number": 18,
+  "status": "ready",
+  "clean": {
+   "email": "norman.johnson16@example.org",
+   "first_name": "Norman",
+   "last_name": "Johnson",
+   "phone": "+442079460341",
+   "company": null,
+   "job_title": "Chief Operations",
+   "lifecycle_stage": "customer",
+   "country": "GB",
+   "signup_date": "2022-08-17",
+   "contract_value": "174319.50"
+  }
+ },
+ {
+  "row_number": 19,
+  "status": "ready",
+  "clean": {
+   "email": "glen.davies17@example.com",
+   "first_name": "Glen",
+   "last_name": "Davies",
+   "phone": "+442079460113",
+   "company": "Ryan-Bartlett",
+   "job_title": null,
+   "lifecycle_stage": "qualified",
+   "country": "GB",
+   "signup_date": "2021-07-13",
+   "contract_value": "170489.50"
+  }
+ },
+ {
+  "row_number": 20,
+  "status": "ready",
+  "clean": {
+   "email": "janet.price18@example.com",
+   "first_name": "Janet",
+   "last_name": "Price",
+   "phone": null,
+   "company": "Berry, Davies and Brown",
+   "job_title": "Junior Operations",
+   "lifecycle_stage": null,
+   "country": "GB",
+   "signup_date": "2020-11-28",
+   "contract_value": "236079.95"
+  }
+ },
+ {
+  "row_number": 21,
+  "status": "ready",
+  "clean": {
+   "email": "elizabeth.doyle19@example.net",
+   "first_name": "Elizabeth",
+   "last_name": "Doyle",
+   "phone": "+12025550176",
+   "company": "Roberts-Miller",
+   "job_title": "Junior Data",
+   "lifecycle_stage": null,
+   "country": "US",
+   "signup_date": "2021-01-01",
+   "contract_value": "82535.00"
+  }
+ },
+ {
+  "row_number": 22,
+  "status": "ready",
+  "clean": {
+   "email": "stephanie.sanchez20@example.net",
+   "first_name": "Stéphanie",
+   "last_name": "Sanchez",
+   "phone": null,
+   "company": "Perez",
+   "job_title": "Chief Product",
+   "lifecycle_stage": "lead",
+   "country": "FR",
+   "signup_date": "2020-04-20",
+   "contract_value": "219043.50"
+  }
+ },
+ {
+  "row_number": 23,
+  "status": "ready",
+  "clean": {
+   "email": "virginie.diaz21@example.org",
+   "first_name": "Virginie",
+   "last_name": "Diaz",
+   "phone": null,
+   "company": "Martineau",
+   "job_title": null,
+   "lifecycle_stage": "churned",
+   "country": "FR",
+   "signup_date": "2026-05-29",
+   "contract_value": "72485.95"
+  }
+ },
+ {
+  "row_number": 24,
+  "status": "needs_fix",
+  "clean": {
+   "email": "robert.villanueva22@example.org",
+   "first_name": null,
+   "last_name": null,
+   "phone": null,
+   "company": "Gregory-Cox",
+   "job_title": "Junior Operations",
+   "lifecycle_stage": "lead",
+   "country": "US",
+   "signup_date": null,
+   "contract_value": "157786.95"
+  }
+ },
+ {
+  "row_number": 25,
+  "status": "ready",
+  "clean": {
+   "email": "jordan.gonzalez23@example.net",
+   "first_name": "Jordan",
+   "last_name": "Gonzalez",
+   "phone": "+12025550149",
+   "company": "Young-Hall",
+   "job_title": "Head of Finance",
+   "lifecycle_stage": "churned",
+   "country": "US",
+   "signup_date": "2025-02-17",
+   "contract_value": "47119.50"
+  }
+ },
+ {
+  "row_number": 26,
+  "status": "ready",
+  "clean": {
+   "email": "robert.johnson24@example.com",
+   "first_name": "Robert",
+   "last_name": "Smith",
+   "phone": "+442079460196",
+   "company": "Jackson-Lord",
+   "job_title": "Lead Data",
+   "lifecycle_stage": "customer",
+   "country": "GB",
+   "signup_date": "2024-10-26",
+   "contract_value": "216793.50"
+  }
+ },
+ {
+  "row_number": 27,
+  "status": "ready",
+  "clean": {
+   "email": "austin.williams25@example.org",
+   "first_name": "Austin",
+   "last_name": "Williams",
+   "phone": "+12025550119",
+   "company": "Maxwell-White",
+   "job_title": "Head of Product",
+   "lifecycle_stage": "churned",
+   "country": "US",
+   "signup_date": "2020-04-03",
+   "contract_value": "220074.50"
+  }
+ },
+ {
+  "row_number": 28,
+  "status": "ready",
+  "clean": {
+   "email": "gavin.watkins26@example.org",
+   "first_name": "Gavin",
+   "last_name": "Watkins",
+   "phone": "+442079460299",
+   "company": "Jones PLC",
+   "job_title": "Junior Sales",
+   "lifecycle_stage": "lead",
+   "country": "GB",
+   "signup_date": "2026-11-10",
+   "contract_value": "30815.00"
+  }
+ },
+ {
+  "row_number": 29,
+  "status": "ready",
+  "clean": {
+   "email": "derek.dawson27@example.org",
+   "first_name": "Derek",
+   "last_name": "Dawson",
+   "phone": "+442079460505",
+   "company": null,
+   "job_title": "Chief Operations",
+   "lifecycle_stage": "churned",
+   "country": "GB",
+   "signup_date": "2021-10-22",
+   "contract_value": "136128.95"
+  }
+ },
+ {
+  "row_number": 30,
+  "status": "ready",
+  "clean": {
+   "email": "constance.mendes28@example.com",
+   "first_name": "Constance",
+   "last_name": "Mendès",
+   "phone": null,
+   "company": "Coste",
+   "job_title": "Junior Finance",
+   "lifecycle_stage": "customer",
+   "country": "FR",
+   "signup_date": "2021-10-21",
+   "contract_value": "181778.50"
+  }
+ },
+ {
+  "row_number": 31,
+  "status": "ready",
+  "clean": {
+   "email": "holly.coates29@example.net",
+   "first_name": "Holly",
+   "last_name": "Coates",
+   "phone": "+442079460960",
+   "company": "Smith Ltd",
+   "job_title": null,
+   "lifecycle_stage": "lead",
+   "country": "GB",
+   "signup_date": null,
+   "contract_value": "6224.95"
+  }
+ },
+ {
+  "row_number": 32,
+  "status": "ready",
+  "clean": {
+   "email": "natalie.evans30@example.org",
+   "first_name": "Natalie",
+   "last_name": "Evans",
+   "phone": null,
+   "company": null,
+   "job_title": null,
+   "lifecycle_stage": "lead",
+   "country": "GB",
+   "signup_date": null,
+   "contract_value": "248782.00"
+  }
+ },
+ {
+  "row_number": 33,
+  "status": "ready",
+  "clean": {
+   "email": "susan.norton31@example.org",
+   "first_name": "Susan",
+   "last_name": "Smith",
+   "phone": "+12025550185",
+   "company": "Watts LLC",
+   "job_title": "Chief Sales",
+   "lifecycle_stage": "churned",
+   "country": "US",
+   "signup_date": "2025-03-01",
+   "contract_value": "81973.00"
+  }
+ },
+ {
+  "row_number": 34,
+  "status": "ready",
+  "clean": {
+   "email": "jonathan.morley32@example.com",
+   "first_name": "Jonathan",
+   "last_name": "Morley",
+   "phone": "+442079460845",
+   "company": "Harris LLC",
+   "job_title": "Chief Data",
+   "lifecycle_stage": "customer",
+   "country": "GB",
+   "signup_date": "2025-01-19",
+   "contract_value": "31262.00"
+  }
+ },
+ {
+  "row_number": 35,
+  "status": "ready",
+  "clean": {
+   "email": "danielle.garcia33@example.net",
+   "first_name": "Danielle",
+   "last_name": "Garcia",
+   "phone": null,
+   "company": "Valentin",
+   "job_title": "Chief Operations",
+   "lifecycle_stage": null,
+   "country": "FR",
+   "signup_date": "2023-12-19",
+   "contract_value": "98445.00"
+  }
+ },
+ {
+  "row_number": 36,
+  "status": "ready",
+  "clean": {
+   "email": "christine.johnson34@example.org",
+   "first_name": "Christine",
+   "last_name": "Johnson",
+   "phone": "+12025550147",
+   "company": "Lambert, Nelson and Turner",
+   "job_title": "Lead Data",
+   "lifecycle_stage": "churned",
+   "country": "US",
+   "signup_date": "2026-05-31",
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 37,
+  "status": "ready",
+  "clean": {
+   "email": "jeffrey.suarez35@example.org",
+   "first_name": "Jeffrey",
+   "last_name": "Suarez",
+   "phone": "+12025550189",
+   "company": null,
+   "job_title": "Senior Sales",
+   "lifecycle_stage": "qualified",
+   "country": "US",
+   "signup_date": "2022-01-21",
+   "contract_value": "56025.00"
+  }
+ },
+ {
+  "row_number": 38,
+  "status": "ready",
+  "clean": {
+   "email": "josephine.mahe36@example.net",
+   "first_name": "Joséphine",
+   "last_name": "Mahe",
+   "phone": null,
+   "company": "Picard S.A.S.",
+   "job_title": null,
+   "lifecycle_stage": "qualified",
+   "country": "FR",
+   "signup_date": "2021-02-09",
+   "contract_value": "35829.95"
+  }
+ },
+ {
+  "row_number": 39,
+  "status": "ready",
+  "clean": {
+   "email": "jason.knight37@example.org",
+   "first_name": "Jason",
+   "last_name": "Smith",
+   "phone": "+442079460465",
+   "company": "Brown-Simpson",
+   "job_title": "Junior Data",
+   "lifecycle_stage": "lead",
+   "country": "GB",
+   "signup_date": "2022-12-18",
+   "contract_value": "59834.50"
+  }
+ },
+ {
+  "row_number": 40,
+  "status": "ready",
+  "clean": {
+   "email": "nicholas.osullivan38@example.com",
+   "first_name": "Nicholas",
+   "last_name": "Smith",
+   "phone": "+442079460645",
+   "company": null,
+   "job_title": "Lead Finance",
+   "lifecycle_stage": "lead",
+   "country": "GB",
+   "signup_date": "2023-12-23",
+   "contract_value": "87318.50"
+  }
+ },
+ {
+  "row_number": 41,
+  "status": "ready",
+  "clean": {
+   "email": "patricia.williams39@example.org",
+   "first_name": "Patricia",
+   "last_name": "Williams",
+   "phone": "+442079460134",
+   "company": "Williams LLC",
+   "job_title": "Senior Data",
+   "lifecycle_stage": "churned",
+   "country": "GB",
+   "signup_date": "2026-05-16",
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 42,
+  "status": "ready",
+  "clean": {
+   "email": "valerie.cook40@example.org",
+   "first_name": "Valerie",
+   "last_name": "Cook",
+   "phone": "+442079460320",
+   "company": "Jones-Rice",
+   "job_title": "Lead Sales",
+   "lifecycle_stage": "qualified",
+   "country": "GB",
+   "signup_date": "2022-01-27",
+   "contract_value": "126171.00"
+  }
+ },
+ {
+  "row_number": 43,
+  "status": "ready",
+  "clean": {
+   "email": "carmen.turner41@example.com",
+   "first_name": "Carmen",
+   "last_name": "Turner",
+   "phone": null,
+   "company": "White PLC",
+   "job_title": null,
+   "lifecycle_stage": "qualified",
+   "country": "US",
+   "signup_date": "2024-06-28",
+   "contract_value": "126102.95"
+  }
+ },
+ {
+  "row_number": 44,
+  "status": "ready",
+  "clean": {
+   "email": "cheyenne.roberts42@example.com",
+   "first_name": "Cheyenne",
+   "last_name": "Roberts",
+   "phone": "+12025550111",
+   "company": "Franklin-Lowe",
+   "job_title": "Chief Data",
+   "lifecycle_stage": "customer",
+   "country": "US",
+   "signup_date": "2023-03-16",
+   "contract_value": "25055.00"
+  }
+ },
+ {
+  "row_number": 45,
+  "status": "ready",
+  "clean": {
+   "email": "charles.buchanan43@example.net",
+   "first_name": "Charles",
+   "last_name": "Buchanan",
+   "phone": "+12025550125",
+   "company": "Newton, Chapman and Velez",
+   "job_title": "Lead Operations",
+   "lifecycle_stage": "churned",
+   "country": "US",
+   "signup_date": "2021-12-21",
+   "contract_value": null
+  }
+ },
+ {
+  "row_number": 46,
+  "status": "ready",
+  "clean": {
+   "email": "elisabeth.muller44@example.org",
+   "first_name": "Élisabeth",
+   "last_name": "Muller",
+   "phone": null,
+   "company": "Ledoux",
+   "job_title": null,
+   "lifecycle_stage": "lead",
+   "country": "FR",
+   "signup_date": "2023-05-05",
+   "contract_value": "113887.50"
+  }
+ },
+ {
+  "row_number": 47,
+  "status": "ready",
+  "clean": {
+   "email": "kyle.brewer45@example.net",
+   "first_name": "Kyle",
+   "last_name": "Brewer",
+   "phone": "+12025550147",
+   "company": "Lopez Inc",
+   "job_title": null,
+   "lifecycle_stage": "lead",
+   "country": "US",
+   "signup_date": "2021-02-19",
+   "contract_value": null
+  }
+ }
+]

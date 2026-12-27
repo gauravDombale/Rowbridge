@@ -1,0 +1,12 @@
+{
+ "seed": 1014,
+ "damages": [
+  "currency_signs",
+  "foreign_headers",
+  "odd_delimiter",
+  "odd_encoding",
+  "repeated_headers",
+  "title_rows"
+ ],
+ "ambiguous": {}
+}

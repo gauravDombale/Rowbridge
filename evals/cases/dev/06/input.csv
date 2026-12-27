@@ -1,0 +1,76 @@
+Importe,Cargo,Apellido,Nombre,Fecha de alta,País,Teléfono,Owner,Record ID,Last Contacted,Correo electrónico
+"230,502.50",Senior Finance,Stone,Christian,2025-10-06,GB,None,Alex,100000,2026-11-24,christian.stone0@example.org
+"207,655.95",Chief Sales,Jenkins,Patricia,03/01/2020,GB,020 7946 0364,Alex,100007,2026-11-22,patricia.jenkins1@example.org
+"87,167.95",Lead Data,Mullins,James,2023-10-03,US,(202) 555-0176,Kim,100014,2026-10-23,james.mullins2@example.org
+"75,477.95",Head of Product,n/a, ,03/04/2020,US,202.555.0102,Alex,100021,2026-10-30,kevin.lewis3@example.com
+"9,095.95",,Callahan,Morgan,07/05/2020,US,202-555-0178,Sam,100028,2026-10-04,morgan.callahan4@example.com
+"17,354.00",Junior Operations,,,09/09/2021,US,202.555.0105,Sam,100035,2026-11-04,jeffrey.wood5@example.com
+"43,534.50",Head of Operations,Jackson,Tracy,2021-07-12,GB,020 7946 0986,Sam,100042,2026-10-10,tracy.jackson6@example.com
+"111,135.50",Lead Product,Price,Grace,10/03/2019,GB,020 7946 0359,Kim,100049,2026-10-07,grace.price7@example.org
+"49,100.95",Head of Data,Lane,Terri,10/03/2018,US,202-555-0170,Kim,100056,2026-11-30,terri.lane13@example.net
+"58,802.95",Lead Finance,Guerrero,Aarón,,ES,NA,Kim,100063,2026-11-04,aaron.guerrero8@example.com
+"51,874.95",Chief Product,Lewis,Ian,06/07/2022,GB,020 7946 0232,Sam,100070,2026-10-31,ian.lewis9@example.net
+"29,749.95",Chief Data,Rodriguez,Gerald,2019-06-10,US,202.555.0179,Sam,100077,2026-10-19,gerald.rodriguez10@example.com
+"98,889.00",Chief Operations,Porter,Jacqueline,07/08/2026,NA,,Sam,100084,2026-11-19,jacqueline.porter11@example.com
+"46,520.95",Chief Finance,Jones,Elaine,2021-07-05,GB,020 7946 0441,Sam,100091,2026-10-27,elaine.jones12@example.org
+"49,100.95",Junior Sales,Lane,Terri,2018-10-03,US, ,Kim,100098,2026-11-28,terri.lane13@example.net
+"169,337.95",Senior Finance,Daniel,Christopher,2023-03-06,US,-,Alex,100105,2026-10-13,christopher.daniel14@example.org
+"112,443.00",Lead Data,Bishop,Gail,12/02/2025,GB,020 7946 0267,Kim,100112,2026-10-21,gail.bishop15@example.com
+"169,729.00",Head of Sales,Singh,Max,-,GB,020 7946 0533,Sam,100119,2026-11-13,max.singh16@example.net
+"178,090.00",Chief Sales,Lewis,Robert,2019-08-01,GB,020 7946 0002,Sam,100126,2026-11-30,robert.lewis17@example.org
+None,Lead Finance,Hargreaves,Marilyn,05/04/2026,GB,020 7946 0760,Alex,100133,2026-11-20,marilyn.hargreaves18@example.org
+"79,973.95",Chief Finance,Moreno,Jorge,2023-05-01,ES,None,Alex,100140,2026-11-29,Jorge.Moreno19@Example.Net
+"241,749.95",Chief Data,Medina,Mason,11/09/2025,US,202-555-0108,Alex,100147,2026-11-25,mason.medina20@example.org
+"132,655.00",Chief Finance,Nevado,Leocadio,2025-02-05,ES,None,Sam,100154,2026-11-27,leocadio.nevado21@example.org
+"87,167.95",Head of Finance,Smith,James,10/03/2023,US,202.555.0176,Alex,100161,2026-11-22,james.mullins2@example.org
+"181,401.50",Head of Data,Khan,Rosie,2022-06-06,GB,None,Kim,100168,2026-10-24,rosie.khan22@example.com
+"194,892.00",Lead Finance,West,Naomi,08/07/2026,GB,020 7946 0676,Kim,100175,2026-11-26,naomi.west23@example.org
+"49,803.00",Lead Data,-,NA,2024-06-06,null,null,Sam,100182,2026-10-25,mandy.miller24@example.org
+"171,707.00",Chief Product,Holt,Tanya,01/11/2019,US,202.555.0114,Alex,100189,2026-11-10,tanya.holt56@example.net
+"247,630.50",Junior Finance,Smith,Christopher,2021-01-10,US,202-555-0174,Sam,100196,2026-11-28,christopher.coleman25@example.net
+"113,165.50",Senior Finance,Brown,Annette,02/04/2023,GB,020 7946 0696,Kim,100203,2026-11-20,annette.brown26@example.com
+NA,Junior Product,Ellis,Nancy,2025-06-03,US,NA,Sam,100210,2026-11-25,nancy.ellis27@example.com
+"64,248.95",Head of Data,Osborne,Kristen,04/01/2025,US,202.555.0124,Alex,100217,2026-11-17,kristen.osborne28@example.net
+"62,133.95",Senior Sales,Brown,Nicholas,05/02/2021,US,202.555.0100,Alex,100224,2026-11-24,Nicholas.Brown29@Example.Net
+"95,072.50",None,Crosby,Daniel,2022-01-02,US,(202) 555-0107,Sam,100231,2026-10-15,daniel.crosby30@example.com
+"114,544.50",Senior Sales,Smith,Buenaventura,2018-10-03,ES,,Alex,100238,2026-11-02,buenaventura.hernando31@example.com
+-,None,Smith,Liam,06/01/2021,GB,020 7946 0302,Sam,100245,2026-11-16,liam.robinson32@example.net
+"228,643.50",Lead Sales,Smith,Ariel,08/04/2026,US,202-555-0106,Kim,100252,2026-11-16,ariel.king33@example.org
+"101,508.95",Lead Data,Smith,Daniel,2023-11-05,ES,NA,Sam,100259,2026-10-19,daniel.baron34@example.net
+"147,275.95",Lead Product,Cortes,Daniela,2024-07-04,ES,-,Alex,100266,2026-10-14,daniela.cortes35@example.com
+NA, ,Bowen,Dominique,12/11/2019,US,202-555-0176,Sam,100273,2026-11-20,dominique.bowen36@example.net
+"65,289.50",Senior Sales,Fox,Derek,06/12/2023,GB,020 7946 0682,Sam,100280,2026-10-09,derek.fox37@example.net
+"244,857.00",Junior Operations,Chandler,Mark,07/12/2025,GB,020 7946 0219,Kim,100287,2026-11-27,Mark.Chandler38@Example.Org
+"174,995.50",null,Henderson,Liam,-,GB,020 7946 0237,Alex,100294,2026-11-24,liam.henderson39@example.org
+"29,313.00",-,Foster,Holly,2026-06-11,US,202.555.0175,Alex,100301,2026-10-23,holly.foster40@example.org
+"156,736.95",Chief Sales,Bates,Kirk,2022-01-03,US,202.555.0139,Sam,100308,2026-10-21,kirk.bates41@example.org
+"105,788.50",Lead Operations,Horton,Sharon,12/01/2023,GB,020 7946 0455,Alex,100315,2026-10-28,sharon.horton42@example.com
+"215,252.95",Junior Product,Watts,Neil,02/03/2026,GB,020 7946 0975,Kim,100322,2026-11-25,neil.watts43@example.com
+NA,Head of Sales,Alcalá,Yolanda,09/04/2024,ES,n/a,Sam,100329,2026-10-18,yolanda.alcala44@example.org
+"192,192.50",Junior Product,Schultz,Paula,06/12/2021,US,202.555.0151,Alex,100336,2026-10-20,paula.schultz45@example.net
+"104,260.95",Head of Data,Vargas,Matthew,12/09/2022,US,202-555-0145,Kim,100343,2026-10-07,matthew.vargas46@example.org
+"24,595.00",Lead Operations,Hughes,Keith,08/12/2026,GB,020 7946 0073,Kim,100350,2026-11-10,keith.hughes47@example.net
+"190,057.50",Junior Operations,Henry,Lewis,11/10/2020,GB,020 7946 0435,Sam,100357,2026-11-05,lewis.henry48@example.net
+"162,611.00",Senior Sales,Dickerson,Jasmine,2023-08-04,US,-,Sam,100364,2026-10-06,jasmine.dickerson49@example.com
+"30,115.50",Head of Sales,Smith,Julie,03/07/2019,GB,020 7946 0016,Kim,100371,2026-10-12,julie.elliott50@example.org
+null,Head of Data,Mendoza,Thomas,10/12/2020,US,(202) 555-0103,Kim,100378,2026-10-28,thomas.mendoza51@example.org
+"225,159.50",Chief Product,Jimenez,Michael,2024-10-03,US,202-555-0107,Sam,100385,2026-10-08,michael.jimenez52@example.net
+ ,Head of Data,Perera,Lucio,11/04/2020,ES,,Kim,100392,2026-10-09,lucio.perera53@example.org
+"230,039.95",Senior Finance,King,Jack,06/06/2022,US,(202) 555-0172,Sam,100399,2026-11-28,jack.king54@example.com
+None,Senior Product,Osborne,Callum,01/11/2025,GB,None,Alex,100406,2026-10-11,callum.osborne55@example.net
+"171,707.00",Lead Sales,Holt,Tanya,2019-01-11,US,202-555-0114,Sam,100413,2026-10-31,tanya.holt56@example.net
+"59,095.95",Chief Sales,Izaguirre,Dalila,12/06/2018,ES, ,Sam,100420,2026-10-13,dalila.izaguirre57@example.org
+"249,333.95",NA,Smith,Isaías,2023-03-02,ES,,Sam,100427,2026-10-11,isaias.murcia58@example.org
+"148,961.50",Lead Operations,Smith,Tatiana,2021-03-04,ES,NA,Alex,100434,2026-10-12,tatiana.franch59@example.org
+"209,237.50",Head of Product,Lowery,Sandra,10/01/2025,US,202.555.0133,Kim,100441,2026-11-03,Sandra.Lowery60@Example.Org
+"62,091.00",Lead Finance,Wilson,Jonathan,None,GB,020 7946 0066,Kim,100448,2026-11-17,jonathan.wilson61@example.org
+"156,096.50",Head of Operations,Smith,Tom,2025-10-12,GB,020 7946 0576,Sam,100455,2026-11-15,tom.brown62@example.org
+"62,914.50",Chief Data,Cox,Vanessa,08/11/2022,GB,NA,Sam,100462,2026-11-06,Vanessa.Cox63@Example.Org
+"17,354.00",Junior Sales,Wood,Jeffrey,09/09/2021,US,202.555.0105,Sam,100469,2026-11-16,jeffrey.wood5@example.com
+"114,767.50",null,Mendoza,Sandy,05/12/2023,US,202.555.0109,Sam,100476,2026-10-29,sandy.mendoza64@example.com
+"142,087.50",Chief Operations,Smith,Vanessa,2019-12-08,US,202-555-0126,Sam,100483,2026-10-18,vanessa.young65@example.org
+"223,738.50",,Stokes,Natalie,NA,GB,020 7946 0767,Alex,100490,2026-11-08,natalie.stokes66@example.org
+"215,048.50",Lead Operations,Piñeiro,Horacio,2021-11-05,ES,null,Alex,100497,2026-11-22,horacio.pineiro67@example.com
+"95,771.50",,Nash,Bruce,03/04/2022,GB,020 7946 0767,Alex,100504,2026-11-12,bruce.nash68@example.com
+"176,873.00",Chief Operations,Smith,Jordi,2025-08-05,ES,NA,Sam,100511,2026-10-22,jordi.aguila69@example.com
+-,n/a,Smith,Alexander,02/03/2019,US,202-555-0102,Kim,100518,2026-11-20,alexander.davis70@example.com

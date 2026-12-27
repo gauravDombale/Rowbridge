@@ -1,0 +1,51 @@
+Christian Name,Daytime Contact Number,Last Contacted,Owner,Employer,Reply-To Address,Relationship,Record ID,Family Name,Total Booked,Onboarded,Daytime Contact Number,Territory,Role
+Mohamed,+44 20 7946 0213,2026-10-31,Kim,"Jones, Stewart and Marsh",mohamed.jones0@example.com,Signed,100000,Jones,"229,291.00",28.01.2019,715,UK,Junior Product
+Whitney,+1 202-555-0102,2026-10-12,Alex,"Floyd, Chapman and Mclaughlin",whitney.wright1@example.com,Uncontacted,100007,Wright,"35,831.50",02.12.2024,227,USA,Lead Finance
+Linda,+44 20 7946 0399,2026-11-07,Alex,Allan-Kent,Linda.Benson2@Example.Net,Signed,100014,Benson,"87,054.00",05.07.2019,270,United Kingdom,Senior Operations
+William,+44 20 7946 0780,2026-11-15,Alex,Jones-Walker,william.watson3@example.net,Signed,100021,Watson,"91,282.50",16.12.2023,626,United Kingdom,Lead Product
+Rosemary,+44 20 7946 0557,2026-10-12,Alex,"Ryan, Johnson and Iqbal",rosemary.reed4@example.net,Hot,100028,Reed,"43,709.50",07.11.2019,644,UK,Lead Operations
+Amanda,+1 202.555.0178,2026-11-18,Sam,Mitchell Inc,amanda.holland5@example.org,Suspect,100035,Holland,"165,894.00",24.05.2022,407,USA,Senior Data
+Carol,+1 202.555.0153,2026-11-20,Alex,"Smith, Carr and Bishop",carol.white6@example.com,Demo booked,100042,White,"180,181.50",28.12.2024,485,USA,Senior Finance
+Belinda,,2026-10-27,Sam,Mohaupt GmbH,belinda.finke31@example.com,Uncontacted,100049,Finke,"123,700.00",11.04.2023,686,Germany,Senior Product
+Jamie,+44 20 7946 0984,2026-10-26,Alex,Davies-George,jamie.evans7@example.org,Ex-customer,100056,Evans,"75,518.00",07.08.2020,110,United Kingdom,Junior Data
+Stephanie,+1 202-555-0100,2026-10-14,Alex,Bennett-Lee,Stephanie.Farmer8@Example.Org,Paying,100063,Farmer,"34,750.95",02.03.2025,621,U.S.,Chief Product
+Mark,,2026-10-07,Kim,Heser GmbH & Co. KGaA,mark.walter9@example.org,Signed,100070,Walter,"165,356.95",06.02.2025,279,DEU,Chief Data
+Sara,+44 20 7946 0486,2026-10-27,Kim,Austin-Gill,sara.baker10@example.org,Suspect,100077,Baker,"127,460.00",16.05.2022,575,UK,Head of Sales
+Klaus-Michael,,2026-10-16,Alex,Adler GmbH,klausmichael.mulichen11@example.com,Uncontacted,100084,Mülichen,"71,414.00",30.12.2024,275,Germany,Lead Sales
+Billy,+44 20 7946 0605,2026-11-27,Alex,Watson-Buckley,billy.pearson12@example.net,Uncontacted,100091,Pearson,"234,762.00",01.10.2026,306,United Kingdom,Head of Product
+Aaron,+44 20 7946 0553,2026-11-10,Kim,Parker LLC,aaron.taylor13@example.net,Hot,100098,Taylor,"144,885.50",13.09.2026,122,United Kingdom,Senior Product
+Elizabeth,+1 202.555.0159,2026-10-05,Alex,"Bray, Rice and King",elizabeth.serrano14@example.net,Signed,100105,Serrano,"172,209.95",19.07.2024,640,U.S.,Senior Sales
+Holly,+44 20 7946 0966,2026-11-08,Alex,"Barnes, Lucas and Perry",holly.parry15@example.org,Signed,100112,Parry,"19,998.95",18.07.2022,374,UK,Junior Finance
+Susan,+1 (202) 555-0130,2026-10-24,Alex,Kelley Group,susan.pugh16@example.org,Paying,100119,Pugh,"114,984.95",26.02.2019,292,USA,Head of Operations
+Elizabeth,+1 202-555-0149,2026-10-29,Alex,"Leonard, Allen and Khan",elizabeth.sawyer23@example.net,Uncontacted,100126,Sawyer,"70,643.95",08.07.2025,932,U.S.,Chief Operations
+Denis,+44 20 7946 0855,2026-10-17,Sam,"Thomas, Davies and Andrews",denis.marsden17@example.com,Paying,100133,Marsden,"139,259.00",05.06.2025,571,United Kingdom,Senior Data
+Tanya,+1 202-555-0149,2026-11-18,Sam,Adams Group,tanya.vaughan18@example.org,Left,100140,Vaughan,"230,331.00",03.03.2024,443,USA,Lead Data
+Abbie,+44 20 7946 0412,2026-11-11,Kim,"Hodgson, Hawkins and Davis",abbie.carey19@example.org,Ex-customer,100147,Carey,"199,964.95",14.03.2021,301,United Kingdom,Junior Data
+Megan,+1 (202) 555-0156,2026-10-20,Alex,Warner-Jones,megan.armstrong20@example.net,Suspect,100154,Armstrong,"47,706.50",25.07.2026,681,U.S.,Senior Data
+Trevor,+44 20 7946 0034,2026-11-18,Alex,"Parry, Bull and Kelly",trevor.brooks21@example.org,Ex-customer,100161,Brooks,"154,826.95",06.01.2022,873,United Kingdom,Junior Data
+Denis,+44 20 7946 0157,2026-10-06,Alex,Roberts-Griffiths,denis.osullivan22@example.net,Signed,100168,O'Sullivan,"210,170.95",14.05.2021,325,United Kingdom,Junior Sales
+Elizabeth,+1 (202) 555-0149,2026-10-14,Kim,"Leonard, Allen and Khan",elizabeth.sawyer23@example.net,Uncontacted,100175,Sawyer,"70,643.95",08.07.2025,101,USA,Junior Operations
+Sarah,+1 202.555.0187,2026-11-05,Alex,Wilson PLC,sarah.moore24@example.com,Suspect,100182,Moore,"35,541.95",16.06.2021,789,U.S.,Senior Operations
+Edward,+44 20 7946 0394,2026-10-27,Alex,Cook Ltd,edward.jones25@example.org,Suspect,100189,Jones,"37,437.00",22.07.2021,413,United Kingdom,Head of Sales
+Michaela,,2026-10-08,Alex,Ruppert,michaela.bloch26@example.net,Paying,100196,Bloch,"35,357.50",07.10.2020,811,Germany,Chief Data
+Benjamin,+44 20 7946 0099,2026-10-06,Sam,"Hodgson, Ali and Johnson",benjamin.ward27@example.org,Uncontacted,100203,Ward,"218,818.50",21.02.2020,456,United Kingdom,Senior Product
+Kieran,+44 20 7946 0338,2026-10-16,Sam,Noble and Sons,kieran.turner28@example.org,Ex-customer,100210,Turner,"89,819.95",17.03.2022,621,United Kingdom,Senior Sales
+Nicolas,+1 202-555-0181,2026-10-19,Kim,"Greene, Vasquez and Park",nicolas.simmons29@example.com,Paying,100217,Simmons,"1,040.00",29.06.2022,141,U.S.,Senior Finance
+Gordon,+44 20 7946 0965,2026-11-28,Kim,Chambers-Law,gordon.rees30@example.net,Paying,100224,Rees,"103,344.50",06.02.2019,656,UK,Senior Product
+Belinda,,2026-11-26,Alex,Mohaupt GmbH,belinda.finke31@example.com,Suspect,100231,Finke,"123,700.00",11.04.2023,587,DEU,Junior Product
+Patricia,+1 202.555.0174,2026-11-28,Sam,"Vega, Garcia and Jenkins",Patricia.Brown32@Example.Com,Demo booked,100238,Brown,"219,471.00",29.06.2022,621,U.S.,Chief Finance
+Joseph,+1 (202) 555-0198,2026-10-03,Kim,"Stark, Jones and Brooks",joseph.stephenson33@example.net,Suspect,100245,Stephenson,"62,130.00",19.08.2023,352,USA,Junior Product
+Charlotte,,2026-10-04,Sam,Trapp Sager AG,Charlotte.Dorr34@Example.Org,Suspect,100252,Dörr,"229,397.00",23.06.2021,691,Germany,Lead Finance
+Rosemary,+44 20 7946 0557,2026-10-20,Alex,"Ryan, Johnson and Iqbal",rosemary.reed4@example.net,Hot,100259,Reed,"43,709.50",07.11.2019,320,UK,Head of Product
+Jeremy,+44 20 7946 0159,2026-11-23,Sam,"Young, Jones and Bennett",jeremy.reeves35@example.net,Paying,100266,Reeves,"18,490.50",17.10.2021,177,United Kingdom,Senior Finance
+Mary,+44 20 7946 0609,2026-11-09,Kim,Smart Group,mary.hobbs36@example.org,Left,100273,Hobbs,"217,714.00",04.05.2026,243,UK,Lead Sales
+Willi,,2026-11-04,Kim,Bachmann,willi.gierschner37@example.com,Hot,100280,Gierschner,"247,743.95",17.11.2021,725,DEU,Chief Operations
+Emma,+44 20 7946 0694,2026-10-25,Alex,Cook PLC,emma.howarth38@example.org,Paying,100287,Howarth,"63,702.95",24.05.2023,315,United Kingdom,Senior Product
+Amanda,+1 (202) 555-0149,2026-11-23,Alex,Schwartz-Palmer,amanda.ramirez39@example.com,Signed,100294,Ramirez,"219,293.95",03.06.2025,967,USA,Lead Operations
+Lindsey,+1 (202) 555-0166,2026-11-22,Kim,Williams-Campbell,lindsey.thompson40@example.net,Uncontacted,100301,Thompson,"166,095.50",17.02.2021,546,U.S.,Senior Operations
+Robert,+1 202-555-0174,2026-10-21,Kim,"Perez, Baxter and Gonzalez",robert.roth41@example.org,Demo booked,100308,Roth,"170,700.00",24.06.2024,518,USA,Lead Finance
+Sandra,+44 20 7946 0018,2026-10-07,Sam,Miller-Young,sandra.johnson42@example.org,Uncontacted,100315,Johnson,"119,501.00",24.05.2025,143,UK,Senior Finance
+Katherine,+44 20 7946 0944,2026-10-19,Alex,Bell Inc,katherine.white43@example.org,Signed,100322,White,"22,397.95",07.07.2025,248,United Kingdom,Head of Data
+Jill,+44 20 7946 0337,2026-10-09,Sam,Carpenter Ltd,jill.welch44@example.com,Demo booked,100329,Welch,"223,123.95",18.10.2023,413,UK,Chief Sales
+Nadeschda,,2026-10-17,Kim,Jungfer Eckbauer OHG mbH,nadeschda.lubs45@example.org,Left,100336,Lübs,"43,912.95",26.01.2026,247,Germany,Chief Product
+Natasha,+1 202-555-0163,2026-11-12,Kim,Nelson PLC,natasha.griffin46@example.org,Signed,100343,Griffin,"118,698.95",02.09.2024,885,U.S.,Lead Data

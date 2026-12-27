@@ -1,0 +1,57 @@
+Contact Email,Customer Type,Registered,Contact Name,Account Name,Phone Number,Job Title
+katie.stone0@example.org,Lead,2021-12-04,"Stone, Katie",Hooper-Thompson,020 7946 0006,Lead Data
+ronald.storey1@example.org,Qualified,n/a,"Storey, Ronald","Carter, Rose and McDonald",020 7946 0737,Head of Operations
+holly.wood2@example.net,Qualified,05/06/2021,"Wood, Holly",Richardson-Jones,020 7946 0844,Chief Finance
+nathan.atkins3@example.org,Lead,04/11/2026,"Atkins, Nathan",Sharpe PLC,null,Senior Product
+luke.brown4@example.com,Qualified,06/10/2022,"Brown, Luke",Parker-Smith,020 7946 0224,Senior Operations
+Alexandra.Kent5@Example.Net,Customer,-,"Kent, Alexandra",Baker Inc,020 7946 0551,Lead Sales
+mark.jones6@example.com,NA, ,"Jones, Mark",Martin-Perry,020 7946 0720,Junior Sales
+joan.holmes7@example.com,Customer,2024-04-08,"Holmes, Joan",Sharp LLC,020 7946 0715,Senior Sales
+clifford.robson8@example.net,Churned,2019-11-05,"Robson, Clifford",Lee and Sons,020 7946 0782,Senior Product
+samantha.miller9@example.org,Customer,02/09/2019,"Miller, Samantha",Mason PLC,020 7946 0673,Head of Data
+amy.sykes10@example.com,Qualified,2021-05-01,"Sykes, Amy",Wright Ltd,020 7946 0841,Head of Operations
+julian.hunt11@example.org,Lead,2019-01-10,"Hunt, Julian","Watson, Hartley and Austin",020 7946 0999,Junior Data
+mohammed.simmons12@example.org,Churned,2022-11-09,"Simmons, Mohammed",Johnson and Sons,020 7946 0137,Head of Operations
+-,Customer,07/05/2020,"Thornton, Gregory",Wilson Inc,020 7946 0441,Lead Data
+leonard.watson14@example.com,Lead, ,"Watson, Leonard",Martin-Jones, ,Head of Sales
+raymond.roberts15@example.net,Customer,12/09/2025,"Roberts, Raymond",Nelson Ltd,020 7946 0872,Chief Finance
+linda.carpenter16@example.net,Customer,2025-12-07,"Smith, Linda",Smith and Sons,020 7946 0527,Junior Product
+antony.webb17@example.net,Customer,2024-01-12,"Smith, Antony",n/a,020 7946 0569,Head of Finance
+nigel.ford18@example.org, ,2020-12-06,"Ford, Nigel","Ward, Powell and Harrison",020 7946 0012,Head of Operations
+tina.flynn19@example.com, ,2025-01-04,"Flynn, Tina","Thompson, Banks and Baxter",020 7946 0039,Head of Data
+vanessa.parker20@example.com,Churned,2026-11-05,"Parker, Vanessa","Birch, Reynolds and Wheeler",020 7946 0012,
+marian.thomas21@example.com,Qualified,2024-12-08,"Thomas, Marian",Phillips Group,020 7946 0387,n/a
+stanley.chadwick22@example.net,Lead,2022-08-08,"Chadwick, Stanley",Anderson Ltd,null,Chief Operations
+marian.rogers23@example.net,Churned,06/11/2019,"Rogers, Marian","Slater, Walters and Patel",020 7946 0249,Head of Operations
+mohammad.brooks24@example.net,n/a,01/10/2024,"Brooks, Mohammad",Smith Inc,020 7946 0779,Head of Product
+grace.cook25@example.org,,2026-03-05,"Cook, Grace","Smith, Brown and Davies",n/a,Senior Product
+julian.lee26@example.com,Customer,09/12/2019,"Lee, Julian",Jackson LLC,020 7946 0521,Junior Product
+shaun.davies27@example.net,Churned,09/10/2018,"Davies, Shaun",Webb-Davies,020 7946 0327,Junior Operations
+richard.singh28@example.net,Customer,11/10/2022,"Singh, Richard","Fletcher, Gordon and Newton",020 7946 0411,Senior Finance
+jason.reynolds29@example.com,-,2026-03-11,"Reynolds, Jason","Hart, Mills and Blake",020 7946 0364,Junior Sales
+rebecca.rowe30@example.net,Lead,n/a,"Rowe, Rebecca",Smith-Walters, , 
+lauren.cook31@example.com,Churned,2019-01-01,"Cook, Lauren","Lee, Brady and Jenkins",020 7946 0761,Chief Operations
+caroline.payne32@example.org,Lead,2019-02-12,"Payne, Caroline",null,020 7946 0924,Junior Operations
+kimberley.jones33@example.org,Lead,2021-10-02,"Jones, Kimberley",Parkes-Hodgson,020 7946 0748,NA
+megan.webb34@example.org,Customer,2018-11-06,"Webb, Megan",White Inc,020 7946 0960,Junior Data
+joseph.cooper35@example.com,Lead,2026-09-12,"Cooper, Joseph",Wilkinson-Bell,020 7946 0827,Senior Sales
+amber.oneill36@example.net,NA,2020-12-02,"O'Neill, Amber","Collins, Scott and West",020 7946 0713,Head of Product
+marion.parsons37@example.com,NA,2026-02-07,"Parsons, Marion",Knight Inc,020 7946 0184,Chief Finance
+lynne.mann38@example.org,Qualified,2023-04-02,"Smith, Lynne",Day PLC,020 7946 0673,Head of Data
+simon.collins39@example.com,Customer,04/06/2020,"Collins, Simon",Gordon-Gill,020 7946 0818,-
+brian.jones40@example.org,Qualified,2024-08-08,"Jones, Brian",Sullivan PLC,020 7946 0387,n/a
+donna.day41@example.org,Customer,05/03/2020,"Day, Donna",Waters-Grant,020 7946 0462,Lead Sales
+diana.rees42@example.org,Qualified,2024-08-04,"Rees, Diana","Douglas, Clarke and Hawkins",NA,Senior Data
+ruth.archer43@example.com,Lead,05/09/2019,"Archer, Ruth",Hope-Pugh,null,Chief Data
+jeffrey.roberts44@example.com,Qualified,11/11/2025,"Roberts, Jeffrey",Harvey LLC,020 7946 0206,Senior Data
+christopher.sullivan45@example.com,Customer,07/08/2020,"Sullivan, Christopher", ,020 7946 0459,Head of Sales
+Alexandra.Flynn46@Example.Org,Customer,09/07/2025,"Flynn, Alexandra","Brooks, Williams and Iqbal",020 7946 0879,Lead Sales
+darren.thompson47@example.com,Churned,09/01/2024,"Thompson, Darren","Heath, Wood and Phillips",020 7946 0551,Junior Finance
+richard.hall48@example.com,Qualified,05/09/2021,"Hall, Richard",Davies Inc,020 7946 0513,None
+roger.reed49@example.net,Customer,12/07/2020,"Smith, Roger",Holden-Shaw,020 7946 0612,Head of Product
+Charlene.Nicholls50@Example.Org,Qualified,2025-08-03,"Nicholls, Charlene",Roberts Group,020 7946 0145,Senior Finance
+alice.ryan51@example.com,Lead,2019-03-12,"Ryan, Alice",Cook-Hawkins,None,Lead Finance
+victoria.chapman52@example.com,Customer,09/01/2024,"Chapman, Victoria",Williams LLC,null,-
+sam.bailey53@example.org,Qualified,2021-11-02,"Bailey, Sam","Wright, Roberts and Smart",020 7946 0733,Head of Product
+allan.archer54@example.com,Customer,2019-11-03,"Archer, Allan","Cole, Parry and Brown",020 7946 0969,Junior Operations
+brenda.allen55@example.net,Lead,2020-09-12,"Allen, Brenda",Wheeler PLC,020 7946 0094,Lead Operations

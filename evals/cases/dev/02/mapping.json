@@ -1,0 +1,30 @@
+{
+ "email": [
+  "Contact Details"
+ ],
+ "first_name": [
+  "nm"
+ ],
+ "last_name": [
+  "nm"
+ ],
+ "phone": [
+  "ph"
+ ],
+ "company": [
+  "org"
+ ],
+ "job_title": [
+  "pos"
+ ],
+ "lifecycle_stage": [
+  "stg"
+ ],
+ "country": [],
+ "signup_date": [
+  "reg_dt"
+ ],
+ "contract_value": [
+  "amt"
+ ]
+}

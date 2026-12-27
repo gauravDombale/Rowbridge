@@ -1,0 +1,12 @@
+{
+ "seed": 1006,
+ "damages": [
+  "currency_signs",
+  "european_numbers",
+  "misleading_headers",
+  "renamed_headers",
+  "title_rows",
+  "value_synonyms"
+ ],
+ "ambiguous": {}
+}

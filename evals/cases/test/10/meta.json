@@ -1,0 +1,12 @@
+{
+ "seed": 5009,
+ "damages": [
+  "currency_signs",
+  "last_first_names",
+  "odd_delimiter",
+  "phones_without_codes",
+  "renamed_headers",
+  "value_synonyms"
+ ],
+ "ambiguous": {}
+}

@@ -1,0 +1,12 @@
+{
+ "seed": 1015,
+ "damages": [
+  "blank_tokens",
+  "extra_columns",
+  "last_first_names",
+  "mixed_dates",
+  "phones_without_codes",
+  "renamed_headers"
+ ],
+ "ambiguous": {}
+}

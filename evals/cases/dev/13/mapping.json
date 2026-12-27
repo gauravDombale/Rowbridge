@@ -1,0 +1,28 @@
+{
+ "email": [
+  "Contact Email"
+ ],
+ "first_name": [
+  "Contact Name"
+ ],
+ "last_name": [
+  "Contact Name"
+ ],
+ "phone": [
+  "Phone Number"
+ ],
+ "company": [
+  "Account Name"
+ ],
+ "job_title": [
+  "Job Title"
+ ],
+ "lifecycle_stage": [
+  "Customer Type"
+ ],
+ "country": [],
+ "signup_date": [
+  "Registered"
+ ],
+ "contract_value": []
+}

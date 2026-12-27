@@ -1,0 +1,15 @@
+{
+ "seed": 5022,
+ "damages": [
+  "abbreviated_headers",
+  "european_numbers",
+  "last_first_names",
+  "misleading_headers",
+  "odd_delimiter",
+  "phones_without_country",
+  "value_synonyms"
+ ],
+ "ambiguous": {
+  "phone": "US"
+ }
+}

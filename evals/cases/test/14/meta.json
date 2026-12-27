@@ -1,0 +1,14 @@
+{
+ "seed": 5013,
+ "damages": [
+  "abbreviated_headers",
+  "blank_tokens",
+  "duplicates",
+  "mixed_currencies",
+  "odd_encoding",
+  "title_rows"
+ ],
+ "ambiguous": {
+  "contract_value": "plain"
+ }
+}

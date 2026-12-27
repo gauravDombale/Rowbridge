@@ -1,0 +1,30 @@
+{
+ "email": [
+  "Reply-To Address"
+ ],
+ "first_name": [
+  "Representative"
+ ],
+ "last_name": [
+  "Representative"
+ ],
+ "phone": [
+  "Cell"
+ ],
+ "company": [
+  "Employer"
+ ],
+ "job_title": [
+  "Occupation"
+ ],
+ "lifecycle_stage": [],
+ "country": [
+  "Based In"
+ ],
+ "signup_date": [
+  "Member Since"
+ ],
+ "contract_value": [
+  "Revenue"
+ ]
+}

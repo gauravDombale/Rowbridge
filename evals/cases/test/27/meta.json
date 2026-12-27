@@ -1,0 +1,16 @@
+{
+ "seed": 5026,
+ "damages": [
+  "ambiguous_dates",
+  "blank_tokens",
+  "currency_signs",
+  "foreign_headers",
+  "odd_delimiter",
+  "odd_encoding",
+  "phones_without_country"
+ ],
+ "ambiguous": {
+  "phone": "GB",
+  "signup_date": "month_first"
+ }
+}

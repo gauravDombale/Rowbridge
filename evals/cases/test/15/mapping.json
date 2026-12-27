@@ -1,0 +1,32 @@
+{
+ "email": [
+  "E-mailadres"
+ ],
+ "first_name": [
+  "Voornaam"
+ ],
+ "last_name": [
+  "Achternaam"
+ ],
+ "phone": [
+  "Telefoonnummer"
+ ],
+ "company": [
+  "Bedrijf"
+ ],
+ "job_title": [
+  "Functie"
+ ],
+ "lifecycle_stage": [
+  "Fase"
+ ],
+ "country": [
+  "Woonland"
+ ],
+ "signup_date": [
+  "Aanmelddatum"
+ ],
+ "contract_value": [
+  "Contractwaarde"
+ ]
+}

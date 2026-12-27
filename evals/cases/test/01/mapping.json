@@ -1,0 +1,30 @@
+{
+ "email": [
+  "Electronic Mail"
+ ],
+ "first_name": [
+  "Christian Name"
+ ],
+ "last_name": [
+  "Second Name"
+ ],
+ "phone": [
+  "Daytime Contact Number"
+ ],
+ "company": [
+  "Institution_2"
+ ],
+ "job_title": [],
+ "lifecycle_stage": [
+  "Funnel Step"
+ ],
+ "country": [
+  "Nation"
+ ],
+ "signup_date": [
+  "Onboarded"
+ ],
+ "contract_value": [
+  "Yearly Fee"
+ ]
+}

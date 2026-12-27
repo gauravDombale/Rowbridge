@@ -1,0 +1,13 @@
+{
+ "seed": 5007,
+ "damages": [
+  "abbreviated_headers",
+  "currency_signs",
+  "european_numbers",
+  "mixed_dates",
+  "odd_delimiter",
+  "odd_encoding",
+  "value_synonyms"
+ ],
+ "ambiguous": {}
+}

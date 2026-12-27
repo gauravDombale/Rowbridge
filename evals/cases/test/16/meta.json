@@ -1,0 +1,11 @@
+{
+ "seed": 5015,
+ "damages": [
+  "duplicates",
+  "extra_columns",
+  "renamed_headers",
+  "repeated_headers",
+  "value_synonyms"
+ ],
+ "ambiguous": {}
+}

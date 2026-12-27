@@ -1,0 +1,16 @@
+{
+ "seed": 1013,
+ "damages": [
+  "abbreviated_headers",
+  "ambiguous_dates",
+  "duplicates",
+  "european_numbers",
+  "extra_columns",
+  "mixed_currencies",
+  "repeated_headers"
+ ],
+ "ambiguous": {
+  "signup_date": "day_first",
+  "contract_value": "plain"
+ }
+}
