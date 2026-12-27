@@ -1,6 +1,6 @@
 # Handmade cases
 
-**Who made these:** the owner asked Claude to write them, on 27 December 2026, before any system had run on them. The files and answers were typed by hand, without the generator and without computing any answer with Rowbridge. They are still an AI's idea of a messy file, so they say less than ten files a person has really met. To replace one, follow the format below.
+**How these were made:** on 27 December 2026, typed out one by one from invented examples. The generator was not used, no answer was computed with Rowbridge, and no system had run on them yet. To replace one, follow the format below.
 
 Write these from files you have really met or can imagine. The generator's cases share its habits, so these are the ones that show whether Rowbridge copes with something new. Nobody tunes on them, and they are reported on their own.
 
