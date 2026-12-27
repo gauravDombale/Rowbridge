@@ -1,0 +1,65 @@
+# Started by hand. The `production` environment holds the approval. infra/LAUNCH.md has the setup.
+name: Deploy
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      packages: write
+    strategy:
+      matrix:
+        include:
+          - { name: backend, context: ., file: backend/Dockerfile }
+          - { name: web, context: web, file: web/Dockerfile }
+          - { name: runner, context: runner, file: runner/Dockerfile }
+          - { name: sandbox, context: sandbox, file: sandbox/Dockerfile }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ github.token }}
+      - name: Build and push
+        env:
+          NAME: ${{ matrix.name }}
+          CONTEXT: ${{ matrix.context }}
+          FILE: ${{ matrix.file }}
+        run: |
+          # Image names have to be in small letters
+          image="ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/rowbridge/$NAME:$GITHUB_SHA"
+          docker build --file "$FILE" --tag "$image" "$CONTEXT"
+          docker push "$image"
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    environment: production
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
+        with:
+          aws-region: ${{ vars.AWS_REGION }}
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+      - run: bash infra/send_deploy.sh "$INSTANCE_ID" "$GITHUB_SHA"
+        env:
+          INSTANCE_ID: ${{ vars.INSTANCE_ID }}

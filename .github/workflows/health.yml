@@ -1,0 +1,22 @@
+# GitHub emails the owner when this fails.
+name: Health
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ready:
+    # Quiet until the site is online. SITE_ADDRESS has to be a variable of the repository
+    if: vars.SITE_ADDRESS != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - run: >-
+          curl --fail --silent --show-error --max-time 20 --retry 3 --retry-all-errors
+          "https://$SITE_ADDRESS/api/v1/readyz"
+        env:
+          SITE_ADDRESS: ${{ vars.SITE_ADDRESS }}

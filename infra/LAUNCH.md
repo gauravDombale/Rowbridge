@@ -78,7 +78,7 @@ and these permissions:
 In the GitHub repository's settings:
 
 - Make an environment called `production`, with yourself as required reviewer.
-- Add the variables `AWS_REGION`, `AWS_ROLE_ARN`, `INSTANCE_ID` and `SITE_ADDRESS`. None is secret.
+- Add the repository variables (not in the environment, because Health reads one too) `AWS_REGION`, `AWS_ROLE_ARN`, `INSTANCE_ID` and `SITE_ADDRESS`. None is secret.
 
 ## 5. Deploy
 
