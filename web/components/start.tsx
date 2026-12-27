@@ -98,12 +98,12 @@ export function Start() {
         >
           <label htmlFor={input} className="flex items-center gap-2 font-medium">
             <FileUp aria-hidden="true" className="size-5 shrink-0 text-accent" />
-            Drop a CSV or Excel (.xlsx) file here, or choose one
+            Drop a CSV, TSV or Excel (.xlsx) file here, or choose one
           </label>
           <input
             id={input}
             type="file"
-            accept=".csv,.xlsx"
+            accept=".csv,.tsv,.xlsx"
             disabled={busy}
             onChange={(event) => {
               const file = event.target.files?.[0];

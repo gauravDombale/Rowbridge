@@ -39,9 +39,7 @@ export function LoadPanel({
       <h2 id="load-title" className="font-semibold text-2xl">
         {loadable === 1 ? "1 clean contact" : `${loadable} clean contacts`}
       </h2>
-      {view.last_load && view.last_load.status !== "running" && (
-        <LoadResult load={view.last_load} />
-      )}
+      {view.last_load && view.status !== "loading" && <LoadResult load={view.last_load} />}
       {load.isError && <Notice tone="alarm">{load.error.message}</Notice>}
       {loadable > 0 ? (
         <div className="flex flex-wrap gap-3">

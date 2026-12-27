@@ -282,6 +282,18 @@ describe("loading and deleting", () => {
     });
   });
 
+  test("gives no numbers while a load is still running", async () => {
+    const last_load = { destination: "postgres", status: "queued", sent: 0, created: 0 } as const;
+    mockApi({
+      [`GET /imports/${ID}/rows`]: noRows,
+      "GET /imports": () =>
+        view({ status: "loading", last_load: { ...last_load, updated: 0, failed: 0 } }),
+    });
+    show(<ImportPage id={ID} />);
+    expect(await screen.findByRole("button", { name: "Loading…" })).toBeDefined();
+    expect(screen.queryByText(/Sent 0/)).toBeNull();
+  });
+
   test("offers no load when nothing is ready", async () => {
     mockApi({
       [`GET /imports/${ID}/rows`]: noRows,

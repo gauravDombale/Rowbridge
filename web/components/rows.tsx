@@ -148,7 +148,8 @@ function RowTable({
       aria-label="Rows, scrolls sideways"
       // biome-ignore lint/a11y/noNoninteractiveTabindex: a scroll area has to be reachable by keyboard
       tabIndex={0}
-      className="panel max-w-full overflow-x-auto"
+      // "relative" keeps the hidden "Edit" heading inside, or it would widen the whole page
+      className="panel relative max-w-full overflow-x-auto"
     >
       <table className="text-left text-sm">
         <thead className="border-line border-b">

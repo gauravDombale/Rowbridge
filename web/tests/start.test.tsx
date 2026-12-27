@@ -25,7 +25,8 @@ test("starts a sample", async () => {
 test("uploads a chosen file, once", async () => {
   const seen = mockApi({ "POST /imports": () => Response.json(view(), { status: 202 }) });
   show(<Start />);
-  const input = screen.getByLabelText(/Drop a CSV or Excel/);
+  const input = screen.getByLabelText(/Drop a CSV, TSV or Excel/);
+  expect(input.getAttribute("accept")).toBe(".csv,.tsv,.xlsx");
   fireEvent.change(input, { target: { files: [file()] } });
   await waitFor(() => expect(push).toHaveBeenCalledOnce());
   expect(seen).toHaveLength(1);
@@ -36,7 +37,7 @@ test("uploads a chosen file, once", async () => {
 test("uploads a dropped file", async () => {
   mockApi({ "POST /imports": () => Response.json(view(), { status: 202 }) });
   show(<Start />);
-  const zone = screen.getByText(/Drop a CSV or Excel/).parentElement as HTMLElement;
+  const zone = screen.getByText(/Drop a CSV, TSV or Excel/).parentElement as HTMLElement;
   fireEvent.drop(zone, { dataTransfer: { files: [file()] } });
   await waitFor(() => expect(push).toHaveBeenCalledOnce());
 });
@@ -44,9 +45,11 @@ test("uploads a dropped file", async () => {
 test("shows why a file was refused, and lets the person try again", async () => {
   mockApi({ "POST /imports": () => refusal("file_too_large", "The file is over 2 MB.", 413) });
   show(<Start />);
-  fireEvent.change(screen.getByLabelText(/Drop a CSV or Excel/), { target: { files: [file()] } });
+  fireEvent.change(screen.getByLabelText(/Drop a CSV, TSV or Excel/), {
+    target: { files: [file()] },
+  });
   expect((await screen.findByRole("alert")).textContent).toBe("The file is over 2 MB.");
-  expect(screen.getByLabelText(/Drop a CSV or Excel/).hasAttribute("disabled")).toBe(false);
+  expect(screen.getByLabelText(/Drop a CSV, TSV or Excel/).hasAttribute("disabled")).toBe(false);
 });
 
 test("says when only a proxy answers", async () => {
