@@ -90,6 +90,7 @@ services:
       FORWARDED_ALLOW_IPS: 172.30.0.2
       # Only the worker needs these
       ANTHROPIC_API_KEY: ""
+      GEMINI_API_KEY: ""
       HUBSPOT_SERVICE_KEY: ""
     networks: [edge, data]
     mem_limit: 512m

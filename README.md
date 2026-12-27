@@ -118,6 +118,8 @@ You can start five imports an hour. For more while you try things, raise `IMPORT
 
 This costs money. Set a low monthly limit in the Claude console, put `ANTHROPIC_API_KEY` in `.env`, and set `LLM_MODE=live`. The app stops at `DAILY_LLM_BUDGET_USD`.
 
+Gemini works too, also with a free key: put it in `GEMINI_API_KEY` and set `MAPPER_MODEL=gemini-3.5-flash-lite`. With a free Gemini key, Google may use what is sent to improve its products.
+
 ```bash
 make eval-live MODEL=claude-haiku-5-5   # names the most it can cost, and asks first
 make compare                            # the models side by side
@@ -142,7 +144,7 @@ make client             # rebuilds web/lib/api after the API changes
 
 ## Security and privacy
 
-- Use invented data in the demo. Column names and up to 50 different values from each column go to the AI provider. Claude Opus 5.6 requires the provider to keep that data for 30 days.
+- Use invented data in the demo. Column names and up to 50 different values from each column go to the AI provider. Claude Opus 5.6 requires the provider to keep that data for 30 days. With a free Gemini key, Google may use what is sent to improve its products.
 - Files, rows and answers are deleted 24 hours after the upload, or at once with **Delete**. Contacts that a visitor loaded go after a week without a visit.
 - A signed cookie ties each visitor to a workspace. Another visitor's import answers 404.
 - Logs hold ids, counts and times. They never hold cell values, file names, keys or addresses.

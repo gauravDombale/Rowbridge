@@ -34,6 +34,7 @@ class Settings(BaseSettings):
 
     llm_mode: Literal["fake", "replay", "record", "live"] = "fake"
     anthropic_api_key: SecretStr = SecretStr("")
+    gemini_api_key: SecretStr = SecretStr("")
     mapper_model: str = "claude-opus-5-6"
     mapper_effort: str = "medium"
     daily_llm_budget_usd: Decimal = Field(default=Decimal("3.00"), ge=0)

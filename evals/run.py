@@ -31,7 +31,7 @@ from evals.systems import (
     Purse,
     name_matching,
 )
-from rowbridge.agent.model import PRICES, ClaudeMapper, MapperModel, RecordedMapper
+from rowbridge.agent.model import PRICES, MapperModel, RecordedMapper, live_mapper
 from rowbridge.agent.prompts import PROMPT_VERSION
 from rowbridge.core.schema import CONTACT
 from rowbridge.core.validate import check_row
@@ -134,19 +134,20 @@ def run(split: str, model: Model) -> dict[str, object]:
 
 def record(split: str, model: Model, limit: Decimal) -> None:
     """Asks the live model for the replies that are not recorded yet, one case after another."""
-    key = get_settings().anthropic_api_key.get_secret_value()
-    if not key:
-        sys.exit("Put your ANTHROPIC_API_KEY in .env first. Live runs need it.")
+    try:
+        live = live_mapper(get_settings(), model.name, model.effort)
+    except ValueError as problem:
+        sys.exit(str(problem))
     cases = load_cases(split)
     print(
         f"This sends the profiles of {len(cases)} generated {split} files to {model.name}, with "
-        f"{model.effort} effort.\nIt costs real money: at most ${limit:.2f}. Usable "
-        "replies from earlier runs are not paid for again."
+        f"{model.effort} effort.\nIt costs real money, unless the key is a free one: at most "
+        f"${limit:.2f}. Usable replies from earlier runs are not paid for again."
     )
     if input("Type yes to go on: ").strip().lower() != "yes":
         sys.exit("Nothing was sent.")
     purse = Purse(limit)
-    systems = ModelSystems(model.mapper(ClaudeMapper(key, model.name, model.effort)), purse)
+    systems = ModelSystems(model.mapper(live), purse)
     for number, case in enumerate(cases, start=1):
         # The other systems' calls are among the ones this makes
         asyncio.run(systems.with_answers(case))

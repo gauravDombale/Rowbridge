@@ -8,15 +8,18 @@ from types import SimpleNamespace
 from typing import Any
 
 import anthropic
+import httpx
 import httpx2
 import pytest
 from pydantic import ValidationError
+from tenacity import wait_exponential_jitter
 
 from rowbridge.agent import prompts
 from rowbridge.agent.model import (
     PRICES,
     ClaudeMapper,
     FakeMapper,
+    GeminiMapper,
     MappingProposal,
     MappingRequest,
     ModelResult,
@@ -25,6 +28,7 @@ from rowbridge.agent.model import (
     RepairRequest,
     SafeMappingProposal,
     Usage,
+    gemini_schema,
     make_mapper,
     usable_recipe,
 )
@@ -115,6 +119,92 @@ class TestClaude:
         assert haiku.cost(100_001, 0) > Decimal("0.05")
         with pytest.raises(ValueError, match="no price"):
             ClaudeMapper("", "some-new-model", "medium")
+
+
+def gemini(*answers: httpx.Response | Exception) -> tuple[GeminiMapper, list[httpx.Request]]:
+    sent: list[httpx.Request] = []
+    left = list(answers)
+
+    def handle(request: httpx.Request) -> httpx.Response:
+        sent.append(request)
+        answer = left.pop(0)
+        if isinstance(answer, Exception):
+            raise answer
+        return answer
+
+    client = httpx.AsyncClient(transport=httpx.MockTransport(handle))
+    mapper = GeminiMapper("the-key", "gemini-3.5-flash-lite", "medium", client=client)
+    mapper.wait = wait_exponential_jitter(max=0)
+    return mapper, sent
+
+
+def gemini_reply(text: str | None = None, finish: str = "STOP") -> httpx.Response:
+    answer = json.dumps({"fields": [m.model_dump() for m in MAPPINGS]}) if text is None else text
+    parts = [{"text": "Let me see.", "thought": True}, {"text": answer}]
+    usage = {"promptTokenCount": 1000, "candidatesTokenCount": 300, "thoughtsTokenCount": 200}
+    candidate = {"content": {"parts": parts}, "finishReason": finish}
+    return httpx.Response(200, json={"candidates": [candidate], "usageMetadata": usage})
+
+
+class TestGemini:
+    async def test_a_reply_becomes_mappings_and_thinking_is_paid_for(self) -> None:
+        mapper, sent = gemini(gemini_reply())
+        result = await mapper.propose(REQUEST)
+        assert result.mappings == MAPPINGS
+        assert (result.usage.input_tokens, result.usage.output_tokens) == (1000, 500)
+        assert result.usage.cost == Decimal("0.00155")
+        assert result.usage.cost < mapper.highest_cost(REQUEST)
+        # The key must not be in the address, because addresses are logged
+        assert "the-key" not in str(sent[0].url)
+        assert sent[0].headers["x-goog-api-key"] == "the-key"
+        body = json.loads(sent[0].content)
+        assert body["generationConfig"]["thinkingConfig"] == {"thinkingLevel": "medium"}
+        assert "PythonCode" not in str(body["generationConfig"]["responseJsonSchema"])
+
+    async def test_a_busy_service_is_asked_again(self) -> None:
+        mapper, sent = gemini(httpx.Response(503), httpx.Response(429), gemini_reply())
+        assert (await mapper.propose(REQUEST)).mappings == MAPPINGS
+        assert len(sent) == 3
+
+    @pytest.mark.parametrize(
+        ("answers", "reason", "calls"),
+        [
+            ([httpx.Response(503)] * 4, "http_503", 4),
+            ([httpx.Response(400)], "http_400", 1),
+            ([httpx.ReadTimeout("slow")], "connection", 1),
+        ],
+    )
+    async def test_an_outage_costs_nothing(self, answers: Any, reason: str, calls: int) -> None:
+        mapper, sent = gemini(*answers)
+        with pytest.raises(ModelUnusable, match=reason) as caught:
+            await mapper.propose(REQUEST)
+        assert caught.value.is_outage
+        assert caught.value.usage.cost == 0
+        assert len(sent) == calls
+
+    @pytest.mark.parametrize(
+        ("answer", "reason"),
+        [
+            (gemini_reply(finish="MAX_TOKENS"), "max_tokens"),
+            (gemini_reply("not json"), "invalid_output"),
+            (gemini_reply('{"fields": [{"op": {"kind": "email"}}]}'), "invalid_output"),
+            (httpx.Response(200, json={"usageMetadata": {}}), "empty_output"),
+            (httpx.Response(200, text="<html>"), "invalid_output"),
+        ],
+    )
+    async def test_a_bad_reply_is_unusable(self, answer: httpx.Response, reason: str) -> None:
+        mapper, _ = gemini(answer)
+        with pytest.raises(ModelUnusable) as caught:
+            await mapper.propose(REQUEST)
+        assert caught.value.reason == reason
+        assert not caught.value.is_outage
+
+    @pytest.mark.parametrize("proposal", [MappingProposal, SafeMappingProposal])
+    def test_the_schema_uses_only_keywords_gemini_enforces(self, proposal: Any) -> None:
+        text = json.dumps(gemini_schema(proposal.model_json_schema()))
+        for keyword in ("oneOf", "const", "discriminator"):
+            assert f'"{keyword}"' not in text
+        assert '"enum": ["split_name"]' in text
 
 
 class TestSchema:
@@ -216,6 +306,16 @@ class TestChoice:
         for mode in ("live", "record"):
             with pytest.raises(ValueError, match="ANTHROPIC_API_KEY"):
                 mapper(mode, key="")
+
+    def test_the_model_name_picks_the_provider(
+        self, make_settings: MakeSettings, tmp_path: Path
+    ) -> None:
+        name = "gemini-3.5-flash-lite"
+        chosen = make_settings(llm_mode="live", mapper_model=name, gemini_api_key="k")
+        assert isinstance(make_mapper(chosen, tmp_path), GeminiMapper)
+        missing = make_settings(llm_mode="live", mapper_model=name, anthropic_api_key="k")
+        with pytest.raises(ValueError, match="GEMINI_API_KEY"):
+            make_mapper(missing, tmp_path)
 
 
 def test_a_reply_must_fit_the_file() -> None:

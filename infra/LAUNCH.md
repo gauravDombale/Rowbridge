@@ -103,3 +103,7 @@ migration has to leave tables that the older version can still use.
 Set a low monthly limit in the Claude console first. Then set `LLM_MODE=live` and
 `ANTHROPIC_API_KEY` in `/opt/rowbridge/.env`, and run **Deploy** again. The app itself stops at
 `DAILY_LLM_BUDGET_USD`.
+
+Gemini works too: set `GEMINI_API_KEY` and a `MAPPER_MODEL` such as `gemini-3.5-flash-lite`.
+With a free Gemini key, Google may use what is sent to improve its products,
+so use a paid one for a public site.

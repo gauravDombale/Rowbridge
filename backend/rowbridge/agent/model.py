@@ -1,4 +1,4 @@
-"""The model behind the agent: Claude, recorded replies, or fixed answers for tests and demos."""
+"""The model behind the agent: Claude, Gemini, recorded replies, or fixed answers."""
 
 import hashlib
 import json
@@ -10,7 +10,14 @@ from time import perf_counter
 from typing import Any, Protocol
 
 import anthropic
+import httpx
 from pydantic import BaseModel, ValidationError
+from tenacity import (
+    AsyncRetrying,
+    retry_if_result,
+    stop_after_attempt,
+    wait_exponential_jitter,
+)
 
 from rowbridge.agent.prompts import PROMPT_VERSION, SYSTEM_PROMPT, mapping_message, repair_message
 from rowbridge.core.apply import FieldErrors
@@ -55,6 +62,10 @@ PRICES = {
     "claude-haiku-5-5": Price(
         Decimal("0.10"), Decimal("0.50"), long_input=Decimal("0.50"), long_output=Decimal("2.50")
     ),
+    # Google's paid prices, from 1 January 2027 where they change. A free key is billed nothing,
+    # but its calls count in the budgets at these prices, so the budgets still limit them
+    "gemini-3.8-flash": Price(Decimal("1.50"), Decimal("7.50")),
+    "gemini-3.5-flash-lite": Price(Decimal("0.30"), Decimal("2.50")),
 }
 
 
@@ -150,12 +161,33 @@ class MapperModel(Protocol):
         ...
 
 
+def check_price(model: str) -> None:
+    if model not in PRICES:
+        raise ValueError(f"there is no price for the model {model!r}, so no budget would hold")
+
+
+def most_a_call_costs(model: str, req: ModelRequest) -> Decimal:
+    # No text has more tokens than bytes. Names and values in other alphabets come close to
+    # one for two, so a third of the bytes would be too low for them
+    text_bytes = len((SYSTEM_PROMPT + req.message).encode())
+    return PRICES[model].cost(text_bytes // 2 + 4000, MAX_OUTPUT_TOKENS)
+
+
+def make_usage(model: str, started: float, input_tokens: int = 0, output_tokens: int = 0) -> Usage:
+    return Usage(
+        model=model,
+        input_tokens=input_tokens,
+        output_tokens=output_tokens,
+        milliseconds=round((perf_counter() - started) * 1000),
+        cost=PRICES[model].cost(input_tokens, output_tokens),
+    )
+
+
 class ClaudeMapper:
     def __init__(
         self, api_key: str, model: str, effort: str, client: anthropic.AsyncAnthropic | None = None
     ) -> None:
-        if model not in PRICES:
-            raise ValueError(f"there is no price for the model {model!r}, so no budget would hold")
+        check_price(model)
         self.name = model
         self.effort: Any = effort
         self.client = client or anthropic.AsyncAnthropic(api_key=api_key)
@@ -167,22 +199,13 @@ class ClaudeMapper:
         return await self._ask(req)
 
     def highest_cost(self, req: ModelRequest) -> Decimal:
-        # No text has more tokens than bytes. Names and values in other alphabets come close to
-        # one for two, so a third of the bytes would be too low for them
-        text_bytes = len((SYSTEM_PROMPT + req.message).encode())
-        return PRICES[self.name].cost(text_bytes // 2 + 4000, MAX_OUTPUT_TOKENS)
+        return most_a_call_costs(self.name, req)
 
     async def _ask(self, req: ModelRequest) -> ModelResult:
         started = perf_counter()
 
         def usage(input_tokens: int = 0, output_tokens: int = 0) -> Usage:
-            return Usage(
-                model=self.name,
-                input_tokens=input_tokens,
-                output_tokens=output_tokens,
-                milliseconds=round((perf_counter() - started) * 1000),
-                cost=PRICES[self.name].cost(input_tokens, output_tokens),
-            )
+            return make_usage(self.name, started, input_tokens, output_tokens)
 
         output_format: type[Proposal] = MappingProposal if req.allow_python else SafeMappingProposal
         try:
@@ -209,6 +232,131 @@ class ClaudeMapper:
         if not isinstance(proposal, MappingProposal | SafeMappingProposal):
             raise ModelUnusable("empty_output", used)
         mappings = [FieldMapping.model_validate(m.model_dump()) for m in proposal.fields]
+        return ModelResult(mappings, used)
+
+
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models"
+GEMINI_SECONDS = 60
+
+
+def gemini_schema(node: Any) -> Any:
+    """The same JSON Schema, in the keywords that Gemini enforces."""
+    if isinstance(node, list):
+        return [gemini_schema(item) for item in node]
+    if not isinstance(node, dict):
+        return node
+    plain = {key: gemini_schema(value) for key, value in node.items() if key != "discriminator"}
+    if "oneOf" in plain:
+        plain["anyOf"] = plain.pop("oneOf")
+    if "const" in plain:
+        plain["enum"] = [plain.pop("const")]
+    return plain
+
+
+class _GeminiPart(BaseModel):
+    text: str = ""
+    thought: bool = False
+
+
+class _GeminiContent(BaseModel):
+    parts: list[_GeminiPart] = []
+
+
+class _GeminiCandidate(BaseModel):
+    content: _GeminiContent = _GeminiContent()
+    finishReason: str = "no_stop_reason"
+
+
+class _GeminiUsage(BaseModel):
+    promptTokenCount: int = 0
+    candidatesTokenCount: int = 0
+    thoughtsTokenCount: int = 0
+
+
+class _GeminiReply(BaseModel):
+    candidates: list[_GeminiCandidate] = []
+    usageMetadata: _GeminiUsage = _GeminiUsage()
+
+
+def _is_busy(response: httpx.Response) -> bool:
+    return response.status_code == 429 or response.status_code >= 500
+
+
+class GeminiMapper:
+    """Google's Gemini over plain HTTP, so it needs no other package."""
+
+    def __init__(
+        self, api_key: str, model: str, effort: str, client: httpx.AsyncClient | None = None
+    ) -> None:
+        check_price(model)
+        self.name = model
+        self.effort = effort
+        self.headers = {"x-goog-api-key": api_key}
+        self.client = client or httpx.AsyncClient(timeout=GEMINI_SECONDS)
+        self.wait = wait_exponential_jitter(multiplier=2, max=15)
+
+    async def propose(self, req: MappingRequest) -> ModelResult:
+        return await self._ask(req)
+
+    async def repair(self, req: RepairRequest) -> ModelResult:
+        return await self._ask(req)
+
+    def highest_cost(self, req: ModelRequest) -> Decimal:
+        return most_a_call_costs(self.name, req)
+
+    async def _send(self, body: dict[str, Any]) -> httpx.Response:
+        # There is no SDK here to try again when Google is busy. A refused call costs nothing
+        retrying = AsyncRetrying(
+            retry=retry_if_result(_is_busy),
+            stop=stop_after_attempt(4),
+            wait=self.wait,
+            retry_error_callback=lambda state: state.outcome.result() if state.outcome else None,
+        )
+        url = f"{GEMINI_URL}/{self.name}:generateContent"
+        response: httpx.Response = await retrying(
+            self.client.post, url, json=body, headers=self.headers
+        )
+        return response
+
+    async def _ask(self, req: ModelRequest) -> ModelResult:
+        started = perf_counter()
+        output_format: type[Proposal] = MappingProposal if req.allow_python else SafeMappingProposal
+        body = {
+            "systemInstruction": {"parts": [{"text": SYSTEM_PROMPT}]},
+            "contents": [{"role": "user", "parts": [{"text": req.message}]}],
+            "generationConfig": {
+                "maxOutputTokens": MAX_OUTPUT_TOKENS,
+                "thinkingConfig": {"thinkingLevel": self.effort},
+                "responseMimeType": "application/json",
+                "responseJsonSchema": gemini_schema(output_format.model_json_schema()),
+            },
+        }
+        try:
+            response = await self._send(body)
+        except httpx.HTTPError as problem:
+            raise ModelUnusable("connection", make_usage(self.name, started)) from problem
+        if response.status_code != 200:
+            raise ModelUnusable(f"http_{response.status_code}", make_usage(self.name, started))
+        try:
+            reply = _GeminiReply.model_validate_json(response.content)
+        except ValidationError as problem:
+            cost = self.highest_cost(req)
+            raise ModelUnusable("invalid_output", Usage(self.name, cost=cost)) from problem
+        tokens = reply.usageMetadata
+        # Thinking is billed as output
+        output_tokens = tokens.candidatesTokenCount + tokens.thoughtsTokenCount
+        used = make_usage(self.name, started, tokens.promptTokenCount, output_tokens)
+        if not reply.candidates:
+            raise ModelUnusable("empty_output", used)
+        candidate = reply.candidates[0]
+        if candidate.finishReason != "STOP":
+            raise ModelUnusable(candidate.finishReason.lower(), used)
+        text = "".join(part.text for part in candidate.content.parts if not part.thought)
+        try:
+            proposal = output_format.model_validate_json(text)
+            mappings = [FieldMapping.model_validate(m.model_dump()) for m in proposal.fields]
+        except ValidationError as problem:
+            raise ModelUnusable("invalid_output", used) from problem
         return ModelResult(mappings, used)
 
 
@@ -345,15 +493,23 @@ class FakeMapper:
         return Decimal(0)
 
 
+def live_mapper(settings: Settings, model: str, effort: str) -> MapperModel:
+    """The provider follows from the model's name."""
+    is_gemini = model.startswith("gemini-")
+    secret = settings.gemini_api_key if is_gemini else settings.anthropic_api_key
+    key = secret.get_secret_value()
+    if not key:
+        name = "GEMINI_API_KEY" if is_gemini else "ANTHROPIC_API_KEY"
+        raise ValueError(f"{name} is needed to ask {model}. Put it in .env")
+    return GeminiMapper(key, model, effort) if is_gemini else ClaudeMapper(key, model, effort)
+
+
 def make_mapper(settings: Settings, recordings: Path) -> MapperModel:
     if settings.llm_mode == "fake":
         return FakeMapper()
     live = None
     if settings.llm_mode in {"live", "record"}:
-        key = settings.anthropic_api_key.get_secret_value()
-        if not key:
-            raise ValueError("ANTHROPIC_API_KEY is needed when LLM_MODE is live or record")
-        live = ClaudeMapper(key, settings.mapper_model, settings.mapper_effort)
+        live = live_mapper(settings, settings.mapper_model, settings.mapper_effort)
         if settings.llm_mode == "live":
             return live
     return RecordedMapper(recordings, settings.mapper_model, settings.mapper_effort, live)

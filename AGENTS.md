@@ -181,7 +181,7 @@ class MapperModel(Protocol):
     async def repair(self, req: RepairRequest) -> ModelResult: ...
 ```
 
-`ModelResult` holds the mappings, input and output tokens, milliseconds and cost. Provide `ClaudeMapper`, `RecordedMapper` (replays files keyed by a SHA-256 of the request, prompt version and model) and `FakeMapper` (fixed answers for the three samples and tests, name matching for any other file). `LLM_MODE` picks one: `live`, `record` (live, and saves the reply), `replay` or `fake`.
+`ModelResult` holds the mappings, input and output tokens, milliseconds and cost. Provide `ClaudeMapper`, `GeminiMapper` (used when the model id starts with `gemini-`), `RecordedMapper` (replays files keyed by a SHA-256 of the request, prompt version and model) and `FakeMapper` (fixed answers for the three samples and tests, name matching for any other file). `LLM_MODE` picks one: `live`, `record` (live, and saves the reply), `replay` or `fake`.
 
 ```python
 response = await client.messages.parse(
@@ -400,9 +400,11 @@ ADMIN_TOKEN=change-me
 IP_HASH_SALT=change-me
 RUNNER_TOKEN=change-me
 
-# fake, replay, record or live. The key is needed for record and live
+# fake, replay, record or live. Record and live need the key of the model's provider
 LLM_MODE=fake
 ANTHROPIC_API_KEY=
+GEMINI_API_KEY=
+# claude-... or gemini-...
 MAPPER_MODEL=claude-opus-5-6
 MAPPER_EFFORT=medium
 DAILY_LLM_BUDGET_USD=3.00
