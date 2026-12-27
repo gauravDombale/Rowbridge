@@ -91,6 +91,7 @@ services:
       # Only the worker needs these
       ANTHROPIC_API_KEY: ""
       GEMINI_API_KEY: ""
+      GROQ_API_KEY: ""
       HUBSPOT_SERVICE_KEY: ""
     networks: [edge, data]
     mem_limit: 512m

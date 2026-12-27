@@ -66,10 +66,11 @@ ADMIN_TOKEN=$(secret)
 IP_HASH_SALT=$(secret)
 RUNNER_TOKEN=$(secret)
 
-# fake runs without AI. For live, put your key in ANTHROPIC_API_KEY or GEMINI_API_KEY
+# fake runs without AI. For live, put your key in ANTHROPIC_API_KEY, GEMINI_API_KEY or GROQ_API_KEY
 LLM_MODE=fake
 ANTHROPIC_API_KEY=
 GEMINI_API_KEY=
+GROQ_API_KEY=
 MAPPER_MODEL=claude-opus-5-6
 MAPPER_EFFORT=medium
 DAILY_LLM_BUDGET_USD=3.00

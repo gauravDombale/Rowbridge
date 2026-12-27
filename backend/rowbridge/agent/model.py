@@ -1,4 +1,4 @@
-"""The model behind the agent: Claude, Gemini, recorded replies, or fixed answers."""
+"""The model behind the agent: Claude, Gemini, Groq, recorded replies, or fixed answers."""
 
 import hashlib
 import json
@@ -14,6 +14,7 @@ import httpx
 from pydantic import BaseModel, ValidationError
 from tenacity import (
     AsyncRetrying,
+    RetryCallState,
     retry_if_result,
     stop_after_attempt,
     wait_exponential_jitter,
@@ -66,6 +67,9 @@ PRICES = {
     # but its calls count in the budgets at these prices, so the budgets still limit them
     "gemini-3.8-flash": Price(Decimal("1.50"), Decimal("7.50")),
     "gemini-3.5-flash-lite": Price(Decimal("0.30"), Decimal("2.50")),
+    # Groq's paid prices, counted the same way
+    "openai/gpt-oss-120b": Price(Decimal("0.33"), Decimal("0.71")),
+    "openai/gpt-oss-20b": Price(Decimal("0.17"), Decimal("0.36")),
 }
 
 
@@ -236,16 +240,19 @@ class ClaudeMapper:
 
 
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models"
-GEMINI_SECONDS = 60
+GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
+GROQ_MODELS = {"openai/gpt-oss-120b", "openai/gpt-oss-20b"}
+HTTP_SECONDS = 60
+MOST_WAIT_SECONDS = 60
 
 
-def gemini_schema(node: Any) -> Any:
-    """The same JSON Schema, in the keywords that Gemini enforces."""
+def plain_schema(node: Any) -> Any:
+    """The same JSON Schema, in the keywords that Gemini and Groq enforce."""
     if isinstance(node, list):
-        return [gemini_schema(item) for item in node]
+        return [plain_schema(item) for item in node]
     if not isinstance(node, dict):
         return node
-    plain = {key: gemini_schema(value) for key, value in node.items() if key != "discriminator"}
+    plain = {key: plain_schema(value) for key, value in node.items() if key != "discriminator"}
     if "oneOf" in plain:
         plain["anyOf"] = plain.pop("oneOf")
     if "const" in plain:
@@ -282,8 +289,16 @@ def _is_busy(response: httpx.Response) -> bool:
     return response.status_code == 429 or response.status_code >= 500
 
 
-class GeminiMapper:
-    """Google's Gemini over plain HTTP, so it needs no other package."""
+def _wait_seconds(state: RetryCallState) -> float:
+    response = state.outcome.result() if state.outcome else None
+    asked = response.headers.get("Retry-After", "") if response is not None else ""
+    if asked.isdigit():
+        return min(int(asked) + 1, MOST_WAIT_SECONDS)
+    return wait_exponential_jitter(multiplier=2, max=15)(state)
+
+
+class HttpMapper:
+    """What the providers without an SDK share. They need no other package."""
 
     def __init__(
         self, api_key: str, model: str, effort: str, client: httpx.AsyncClient | None = None
@@ -291,9 +306,8 @@ class GeminiMapper:
         check_price(model)
         self.name = model
         self.effort = effort
-        self.headers = {"x-goog-api-key": api_key}
-        self.client = client or httpx.AsyncClient(timeout=GEMINI_SECONDS)
-        self.wait = wait_exponential_jitter(multiplier=2, max=15)
+        self.api_key = api_key
+        self.client = client or httpx.AsyncClient(timeout=HTTP_SECONDS)
 
     async def propose(self, req: MappingRequest) -> ModelResult:
         return await self._ask(req)
@@ -304,23 +318,56 @@ class GeminiMapper:
     def highest_cost(self, req: ModelRequest) -> Decimal:
         return most_a_call_costs(self.name, req)
 
-    async def _send(self, body: dict[str, Any]) -> httpx.Response:
-        # There is no SDK here to try again when Google is busy. A refused call costs nothing
+    async def _ask(self, req: ModelRequest) -> ModelResult:
+        raise NotImplementedError
+
+    async def _send(
+        self, url: str, headers: dict[str, str], body: dict[str, Any], started: float
+    ) -> bytes:
+        # There is no SDK here to try again when the provider is busy. A refused call costs nothing
         retrying = AsyncRetrying(
             retry=retry_if_result(_is_busy),
             stop=stop_after_attempt(4),
-            wait=self.wait,
+            wait=_wait_seconds,
             retry_error_callback=lambda state: state.outcome.result() if state.outcome else None,
         )
-        url = f"{GEMINI_URL}/{self.name}:generateContent"
-        response: httpx.Response = await retrying(
-            self.client.post, url, json=body, headers=self.headers
-        )
-        return response
+        try:
+            response: httpx.Response = await retrying(
+                self.client.post, url, json=body, headers=headers
+            )
+        except httpx.HTTPError as problem:
+            raise ModelUnusable("connection", make_usage(self.name, started)) from problem
+        if response.status_code != 200:
+            raise ModelUnusable(f"http_{response.status_code}", make_usage(self.name, started))
+        return response.content
 
+    def _read[Reply: BaseModel](
+        self, kind: type[Reply], content: bytes, req: ModelRequest
+    ) -> Reply:
+        try:
+            return kind.model_validate_json(content)
+        except ValidationError as problem:
+            # Its size is unknown. Assume the largest
+            cost = self.highest_cost(req)
+            raise ModelUnusable("invalid_output", Usage(self.name, cost=cost)) from problem
+
+
+def output_format_for(req: ModelRequest) -> type[Proposal]:
+    return MappingProposal if req.allow_python else SafeMappingProposal
+
+
+def parse_proposal(text: str, req: ModelRequest, used: Usage) -> ModelResult:
+    try:
+        proposal = output_format_for(req).model_validate_json(text)
+        mappings = [FieldMapping.model_validate(m.model_dump()) for m in proposal.fields]
+    except ValidationError as problem:
+        raise ModelUnusable("invalid_output", used) from problem
+    return ModelResult(mappings, used)
+
+
+class GeminiMapper(HttpMapper):
     async def _ask(self, req: ModelRequest) -> ModelResult:
         started = perf_counter()
-        output_format: type[Proposal] = MappingProposal if req.allow_python else SafeMappingProposal
         body = {
             "systemInstruction": {"parts": [{"text": SYSTEM_PROMPT}]},
             "contents": [{"role": "user", "parts": [{"text": req.message}]}],
@@ -328,20 +375,12 @@ class GeminiMapper:
                 "maxOutputTokens": MAX_OUTPUT_TOKENS,
                 "thinkingConfig": {"thinkingLevel": self.effort},
                 "responseMimeType": "application/json",
-                "responseJsonSchema": gemini_schema(output_format.model_json_schema()),
+                "responseJsonSchema": plain_schema(output_format_for(req).model_json_schema()),
             },
         }
-        try:
-            response = await self._send(body)
-        except httpx.HTTPError as problem:
-            raise ModelUnusable("connection", make_usage(self.name, started)) from problem
-        if response.status_code != 200:
-            raise ModelUnusable(f"http_{response.status_code}", make_usage(self.name, started))
-        try:
-            reply = _GeminiReply.model_validate_json(response.content)
-        except ValidationError as problem:
-            cost = self.highest_cost(req)
-            raise ModelUnusable("invalid_output", Usage(self.name, cost=cost)) from problem
+        url = f"{GEMINI_URL}/{self.name}:generateContent"
+        content = await self._send(url, {"x-goog-api-key": self.api_key}, body, started)
+        reply = self._read(_GeminiReply, content, req)
         tokens = reply.usageMetadata
         # Thinking is billed as output
         output_tokens = tokens.candidatesTokenCount + tokens.thoughtsTokenCount
@@ -352,12 +391,71 @@ class GeminiMapper:
         if candidate.finishReason != "STOP":
             raise ModelUnusable(candidate.finishReason.lower(), used)
         text = "".join(part.text for part in candidate.content.parts if not part.thought)
-        try:
-            proposal = output_format.model_validate_json(text)
-            mappings = [FieldMapping.model_validate(m.model_dump()) for m in proposal.fields]
-        except ValidationError as problem:
-            raise ModelUnusable("invalid_output", used) from problem
-        return ModelResult(mappings, used)
+        return parse_proposal(text, req, used)
+
+
+def closed_schema(node: Any) -> Any:
+    """Every object closed and every key required, which Groq's strict mode asks for."""
+    if isinstance(node, list):
+        return [closed_schema(item) for item in node]
+    if not isinstance(node, dict):
+        return node
+    closed = {key: closed_schema(value) for key, value in node.items()}
+    if closed.get("type") == "object":
+        closed["additionalProperties"] = False
+        closed["required"] = list(closed["properties"])
+    return closed
+
+
+class _GroqMessage(BaseModel):
+    content: str | None = None
+
+
+class _GroqChoice(BaseModel):
+    message: _GroqMessage
+    finish_reason: str
+
+
+class _GroqUsage(BaseModel):
+    prompt_tokens: int
+    completion_tokens: int
+
+
+class _GroqReply(BaseModel):
+    choices: list[_GroqChoice]
+    usage: _GroqUsage
+
+
+class GroqMapper(HttpMapper):
+    """Open models that Groq runs. A free key allows 8,000 tokens a minute, so it often waits."""
+
+    async def _ask(self, req: ModelRequest) -> ModelResult:
+        started = perf_counter()
+        schema = closed_schema(plain_schema(output_format_for(req).model_json_schema()))
+        body = {
+            "model": self.name,
+            "max_completion_tokens": MAX_OUTPUT_TOKENS,
+            "reasoning_effort": self.effort,
+            "messages": [
+                {"role": "system", "content": SYSTEM_PROMPT},
+                {"role": "user", "content": req.message},
+            ],
+            "response_format": {
+                "type": "json_schema",
+                "json_schema": {"name": "mapping", "strict": True, "schema": schema},
+            },
+        }
+        headers = {"Authorization": f"Bearer {self.api_key}"}
+        reply = self._read(_GroqReply, await self._send(GROQ_URL, headers, body, started), req)
+        # Reasoning is already in the completion tokens
+        tokens = reply.usage
+        used = make_usage(self.name, started, tokens.prompt_tokens, tokens.completion_tokens)
+        if not reply.choices:
+            raise ModelUnusable("empty_output", used)
+        choice = reply.choices[0]
+        if choice.finish_reason != "stop":
+            raise ModelUnusable(choice.finish_reason, used)
+        return parse_proposal(choice.message.content or "", req, used)
 
 
 class Recording(BaseModel):
@@ -386,7 +484,8 @@ class RecordedMapper:
     def __init__(
         self, root: Path, model: str, effort: str, live: MapperModel | None = None
     ) -> None:
-        self.folder = root / f"{model}-{effort}"
+        # Groq's model names hold a slash
+        self.folder = root / f"{model.replace('/', '-')}-{effort}"
         self.name = model
         self.effort = effort
         self.live = live
@@ -495,13 +594,17 @@ class FakeMapper:
 
 def live_mapper(settings: Settings, model: str, effort: str) -> MapperModel:
     """The provider follows from the model's name."""
-    is_gemini = model.startswith("gemini-")
-    secret = settings.gemini_api_key if is_gemini else settings.anthropic_api_key
+    mapper: type[ClaudeMapper | GeminiMapper | GroqMapper]
+    if model.startswith("gemini-"):
+        mapper, secret, name = GeminiMapper, settings.gemini_api_key, "GEMINI_API_KEY"
+    elif model in GROQ_MODELS:
+        mapper, secret, name = GroqMapper, settings.groq_api_key, "GROQ_API_KEY"
+    else:
+        mapper, secret, name = ClaudeMapper, settings.anthropic_api_key, "ANTHROPIC_API_KEY"
     key = secret.get_secret_value()
     if not key:
-        name = "GEMINI_API_KEY" if is_gemini else "ANTHROPIC_API_KEY"
         raise ValueError(f"{name} is needed to ask {model}. Put it in .env")
-    return GeminiMapper(key, model, effort) if is_gemini else ClaudeMapper(key, model, effort)
+    return mapper(key, model, effort)
 
 
 def make_mapper(settings: Settings, recordings: Path) -> MapperModel:

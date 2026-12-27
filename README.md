@@ -118,6 +118,8 @@ You can start five imports an hour. For more while you try things, raise `IMPORT
 
 This costs money. Set a low monthly limit in the Claude console, put `ANTHROPIC_API_KEY` in `.env`, and set `LLM_MODE=live`. The app stops at `DAILY_LLM_BUDGET_USD`.
 
+Groq works too, also with a free key: put it in `GROQ_API_KEY` and set `MAPPER_MODEL=openai/gpt-oss-120b`. A free key allows 8,000 tokens a minute, about one import, so a second one soon after waits. A file with very many columns does not fit at all, and its columns are then matched by name.
+
 Gemini works too, also with a free key: put it in `GEMINI_API_KEY` and set `MAPPER_MODEL=gemini-3.5-flash-lite`. With a free Gemini key, Google may use what is sent to improve its products.
 
 ```bash

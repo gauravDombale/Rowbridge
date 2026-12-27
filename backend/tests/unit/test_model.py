@@ -12,7 +12,6 @@ import httpx
 import httpx2
 import pytest
 from pydantic import ValidationError
-from tenacity import wait_exponential_jitter
 
 from rowbridge.agent import prompts
 from rowbridge.agent.model import (
@@ -20,6 +19,8 @@ from rowbridge.agent.model import (
     ClaudeMapper,
     FakeMapper,
     GeminiMapper,
+    GroqMapper,
+    HttpMapper,
     MappingProposal,
     MappingRequest,
     ModelResult,
@@ -28,8 +29,9 @@ from rowbridge.agent.model import (
     RepairRequest,
     SafeMappingProposal,
     Usage,
-    gemini_schema,
+    closed_schema,
     make_mapper,
+    plain_schema,
     usable_recipe,
 )
 from rowbridge.core.apply import FieldErrors
@@ -121,7 +123,9 @@ class TestClaude:
             ClaudeMapper("", "some-new-model", "medium")
 
 
-def gemini(*answers: httpx.Response | Exception) -> tuple[GeminiMapper, list[httpx.Request]]:
+def over_http[M: HttpMapper](
+    kind: type[M], model: str, *answers: httpx.Response | Exception
+) -> tuple[M, list[httpx.Request]]:
     sent: list[httpx.Request] = []
     left = list(answers)
 
@@ -133,9 +137,23 @@ def gemini(*answers: httpx.Response | Exception) -> tuple[GeminiMapper, list[htt
         return answer
 
     client = httpx.AsyncClient(transport=httpx.MockTransport(handle))
-    mapper = GeminiMapper("the-key", "gemini-3.5-flash-lite", "medium", client=client)
-    mapper.wait = wait_exponential_jitter(max=0)
-    return mapper, sent
+    return kind("the-key", model, "medium", client=client), sent
+
+
+def gemini(*answers: httpx.Response | Exception) -> tuple[GeminiMapper, list[httpx.Request]]:
+    return over_http(GeminiMapper, "gemini-3.5-flash-lite", *answers)
+
+
+@pytest.fixture
+def waits(monkeypatch: pytest.MonkeyPatch) -> list[float]:
+    """The waits between tries, which then take no time."""
+    seen: list[float] = []
+
+    async def sleep(seconds: float) -> None:
+        seen.append(seconds)
+
+    monkeypatch.setattr("asyncio.sleep", sleep)
+    return seen
 
 
 def gemini_reply(text: str | None = None, finish: str = "STOP") -> httpx.Response:
@@ -161,10 +179,14 @@ class TestGemini:
         assert body["generationConfig"]["thinkingConfig"] == {"thinkingLevel": "medium"}
         assert "PythonCode" not in str(body["generationConfig"]["responseJsonSchema"])
 
-    async def test_a_busy_service_is_asked_again(self) -> None:
-        mapper, sent = gemini(httpx.Response(503), httpx.Response(429), gemini_reply())
+    async def test_a_busy_service_is_asked_again(self, waits: list[float]) -> None:
+        slow_down = httpx.Response(429, headers={"Retry-After": "22"})
+        endless = httpx.Response(429, headers={"Retry-After": "9000"})
+        mapper, sent = gemini(httpx.Response(503), slow_down, endless, gemini_reply())
         assert (await mapper.propose(REQUEST)).mappings == MAPPINGS
-        assert len(sent) == 3
+        assert len(sent) == 4
+        assert waits[0] <= 15
+        assert waits[1:] == [23, 60]
 
     @pytest.mark.parametrize(
         ("answers", "reason", "calls"),
@@ -174,13 +196,16 @@ class TestGemini:
             ([httpx.ReadTimeout("slow")], "connection", 1),
         ],
     )
-    async def test_an_outage_costs_nothing(self, answers: Any, reason: str, calls: int) -> None:
+    async def test_an_outage_costs_nothing(
+        self, answers: Any, reason: str, calls: int, waits: list[float]
+    ) -> None:
         mapper, sent = gemini(*answers)
         with pytest.raises(ModelUnusable, match=reason) as caught:
             await mapper.propose(REQUEST)
         assert caught.value.is_outage
         assert caught.value.usage.cost == 0
         assert len(sent) == calls
+        assert len(waits) == calls - 1
 
     @pytest.mark.parametrize(
         ("answer", "reason"),
@@ -201,10 +226,60 @@ class TestGemini:
 
     @pytest.mark.parametrize("proposal", [MappingProposal, SafeMappingProposal])
     def test_the_schema_uses_only_keywords_gemini_enforces(self, proposal: Any) -> None:
-        text = json.dumps(gemini_schema(proposal.model_json_schema()))
+        text = json.dumps(plain_schema(proposal.model_json_schema()))
         for keyword in ("oneOf", "const", "discriminator"):
             assert f'"{keyword}"' not in text
         assert '"enum": ["split_name"]' in text
+
+
+def groq(*answers: httpx.Response | Exception) -> tuple[GroqMapper, list[httpx.Request]]:
+    return over_http(GroqMapper, "openai/gpt-oss-120b", *answers)
+
+
+def groq_reply(text: str | None = None, finish: str = "stop") -> httpx.Response:
+    answer = json.dumps({"fields": [m.model_dump() for m in MAPPINGS]}) if text is None else text
+    choice = {"message": {"role": "assistant", "content": answer}, "finish_reason": finish}
+    usage = {"prompt_tokens": 1000, "completion_tokens": 500, "total_tokens": 1500}
+    return httpx.Response(200, json={"choices": [choice], "usage": usage})
+
+
+class TestGroq:
+    async def test_a_reply_becomes_mappings(self) -> None:
+        mapper, sent = groq(groq_reply())
+        result = await mapper.propose(REQUEST)
+        assert result.mappings == MAPPINGS
+        assert (result.usage.input_tokens, result.usage.output_tokens) == (1000, 500)
+        assert result.usage.cost == Decimal("0.000685")
+        assert sent[0].headers["Authorization"] == "Bearer the-key"
+        body = json.loads(sent[0].content)
+        assert (body["model"], body["reasoning_effort"]) == ("openai/gpt-oss-120b", "medium")
+        assert body["response_format"]["json_schema"]["strict"] is True
+        assert "PythonCode" not in str(body["response_format"])
+
+    @pytest.mark.parametrize(
+        ("answer", "reason"),
+        [
+            (groq_reply(finish="length"), "length"),
+            (groq_reply(""), "invalid_output"),
+            (httpx.Response(200, json={"choices": []}), "invalid_output"),
+            # What Groq says when the file alone is over the limit for a minute
+            (httpx.Response(413), "http_413"),
+        ],
+    )
+    async def test_a_bad_reply_is_unusable(self, answer: httpx.Response, reason: str) -> None:
+        mapper, _ = groq(answer)
+        with pytest.raises(ModelUnusable) as caught:
+            await mapper.propose(REQUEST)
+        assert caught.value.reason == reason
+
+    @pytest.mark.parametrize("proposal", [MappingProposal, SafeMappingProposal])
+    def test_the_schema_is_closed(self, proposal: Any) -> None:
+        schema = closed_schema(plain_schema(proposal.model_json_schema()))
+        objects = [d for d in schema["$defs"].values() if d.get("type") == "object"]
+        assert len(objects) >= 10
+        for found in [schema, *objects]:
+            assert found["additionalProperties"] is False
+            assert found["required"] == list(found["properties"])
 
 
 class TestSchema:
@@ -235,6 +310,11 @@ class TestRecordings:
         assert await player.propose(REQUEST) == first
         assert player.highest_cost(REQUEST) == 0
         assert os.listdir(tmp_path) == ["claude-opus-5-6-medium"]
+
+    async def test_a_slash_in_the_name_makes_no_inner_folder(self, tmp_path: Path) -> None:
+        live, _ = groq(groq_reply())
+        await RecordedMapper(tmp_path, live.name, "medium", live).propose(REQUEST)
+        assert os.listdir(tmp_path) == ["openai-gpt-oss-120b-medium"]
 
     async def test_an_unusable_reply_is_kept_and_asked_for_again(self, tmp_path: Path) -> None:
         live, client = claude(reply("refusal"))
@@ -307,14 +387,20 @@ class TestChoice:
             with pytest.raises(ValueError, match="ANTHROPIC_API_KEY"):
                 mapper(mode, key="")
 
+    @pytest.mark.parametrize(
+        ("model", "setting", "kind"),
+        [
+            ("gemini-3.5-flash-lite", "gemini_api_key", GeminiMapper),
+            ("openai/gpt-oss-120b", "groq_api_key", GroqMapper),
+        ],
+    )
     def test_the_model_name_picks_the_provider(
-        self, make_settings: MakeSettings, tmp_path: Path
+        self, make_settings: MakeSettings, tmp_path: Path, model: str, setting: str, kind: Any
     ) -> None:
-        name = "gemini-3.5-flash-lite"
-        chosen = make_settings(llm_mode="live", mapper_model=name, gemini_api_key="k")
-        assert isinstance(make_mapper(chosen, tmp_path), GeminiMapper)
-        missing = make_settings(llm_mode="live", mapper_model=name, anthropic_api_key="k")
-        with pytest.raises(ValueError, match="GEMINI_API_KEY"):
+        chosen = make_settings(llm_mode="live", mapper_model=model, **{setting: "k"})
+        assert isinstance(make_mapper(chosen, tmp_path), kind)
+        missing = make_settings(llm_mode="live", mapper_model=model, anthropic_api_key="k")
+        with pytest.raises(ValueError, match=setting.upper()):
             make_mapper(missing, tmp_path)
 
 

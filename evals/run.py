@@ -250,10 +250,9 @@ def main() -> None:
         problems = problems_against_baseline(results, json.loads(BASELINE.read_text()))
         print("\n".join(problems) or "No worse than the baseline.")
         sys.exit(bool(problems))
-    path = (
-        RESULTS
-        / f"{datetime.now(UTC):%Y-%m-%d}-{results['model'] or 'no-model'}-{options.split}.json"
-    )
+    # Groq's model names hold a slash
+    name = str(results["model"] or "no-model").replace("/", "-")
+    path = RESULTS / f"{datetime.now(UTC):%Y-%m-%d}-{name}-{options.split}.json"
     path.write_text(json.dumps(results, indent=1) + "\n")
     print(f"Saved {path.relative_to(EVALS.parent)}")
 

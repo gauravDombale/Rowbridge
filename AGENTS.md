@@ -181,7 +181,7 @@ class MapperModel(Protocol):
     async def repair(self, req: RepairRequest) -> ModelResult: ...
 ```
 
-`ModelResult` holds the mappings, input and output tokens, milliseconds and cost. Provide `ClaudeMapper`, `GeminiMapper` (used when the model id starts with `gemini-`), `RecordedMapper` (replays files keyed by a SHA-256 of the request, prompt version and model) and `FakeMapper` (fixed answers for the three samples and tests, name matching for any other file). `LLM_MODE` picks one: `live`, `record` (live, and saves the reply), `replay` or `fake`.
+`ModelResult` holds the mappings, input and output tokens, milliseconds and cost. Provide `ClaudeMapper`, `GeminiMapper` (used when the model id starts with `gemini-`), `GroqMapper` (used for `openai/gpt-oss-120b` and `openai/gpt-oss-20b`), `RecordedMapper` (replays files keyed by a SHA-256 of the request, prompt version and model) and `FakeMapper` (fixed answers for the three samples and tests, name matching for any other file). `LLM_MODE` picks one: `live`, `record` (live, and saves the reply), `replay` or `fake`.
 
 ```python
 response = await client.messages.parse(
@@ -404,7 +404,8 @@ RUNNER_TOKEN=change-me
 LLM_MODE=fake
 ANTHROPIC_API_KEY=
 GEMINI_API_KEY=
-# claude-... or gemini-...
+GROQ_API_KEY=
+# claude-..., gemini-... or openai/gpt-oss-120b (Groq)
 MAPPER_MODEL=claude-opus-5-6
 MAPPER_EFFORT=medium
 DAILY_LLM_BUDGET_USD=3.00
