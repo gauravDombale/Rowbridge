@@ -173,9 +173,11 @@ class TestBudgets:
             start_system(mapper, import_llm_budget_usd=Decimal("0.36")) as system,
             system.visitor() as visitor,
         ):
-            await visitor.sample("messy_crm")
+            view = await visitor.sample("messy_crm")
             # The second try would not fit any more
             assert mapper.calls == 1
+            # The bad reply is the reason that the person sees, and not the budget
+            assert "no usable answer" in view["warnings"][0]["message"]
 
     async def test_parallel_calls_cannot_pass_the_limit(self, system: System) -> None:
         stores = [system.worker.store(uuid.uuid7()) for _ in range(12)]

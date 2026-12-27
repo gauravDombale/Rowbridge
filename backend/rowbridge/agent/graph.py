@@ -55,10 +55,11 @@ CODE_EXAMPLES = 5
 
 
 BUDGET_NOTICE = (
-    "Today's AI budget is used up, so the columns were matched by their names only. "
+    "The AI budget is used up, for today or for this file, so the columns were matched by their "
+    "names only. "
     "Check them with care."
 )
-SAMPLE_NOTICE = "Today's AI budget is used up, so this sample uses a saved mapping."
+SAMPLE_NOTICE = "The AI budget is used up, so this sample uses a saved mapping."
 UNUSABLE_NOTICE = (
     "The AI gave no usable answer, so the columns were matched by their names only. "
     "Check them with care."
@@ -161,11 +162,12 @@ async def ask_model(
     deps: Deps, request: ModelRequest, tries: int = MODEL_TRIES
 ) -> tuple[Recipe | None, str]:
     """One reply that fits the file, with a second try for a reply that does not."""
-    reason = "unknown"
+    reason = "budget_spent"
     for _ in range(tries):
         reserved = deps.mapper.highest_cost(request)
         if not await deps.store.reserve(reserved):
-            return None, "budget_spent"
+            # After a bad reply, that reply is the reason, and not the missing money
+            return None, reason
         recipe, spent = None, Decimal(0)
         try:
             with step("model.call", purpose=request.purpose, model=deps.mapper.name):
