@@ -121,3 +121,20 @@ What was built differently from `AGENTS.md` as first written, and why. Everythin
 - The same dev case (01) went through the running app four times. `gpt-oss-120b` asked two, three and one questions, and `gpt-oss-20b` asked one. None was needed according to `meta.json`, and Gemini had asked none. The one import that was finished, with 120b, had all 440 values right, loaded twice, and was then reused without a model call.
 - A free key allows 8,000 tokens a minute. A second import right after the first waited, and its call took 38 seconds.
 - 664 unit tests, the 45 integration tests without the sandbox, lint, types and `make eval-check` pass. The web and sandbox code did not change, so their tests were not run again.
+
+## Model choice and final run, 27 December 2026
+
+- The owner asked for Groq with a free key, no public launch, and for the rest to be finished without further questions. So the models compared in phase 5 are Groq's two, not Claude's three, and phase 8 is left out. The deployment files stay, and have never run on a real server.
+- Dev cases, 20 files:
+
+| Model | Silent errors | Value accuracy | Questions a file | Cost a file | Seconds a file |
+| --- | --- | --- | --- | --- | --- |
+| `gpt-oss-120b` | 0.40% | 98.87% | 2.5 | $0.0026 | 3.4 |
+| `gpt-oss-20b` | 2.38% | 96.08% | 2.9 | $0.0019 | 3.1 |
+
+- `gpt-oss-120b` is the default now. It beats name matching (5.76%) and its own single prompt (3.43%). Costs are at Groq's paid prices; the free key was billed nothing. Times leave out the waits for the free limit.
+- Only a third of its questions were truly needed. That was not tuned, because the prompt was frozen to keep the daily allowance for the final run.
+- Section 14 wants the 10 handmade cases from the user. The owner passed them on, so they were typed from invented examples, before any system had run on them.
+- Found by the live runs and fixed: the runner used a new event loop for each file, which broke the client's connections; Groq's answer 400 for broken JSON counted as an outage; so did 413, for a request over the free limit.
+- The browser tests start 5 to 7 imports, and one address may start 20 a day. After three runs on one day they need `IMPORTS_PER_DAY_PER_IP=200 make e2e`.
+- `web/e2e/record-demo.mts` plays the demo of section 18 and saves its pictures, which became `docs/demo.gif`.

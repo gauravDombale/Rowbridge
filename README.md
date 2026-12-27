@@ -13,14 +13,14 @@ The recording uses the saved answers for the sample files, so no model was calle
 The number that matters is the silent error rate: wrong values in rows marked ready, on fields where nobody was asked or warned.
 
 <!-- results:start -->
-20 dev cases, no model, 2026-12-26, commit `ddc4ce8`. Brackets hold 95% intervals.
+20 dev cases, openai/gpt-oss-120b, 2026-12-27, commit `bf657b5`. Brackets hold 95% intervals.
 
 | System | Silent error rate | Value accuracy | Rows ready | Questions a file |
 | --- | --- | --- | --- | --- |
 | Name matching, no AI | 5.76% [1.46%, 10.91%] | 78.95% [69.30%, 87.56%] | 46.67% [26.89%, 65.78%] | 0.0 |
-| Single prompt | Not run yet | Not run yet | Not run yet | Not run yet |
-| Rowbridge, questions left open | Not run yet | Not run yet | Not run yet | Not run yet |
-| Rowbridge, questions answered | Not run yet | Not run yet | Not run yet | Not run yet |
+| Single prompt | 3.43% [0.89%, 7.06%] | 94.52% [91.55%, 96.99%] | 74.66% [55.49%, 91.25%] | 0.0 |
+| Rowbridge, questions left open | 0.26% [0.00%, 0.57%] | 83.97% [79.98%, 87.76%] | 84.92% [68.48%, 100.00%] | 2.1 |
+| Rowbridge, questions answered | 0.40% [0.09%, 0.76%] | 98.87% [97.70%, 99.75%] | 93.18% [82.63%, 100.00%] | 2.5 |
 <!-- results:end -->
 
 Rowbridge runs with a script that answers its questions from the answer files, as a careful person would. A careless person would get worse results. Generated code was switched off. Every number comes from a file in `evals/results/`, and `make compare` shows the models side by side.
