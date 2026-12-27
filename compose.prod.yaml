@@ -1,0 +1,176 @@
+# Production, on one server. infra/deploy.sh runs it from /opt/rowbridge, where .env holds the
+# secrets. Only Caddy has open ports. Memory adds up to about 2.9 GB, and two sandbox boxes
+# can add 256 MB.
+name: rowbridge
+
+x-defaults: &defaults
+  restart: unless-stopped
+  security_opt: ["no-new-privileges:true"]
+  logging:
+    driver: json-file
+    options: { max-size: 10m, max-file: "3" }
+
+x-locked: &locked
+  <<: *defaults
+  cap_drop: [ALL]
+  read_only: true
+  tmpfs: [/tmp]
+
+x-app-settings: &app-settings
+  APP_ENV: production
+  PUBLIC_URL: https://${SITE_ADDRESS:?}
+  DATABASE_URL: postgresql://rowbridge:${POSTGRES_PASSWORD:?}@db:5432/rowbridge
+  RUNNER_URL: http://runner:8100
+  SANDBOX_RUNTIME: runsc
+
+services:
+  caddy:
+    <<: *defaults
+    image: caddy:2.11.9
+    user: "10002:10002"
+    cap_drop: [ALL]
+    # The program file asks for this right, and does not start without it
+    cap_add: [NET_BIND_SERVICE]
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:?}
+    ports: ["80:80", "443:443", "443:443/udp"]
+    volumes:
+      # The folder and not the file, so that Caddy sees a new version of the file
+      - ./infra:/etc/caddy:ro
+      # Certificates. bootstrap.sh makes these folders for user 10002
+      - ./caddy/data:/data
+      - ./caddy/config:/config
+    networks:
+      edge: { ipv4_address: 172.30.0.2 }
+      out:
+    mem_limit: 128m
+    depends_on:
+      api: { condition: service_healthy }
+      web: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--spider", "http://127.0.0.1:2019/config/"]
+      interval: 30s
+      timeout: 5s
+      start_period: 30s
+      start_interval: 2s
+
+  web:
+    <<: *locked
+    image: ${IMAGE_REPOSITORY:?}/web:${IMAGE_TAG:?}
+    tmpfs: [/tmp, "/app/.next/cache:uid=1000"]
+    networks: [edge]
+    mem_limit: 384m
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/').then(r => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 30s
+      timeout: 10s
+      start_period: 30s
+      start_interval: 2s
+
+  migrate:
+    <<: *locked
+    image: ${IMAGE_REPOSITORY}/backend:${IMAGE_TAG}
+    command: ["sh", "-c", "alembic upgrade head && python -m rowbridge.db.setup"]
+    restart: "no"
+    env_file: .env
+    environment: *app-settings
+    networks: [data]
+    # It ends before the api and the worker start, so this does not add to the total
+    mem_limit: 512m
+    depends_on:
+      db: { condition: service_healthy }
+
+  api:
+    <<: *locked
+    image: ${IMAGE_REPOSITORY}/backend:${IMAGE_TAG}
+    env_file: .env
+    environment:
+      <<: *app-settings
+      # Visitors' addresses are taken from Caddy, and from nobody else
+      FORWARDED_ALLOW_IPS: 172.30.0.2
+      # Only the worker needs these
+      ANTHROPIC_API_KEY: ""
+      HUBSPOT_SERVICE_KEY: ""
+    networks: [edge, data]
+    mem_limit: 512m
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/healthz', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      start_period: 30s
+      start_interval: 2s
+
+  worker:
+    <<: *locked
+    image: ${IMAGE_REPOSITORY}/backend:${IMAGE_TAG}
+    command: ["rowbridge-worker"]
+    env_file: .env
+    environment: *app-settings
+    # `out` leads outside, for Claude and HubSpot. Only Caddy and the worker are on it
+    networks: [data, box, out]
+    mem_limit: 768m
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+      runner: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "rowbridge-worker", "--check"]
+      interval: 30s
+      timeout: 10s
+      start_period: 30s
+      start_interval: 2s
+
+  runner:
+    <<: *locked
+    image: ${IMAGE_REPOSITORY}/runner:${IMAGE_TAG}
+    # Whoever reaches the Docker socket controls the server, so only the worker can reach this
+    group_add: ["${DOCKER_GID:?}"]
+    environment:
+      APP_ENV: production
+      SANDBOX_RUNTIME: runsc
+      RUNNER_TOKEN: ${RUNNER_TOKEN:?}
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    networks: [box]
+    mem_limit: 256m
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8100/healthz', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      start_period: 30s
+      start_interval: 2s
+
+  db:
+    <<: *defaults
+    image: postgres:18.7-trixie
+    environment:
+      POSTGRES_USER: rowbridge
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?}
+      POSTGRES_DB: rowbridge
+    volumes:
+      - db-data:/var/lib/postgresql
+    networks: [data]
+    mem_limit: 768m
+    shm_size: 128m
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "rowbridge", "-d", "rowbridge"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+      start_interval: 1s
+
+networks:
+  edge:
+    internal: true
+    ipam:
+      config:
+        # Caddy's fixed address lies outside the range that the others get theirs from
+        - { subnet: 172.30.0.0/24, ip_range: 172.30.0.128/25 }
+  data: { internal: true }
+  box: { internal: true }
+  out:
+
+volumes:
+  db-data:

@@ -1,0 +1,10 @@
+# Only what the image needs. Everything else in the repository stays out
+*
+!backend
+!samples
+!evals/results/latest.json
+backend/.venv
+backend/.*_cache
+backend/tests
+backend/openapi.json
+**/__pycache__
