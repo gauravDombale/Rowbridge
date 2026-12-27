@@ -141,10 +141,23 @@ class TestScorer:
 MODEL = run.Model("claude-opus-5-6", "medium")
 
 
+def without_a_model() -> dict[str, Any]:
+    """The saved baseline, as it looks when only name matching has run."""
+    baseline: dict[str, Any] = json.loads(run.BASELINE.read_text())
+    systems = {"name_matching": baseline["systems"]["name_matching"]}
+    return {**baseline, "model": None, "effort": None, "systems": systems}
+
+
 class TestResults:
-    def test_name_matching_is_no_worse_than_the_saved_baseline(self) -> None:
+    def test_the_replayed_model_is_no_worse_than_the_saved_baseline(self) -> None:
         baseline = json.loads(run.BASELINE.read_text())
-        assert run.problems_against_baseline(run.run("dev", MODEL), baseline) == []
+        chosen = run.Model(baseline["model"], baseline["effort"])
+        assert run.problems_against_baseline(run.run("dev", chosen), baseline) == []
+
+    def test_a_model_that_was_never_recorded_fails_the_check(self) -> None:
+        baseline = json.loads(run.BASELINE.read_text())
+        problems = run.problems_against_baseline(run.run("dev", MODEL), baseline)
+        assert "rowbridge is in the baseline but did not run." in problems
 
     def test_a_worse_result_fails_the_check(self) -> None:
         baseline = json.loads(run.BASELINE.read_text())
@@ -156,7 +169,7 @@ class TestResults:
         assert run.problems_against_baseline({**baseline, "case_hash": "x"}, baseline)
 
     def test_the_table_never_shows_a_number_for_a_system_that_did_not_run(self) -> None:
-        table = report.readme_table(json.loads(run.BASELINE.read_text()))
+        table = report.readme_table(without_a_model())
         assert "| Rowbridge, questions answered | Not run yet |" in table
 
     def test_only_the_marked_part_of_the_readme_changes(self) -> None:
@@ -166,7 +179,7 @@ class TestResults:
             report.put_table("a", "new")
 
     def test_models_are_compared_from_their_newest_dev_runs(self) -> None:
-        baseline = json.loads(run.BASELINE.read_text())
+        baseline = without_a_model()
         assert "No model has run" in report.comparison([baseline])
         systems = dict.fromkeys(report.SYSTEM_LABELS, baseline["systems"]["name_matching"])
         ran = {**baseline, "effort": "medium", "systems": systems}
