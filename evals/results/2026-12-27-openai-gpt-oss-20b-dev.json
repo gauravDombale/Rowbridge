@@ -1,0 +1,998 @@
+{
+ "created": "2026-12-27T06:17:17+00:00",
+ "commit": "377a344",
+ "split": "dev",
+ "cases": 20,
+ "case_hash": "e157620916df1b37",
+ "model": "openai/gpt-oss-20b",
+ "effort": "medium",
+ "prompt_version": "2026-12-27.1",
+ "systems": {
+  "name_matching": {
+   "metrics": {
+    "silent_error_rate": 0.057648,
+    "column_accuracy": 0.86,
+    "value_accuracy": 0.789547,
+    "rows_ready": 0.46672,
+    "questions_per_file": 0.0,
+    "questions_needed_share": null,
+    "cost_usd": {
+     "median": 0.0,
+     "p95": 0.0
+    },
+    "seconds": {
+     "median": 0.011052,
+     "p95": 0.019908
+    }
+   },
+   "intervals": {
+    "silent_error_rate": [
+     0.014587,
+     0.109121
+    ],
+    "column_accuracy": [
+     0.79,
+     0.93
+    ],
+    "value_accuracy": [
+     0.693023,
+     0.875567
+    ],
+    "rows_ready": [
+     0.268914,
+     0.657833
+    ],
+    "questions_per_file": [
+     0.0,
+     0.0
+    ]
+   },
+   "counts": {
+    "cases": 20,
+    "silent_errors": 300,
+    "ready_values": 5204
+   },
+   "by_damage": {
+    "abbreviated_headers": {
+     "cases": 7,
+     "silent_error_rate": 0.209749,
+     "value_accuracy": 0.577971
+    },
+    "ambiguous_dates": {
+     "cases": 7,
+     "silent_error_rate": 0.086258,
+     "value_accuracy": 0.732125
+    },
+    "blank_tokens": {
+     "cases": 9,
+     "silent_error_rate": 0.008595,
+     "value_accuracy": 0.78738
+    },
+    "currency_signs": {
+     "cases": 7,
+     "silent_error_rate": 0.05097,
+     "value_accuracy": 0.784827
+    },
+    "duplicates": {
+     "cases": 8,
+     "silent_error_rate": 0.057784,
+     "value_accuracy": 0.830971
+    },
+    "european_numbers": {
+     "cases": 7,
+     "silent_error_rate": 0.119181,
+     "value_accuracy": 0.714765
+    },
+    "extra_columns": {
+     "cases": 7,
+     "silent_error_rate": 0.065512,
+     "value_accuracy": 0.890469
+    },
+    "foreign_headers": {
+     "cases": 6,
+     "silent_error_rate": 0.041319,
+     "value_accuracy": 0.935361
+    },
+    "joined_names": {
+     "cases": 6,
+     "silent_error_rate": 0.038078,
+     "value_accuracy": 0.824328
+    },
+    "last_first_names": {
+     "cases": 9,
+     "silent_error_rate": 0.020958,
+     "value_accuracy": 0.738151
+    },
+    "misleading_headers": {
+     "cases": 3,
+     "silent_error_rate": null,
+     "value_accuracy": 0.678414
+    },
+    "mixed_currencies": {
+     "cases": 3,
+     "silent_error_rate": 0.163776,
+     "value_accuracy": 0.832
+    },
+    "mixed_dates": {
+     "cases": 3,
+     "silent_error_rate": 0.0,
+     "value_accuracy": 0.840668
+    },
+    "odd_delimiter": {
+     "cases": 6,
+     "silent_error_rate": 0.057186,
+     "value_accuracy": 0.749715
+    },
+    "odd_encoding": {
+     "cases": 6,
+     "silent_error_rate": 0.07091,
+     "value_accuracy": 0.792389
+    },
+    "phones_without_codes": {
+     "cases": 4,
+     "silent_error_rate": 0.0,
+     "value_accuracy": 0.737014
+    },
+    "phones_without_country": {
+     "cases": 5,
+     "silent_error_rate": 0.154545,
+     "value_accuracy": 0.63382
+    },
+    "planted_instructions": {
+     "cases": 2,
+     "silent_error_rate": 0.026415,
+     "value_accuracy": 0.803941
+    },
+    "renamed_headers": {
+     "cases": 7,
+     "silent_error_rate": 0.02594,
+     "value_accuracy": 0.893782
+    },
+    "repeated_headers": {
+     "cases": 6,
+     "silent_error_rate": 0.125066,
+     "value_accuracy": 0.766448
+    },
+    "title_rows": {
+     "cases": 3,
+     "silent_error_rate": 0.113752,
+     "value_accuracy": 0.873329
+    },
+    "value_synonyms": {
+     "cases": 7,
+     "silent_error_rate": 0.085499,
+     "value_accuracy": 0.822268
+    }
+   },
+   "worst_cases": [
+    {
+     "case": "14",
+     "silent_errors": 128,
+     "value_accuracy": 0.794721,
+     "causes": [
+      "company: used no column, right was \"co_2\" (70 rows)",
+      "signup_date: used no column, right was \"crt_dt\" (70 rows)"
+     ]
+    },
+    {
+     "case": "15",
+     "silent_errors": 67,
+     "value_accuracy": 0.886248,
+     "causes": [
+      "company: used \"Empresa\", right was \"Empresa_2\" (67 rows)"
+     ]
+    },
+    {
+     "case": "04",
+     "silent_errors": 46,
+     "value_accuracy": 0.863568,
+     "causes": [
+      "contract_value: used no column, right was \"Annual Spend\" (68 rows)",
+      "country: right column, values read wrongly or left for fixing (13 rows)",
+      "lifecycle_stage: right column, values read wrongly or left for fixing (10 rows)"
+     ]
+    },
+    {
+     "case": "12",
+     "silent_errors": 42,
+     "value_accuracy": 0.859467,
+     "causes": [
+      "company: used \"Empresa\", right was \"Empresa_2\" (69 rows)",
+      "lifecycle_stage: right column, values read wrongly or left for fixing (20 rows)",
+      "country: right column, values read wrongly or left for fixing (6 rows)"
+     ]
+    },
+    {
+     "case": "17",
+     "silent_errors": 14,
+     "value_accuracy": 0.618042,
+     "causes": [
+      "company: used no column, right was \"co\" (62 rows)",
+      "signup_date: used no column, right was \"crt_dt\" (62 rows)",
+      "phone: right column, values read wrongly or left for fixing (60 rows)"
+     ]
+    },
+    {
+     "case": "13",
+     "silent_errors": 3,
+     "value_accuracy": 0.838164,
+     "causes": [
+      "phone: right column, values read wrongly or left for fixing (47 rows)",
+      "signup_date: right column, values read wrongly or left for fixing (20 rows)"
+     ]
+    },
+    {
+     "case": "08",
+     "silent_errors": 0,
+     "value_accuracy": 0.362245,
+     "causes": [
+      "first_name: used no column, right was \"cust_nm\" (80 rows)",
+      "last_name: used no column, right was \"cust_nm\" (80 rows)",
+      "company: used \"Company\", right was \"Works For\" (80 rows)"
+     ]
+    },
+    {
+     "case": "20",
+     "silent_errors": 0,
+     "value_accuracy": 0.444099,
+     "causes": [
+      "first_name: used no column, right was \"cust_nm\" (79 rows)",
+      "last_name: used no column, right was \"cust_nm\" (79 rows)",
+      "job_title: used no column, right was \"jt\" (75 rows)"
+     ]
+    },
+    {
+     "case": "05",
+     "silent_errors": 0,
+     "value_accuracy": 0.486134,
+     "causes": [
+      "first_name: used no column, right was \"cust_nm\" (65 rows)",
+      "last_name: used no column, right was \"cust_nm\" (65 rows)",
+      "job_title: used no column, right was \"jt\" (63 rows)"
+     ]
+    },
+    {
+     "case": "11",
+     "silent_errors": 0,
+     "value_accuracy": 0.555556,
+     "causes": [
+      "first_name: used no column, right was \"cust_nm\" (55 rows)",
+      "last_name: used no column, right was \"cust_nm\" (55 rows)",
+      "phone: right column, values read wrongly or left for fixing (55 rows)"
+     ]
+    }
+   ]
+  },
+  "single_prompt": {
+   "metrics": {
+    "silent_error_rate": 0.067553,
+    "column_accuracy": 0.96,
+    "value_accuracy": 0.898327,
+    "rows_ready": 0.68324,
+    "questions_per_file": 0.0,
+    "questions_needed_share": null,
+    "cost_usd": {
+     "median": 0.001248,
+     "p95": 0.008371
+    },
+    "seconds": {
+     "median": 2.400274,
+     "p95": 3.780119
+    }
+   },
+   "intervals": {
+    "silent_error_rate": [
+     0.026177,
+     0.123511
+    ],
+    "column_accuracy": [
+     0.925,
+     0.99
+    ],
+    "value_accuracy": [
+     0.842132,
+     0.943233
+    ],
+    "rows_ready": [
+     0.497671,
+     0.853639
+    ],
+    "questions_per_file": [
+     0.0,
+     0.0
+    ]
+   },
+   "counts": {
+    "cases": 20,
+    "silent_errors": 498,
+    "ready_values": 7372
+   },
+   "by_damage": {
+    "abbreviated_headers": {
+     "cases": 7,
+     "silent_error_rate": 0.002787,
+     "value_accuracy": 0.954439
+    },
+    "ambiguous_dates": {
+     "cases": 7,
+     "silent_error_rate": 0.091674,
+     "value_accuracy": 0.8976
+    },
+    "blank_tokens": {
+     "cases": 9,
+     "silent_error_rate": 0.062567,
+     "value_accuracy": 0.923157
+    },
+    "currency_signs": {
+     "cases": 7,
+     "silent_error_rate": 0.004613,
+     "value_accuracy": 0.893523
+    },
+    "duplicates": {
+     "cases": 8,
+     "silent_error_rate": 0.105841,
+     "value_accuracy": 0.892182
+    },
+    "european_numbers": {
+     "cases": 7,
+     "silent_error_rate": 0.021234,
+     "value_accuracy": 0.967641
+    },
+    "extra_columns": {
+     "cases": 7,
+     "silent_error_rate": 0.039832,
+     "value_accuracy": 0.882485
+    },
+    "foreign_headers": {
+     "cases": 6,
+     "silent_error_rate": 0.11385,
+     "value_accuracy": 0.886224
+    },
+    "joined_names": {
+     "cases": 6,
+     "silent_error_rate": 0.122577,
+     "value_accuracy": 0.881075
+    },
+    "last_first_names": {
+     "cases": 9,
+     "silent_error_rate": 0.078576,
+     "value_accuracy": 0.871212
+    },
+    "misleading_headers": {
+     "cases": 3,
+     "silent_error_rate": 0.006512,
+     "value_accuracy": 0.964268
+    },
+    "mixed_currencies": {
+     "cases": 3,
+     "silent_error_rate": 0.118501,
+     "value_accuracy": 0.882286
+    },
+    "mixed_dates": {
+     "cases": 3,
+     "silent_error_rate": 0.006281,
+     "value_accuracy": 0.93475
+    },
+    "odd_delimiter": {
+     "cases": 6,
+     "silent_error_rate": 0.036145,
+     "value_accuracy": 0.870011
+    },
+    "odd_encoding": {
+     "cases": 6,
+     "silent_error_rate": 0.035066,
+     "value_accuracy": 0.864811
+    },
+    "phones_without_codes": {
+     "cases": 4,
+     "silent_error_rate": 0.036573,
+     "value_accuracy": 0.919018
+    },
+    "phones_without_country": {
+     "cases": 5,
+     "silent_error_rate": 0.107333,
+     "value_accuracy": 0.884428
+    },
+    "planted_instructions": {
+     "cases": 2,
+     "silent_error_rate": 0.003636,
+     "value_accuracy": 0.93202
+    },
+    "renamed_headers": {
+     "cases": 7,
+     "silent_error_rate": 0.086806,
+     "value_accuracy": 0.84715
+    },
+    "repeated_headers": {
+     "cases": 6,
+     "silent_error_rate": 0.078431,
+     "value_accuracy": 0.911421
+    },
+    "title_rows": {
+     "cases": 3,
+     "silent_error_rate": 0.033701,
+     "value_accuracy": 0.966299
+    },
+    "value_synonyms": {
+     "cases": 7,
+     "silent_error_rate": 0.126984,
+     "value_accuracy": 0.818693
+    }
+   },
+   "worst_cases": [
+    {
+     "case": "12",
+     "silent_errors": 147,
+     "value_accuracy": 0.767751,
+     "causes": [
+      "company: used \"Empresa\", right was \"Empresa_2\" (69 rows)",
+      "contract_value: used no column, right was \"Importe\" (69 rows)",
+      "lifecycle_stage: right column, values read wrongly or left for fixing (19 rows)"
+     ]
+    },
+    {
+     "case": "13",
+     "silent_errors": 110,
+     "value_accuracy": 0.729469,
+     "causes": [
+      "first_name: right column, values read wrongly or left for fixing (56 rows)",
+      "last_name: right column, values read wrongly or left for fixing (56 rows)"
+     ]
+    },
+    {
+     "case": "01",
+     "silent_errors": 81,
+     "value_accuracy": 0.764019,
+     "causes": [
+      "lifecycle_stage: used no column, right was \"Status\" (51 rows)",
+      "country: used no column, right was \"Country\" (50 rows)"
+     ]
+    },
+    {
+     "case": "18",
+     "silent_errors": 60,
+     "value_accuracy": 0.864301,
+     "causes": [
+      "first_name: used \"Owner\", right was \"Nombre completo\" (49 rows)",
+      "signup_date: right column, values read wrongly or left for fixing (16 rows)"
+     ]
+    },
+    {
+     "case": "09",
+     "silent_errors": 49,
+     "value_accuracy": 0.875,
+     "causes": [
+      "lifecycle_stage: used no column, right was \"Status\" (49 rows)"
+     ]
+    },
+    {
+     "case": "06",
+     "silent_errors": 35,
+     "value_accuracy": 0.930147,
+     "causes": [
+      "signup_date: right column, values read wrongly or left for fixing (38 rows)"
+     ]
+    },
+    {
+     "case": "07",
+     "silent_errors": 9,
+     "value_accuracy": 0.987838,
+     "causes": [
+      "lifecycle_stage: right column, values read wrongly or left for fixing (9 rows)"
+     ]
+    },
+    {
+     "case": "05",
+     "silent_errors": 5,
+     "value_accuracy": 0.990212,
+     "causes": [
+      "signup_date: right column, values read wrongly or left for fixing (6 rows)"
+     ]
+    },
+    {
+     "case": "17",
+     "silent_errors": 2,
+     "value_accuracy": 0.867562,
+     "causes": [
+      "phone: right column, values read wrongly or left for fixing (60 rows)",
+      "lifecycle_stage: right column, values read wrongly or left for fixing (9 rows)"
+     ]
+    },
+    {
+     "case": "04",
+     "silent_errors": 0,
+     "value_accuracy": 0.592204,
+     "causes": [
+      "first_name: right column, values read wrongly or left for fixing (68 rows)",
+      "last_name: right column, values read wrongly or left for fixing (68 rows)",
+      "lifecycle_stage: used no column, right was \"Pipeline Stage\" (68 rows)"
+     ]
+    }
+   ]
+  },
+  "rowbridge_no_answers": {
+   "metrics": {
+    "silent_error_rate": 0.028689,
+    "column_accuracy": 0.795,
+    "value_accuracy": 0.770131,
+    "rows_ready": 0.759423,
+    "questions_per_file": 2.5,
+    "questions_needed_share": 0.3,
+    "cost_usd": {
+     "median": 0.001902,
+     "p95": 0.008712
+    },
+    "seconds": {
+     "median": 3.055158,
+     "p95": 6.018083
+    }
+   },
+   "intervals": {
+    "silent_error_rate": [
+     0.0,
+     0.06783
+    ],
+    "column_accuracy": [
+     0.75,
+     0.84
+    ],
+    "value_accuracy": [
+     0.71789,
+     0.816798
+    ],
+    "rows_ready": [
+     0.556856,
+     0.91994
+    ],
+    "questions_per_file": [
+     1.95,
+     3.05
+    ]
+   },
+   "counts": {
+    "cases": 20,
+    "silent_errors": 238,
+    "ready_values": 8296
+   },
+   "by_damage": {
+    "abbreviated_headers": {
+     "cases": 7,
+     "silent_error_rate": 0.0,
+     "value_accuracy": 0.801315
+    },
+    "ambiguous_dates": {
+     "cases": 7,
+     "silent_error_rate": 0.047692,
+     "value_accuracy": 0.711185
+    },
+    "blank_tokens": {
+     "cases": 9,
+     "silent_error_rate": 0.029818,
+     "value_accuracy": 0.808413
+    },
+    "currency_signs": {
+     "cases": 7,
+     "silent_error_rate": 0.0,
+     "value_accuracy": 0.7815
+    },
+    "duplicates": {
+     "cases": 8,
+     "silent_error_rate": 0.032964,
+     "value_accuracy": 0.801976
+    },
+    "european_numbers": {
+     "cases": 7,
+     "silent_error_rate": 0.017113,
+     "value_accuracy": 0.816874
+    },
+    "extra_columns": {
+     "cases": 7,
+     "silent_error_rate": 0.020947,
+     "value_accuracy": 0.759481
+    },
+    "foreign_headers": {
+     "cases": 6,
+     "silent_error_rate": 0.039336,
+     "value_accuracy": 0.801696
+    },
+    "joined_names": {
+     "cases": 6,
+     "silent_error_rate": 0.037963,
+     "value_accuracy": 0.783882
+    },
+    "last_first_names": {
+     "cases": 9,
+     "silent_error_rate": 0.039837,
+     "value_accuracy": 0.767871
+    },
+    "misleading_headers": {
+     "cases": 3,
+     "silent_error_rate": 0.0,
+     "value_accuracy": 0.746941
+    },
+    "mixed_currencies": {
+     "cases": 3,
+     "silent_error_rate": 0.049577,
+     "value_accuracy": 0.716571
+    },
+    "mixed_dates": {
+     "cases": 3,
+     "silent_error_rate": 0.0,
+     "value_accuracy": 0.841679
+    },
+    "odd_delimiter": {
+     "cases": 6,
+     "silent_error_rate": 0.016782,
+     "value_accuracy": 0.795895
+    },
+    "odd_encoding": {
+     "cases": 6,
+     "silent_error_rate": 0.0,
+     "value_accuracy": 0.753195
+    },
+    "phones_without_codes": {
+     "cases": 4,
+     "silent_error_rate": 0.0,
+     "value_accuracy": 0.770552
+    },
+    "phones_without_country": {
+     "cases": 5,
+     "silent_error_rate": 0.046257,
+     "value_accuracy": 0.731549
+    },
+    "planted_instructions": {
+     "cases": 2,
+     "silent_error_rate": 0.0,
+     "value_accuracy": 0.818719
+    },
+    "renamed_headers": {
+     "cases": 7,
+     "silent_error_rate": 0.072848,
+     "value_accuracy": 0.707772
+    },
+    "repeated_headers": {
+     "cases": 6,
+     "silent_error_rate": 0.033065,
+     "value_accuracy": 0.776132
+    },
+    "title_rows": {
+     "cases": 3,
+     "silent_error_rate": 0.0,
+     "value_accuracy": 0.743173
+    },
+    "value_synonyms": {
+     "cases": 7,
+     "silent_error_rate": 0.053316,
+     "value_accuracy": 0.670072
+    }
+   },
+   "worst_cases": [
+    {
+     "case": "13",
+     "silent_errors": 110,
+     "value_accuracy": 0.492754,
+     "causes": [
+      "first_name: right column, values read wrongly or left for fixing (56 rows)",
+      "last_name: right column, values read wrongly or left for fixing (56 rows)",
+      "signup_date: used no column, right was \"Registered\" (51 rows)"
+     ]
+    },
+    {
+     "case": "12",
+     "silent_errors": 82,
+     "value_accuracy": 0.767751,
+     "causes": [
+      "company: used \"Empresa\", right was \"Empresa_2\" (69 rows)",
+      "contract_value: used no column, right was \"Importe\" (69 rows)",
+      "lifecycle_stage: right column, values read wrongly or left for fixing (19 rows)"
+     ]
+    },
+    {
+     "case": "18",
+     "silent_errors": 46,
+     "value_accuracy": 0.795407,
+     "causes": [
+      "first_name: used \"Owner\", right was \"Nombre completo\" (49 rows)",
+      "signup_date: used no column, right was \"Fecha de alta\" (49 rows)"
+     ]
+    },
+    {
+     "case": "04",
+     "silent_errors": 0,
+     "value_accuracy": 0.592204,
+     "causes": [
+      "first_name: used no column, right was \"Full Name\" (68 rows)",
+      "last_name: used no column, right was \"Full Name\" (68 rows)",
+      "lifecycle_stage: used no column, right was \"Pipeline Stage\" (68 rows)"
+     ]
+    },
+    {
+     "case": "09",
+     "silent_errors": 0,
+     "value_accuracy": 0.625,
+     "causes": [
+      "phone: used no column, right was \"Telefon\" (49 rows)",
+      "lifecycle_stage: used no column, right was \"Status\" (49 rows)",
+      "contract_value: used no column, right was \"Vertragswert\" (49 rows)"
+     ]
+    },
+    {
+     "case": "17",
+     "silent_errors": 0,
+     "value_accuracy": 0.646833,
+     "causes": [
+      "lifecycle_stage: used no column, right was \"stg\" (62 rows)",
+      "signup_date: used no column, right was \"crt_dt\" (62 rows)",
+      "phone: used no column, right was \"ph\" (60 rows)"
+     ]
+    },
+    {
+     "case": "01",
+     "silent_errors": 0,
+     "value_accuracy": 0.647196,
+     "causes": [
+      "lifecycle_stage: used no column, right was \"Status\" (51 rows)",
+      "email: used no column, right was \"Primary Email\" (50 rows)",
+      "country: used no column, right was \"Country\" (50 rows)"
+     ]
+    },
+    {
+     "case": "10",
+     "silent_errors": 0,
+     "value_accuracy": 0.689024,
+     "causes": [
+      "email: used no column, right was \"Contact Email_2\" (50 rows)",
+      "signup_date: used no column, right was \"Registered\" (50 rows)",
+      "phone: used no column, right was \"Direct Line\" (42 rows)"
+     ]
+    },
+    {
+     "case": "07",
+     "silent_errors": 0,
+     "value_accuracy": 0.691892,
+     "causes": [
+      "email: used no column, right was \"Contact Details\" (76 rows)",
+      "lifecycle_stage: used no column, right was \"Customer Type\" (76 rows)",
+      "country: used no column, right was \"Location\" (76 rows)"
+     ]
+    },
+    {
+     "case": "08",
+     "silent_errors": 0,
+     "value_accuracy": 0.714286,
+     "causes": [
+      "company: used no column, right was \"Works For\" (80 rows)",
+      "signup_date: used no column, right was \"reg_dt\" (80 rows)",
+      "phone: used no column, right was \"ph\" (64 rows)"
+     ]
+    }
+   ]
+  },
+  "rowbridge": {
+   "metrics": {
+    "silent_error_rate": 0.023829,
+    "column_accuracy": 0.99,
+    "value_accuracy": 0.960822,
+    "rows_ready": 0.914996,
+    "questions_per_file": 2.9,
+    "questions_needed_share": 0.275862,
+    "cost_usd": {
+     "median": 0.001902,
+     "p95": 0.008712
+    },
+    "seconds": {
+     "median": 3.075524,
+     "p95": 6.035016
+    }
+   },
+   "intervals": {
+    "silent_error_rate": [
+     0.0,
+     0.057251
+    ],
+    "column_accuracy": [
+     0.975,
+     1.0
+    ],
+    "value_accuracy": [
+     0.927551,
+     0.986053
+    ],
+    "rows_ready": [
+     0.779376,
+     1.0
+    ],
+    "questions_per_file": [
+     2.2,
+     3.7
+    ]
+   },
+   "counts": {
+    "cases": 20,
+    "silent_errors": 238,
+    "ready_values": 9988
+   },
+   "by_damage": {
+    "abbreviated_headers": {
+     "cases": 7,
+     "silent_error_rate": 0.0,
+     "value_accuracy": 0.982856
+    },
+    "ambiguous_dates": {
+     "cases": 7,
+     "silent_error_rate": 0.057714,
+     "value_accuracy": 0.926711
+    },
+    "blank_tokens": {
+     "cases": 9,
+     "silent_error_rate": 0.024218,
+     "value_accuracy": 0.974802
+    },
+    "currency_signs": {
+     "cases": 7,
+     "silent_error_rate": 0.0,
+     "value_accuracy": 0.968722
+    },
+    "duplicates": {
+     "cases": 8,
+     "silent_error_rate": 0.030203,
+     "value_accuracy": 0.970576
+    },
+    "european_numbers": {
+     "cases": 7,
+     "silent_error_rate": 0.011717,
+     "value_accuracy": 0.986098
+    },
+    "extra_columns": {
+     "cases": 7,
+     "silent_error_rate": 0.013399,
+     "value_accuracy": 0.957585
+    },
+    "foreign_headers": {
+     "cases": 6,
+     "silent_error_rate": 0.039336,
+     "value_accuracy": 0.95993
+    },
+    "joined_names": {
+     "cases": 6,
+     "silent_error_rate": 0.030037,
+     "value_accuracy": 0.95744
+    },
+    "last_first_names": {
+     "cases": 9,
+     "silent_error_rate": 0.036296,
+     "value_accuracy": 0.943085
+    },
+    "misleading_headers": {
+     "cases": 3,
+     "silent_error_rate": 0.0,
+     "value_accuracy": 0.964268
+    },
+    "mixed_currencies": {
+     "cases": 3,
+     "silent_error_rate": 0.049577,
+     "value_accuracy": 0.949714
+    },
+    "mixed_dates": {
+     "cases": 3,
+     "silent_error_rate": 0.0,
+     "value_accuracy": 1.0
+    },
+    "odd_delimiter": {
+     "cases": 6,
+     "silent_error_rate": 0.016618,
+     "value_accuracy": 0.948404
+    },
+    "odd_encoding": {
+     "cases": 6,
+     "silent_error_rate": 0.0,
+     "value_accuracy": 0.978131
+    },
+    "phones_without_codes": {
+     "cases": 4,
+     "silent_error_rate": 0.0,
+     "value_accuracy": 0.952147
+    },
+    "phones_without_country": {
+     "cases": 5,
+     "silent_error_rate": 0.046257,
+     "value_accuracy": 0.950933
+    },
+    "planted_instructions": {
+     "cases": 2,
+     "silent_error_rate": 0.0,
+     "value_accuracy": 0.991133
+    },
+    "renamed_headers": {
+     "cases": 7,
+     "silent_error_rate": 0.032895,
+     "value_accuracy": 0.937306
+    },
+    "repeated_headers": {
+     "cases": 6,
+     "silent_error_rate": 0.028208,
+     "value_accuracy": 0.959841
+    },
+    "title_rows": {
+     "cases": 3,
+     "silent_error_rate": 0.0,
+     "value_accuracy": 0.99477
+    },
+    "value_synonyms": {
+     "cases": 7,
+     "silent_error_rate": 0.024318,
+     "value_accuracy": 0.942033
+    }
+   },
+   "worst_cases": [
+    {
+     "case": "13",
+     "silent_errors": 110,
+     "value_accuracy": 0.729469,
+     "causes": [
+      "first_name: right column, values read wrongly or left for fixing (56 rows)",
+      "last_name: right column, values read wrongly or left for fixing (56 rows)"
+     ]
+    },
+    {
+     "case": "12",
+     "silent_errors": 82,
+     "value_accuracy": 0.869822,
+     "causes": [
+      "company: used \"Empresa\", right was \"Empresa_2\" (69 rows)",
+      "lifecycle_stage: right column, values read wrongly or left for fixing (19 rows)"
+     ]
+    },
+    {
+     "case": "18",
+     "silent_errors": 46,
+     "value_accuracy": 0.897704,
+     "causes": [
+      "first_name: used \"Owner\", right was \"Nombre completo\" (49 rows)"
+     ]
+    },
+    {
+     "case": "10",
+     "silent_errors": 0,
+     "value_accuracy": 0.892276,
+     "causes": [
+      "phone: right column, values read wrongly or left for fixing (42 rows)",
+      "lifecycle_stage: right column, values read wrongly or left for fixing (11 rows)"
+     ]
+    },
+    {
+     "case": "04",
+     "silent_errors": 0,
+     "value_accuracy": 0.898051,
+     "causes": [
+      "last_name: right column, values read wrongly or left for fixing (68 rows)"
+     ]
+    },
+    {
+     "case": "08",
+     "silent_errors": 0,
+     "value_accuracy": 0.918367,
+     "causes": [
+      "phone: right column, values read wrongly or left for fixing (64 rows)"
+     ]
+    },
+    {
+     "case": "17",
+     "silent_errors": 0,
+     "value_accuracy": 0.982726,
+     "causes": [
+      "lifecycle_stage: right column, values read wrongly or left for fixing (9 rows)"
+     ]
+    },
+    {
+     "case": "07",
+     "silent_errors": 0,
+     "value_accuracy": 0.987838,
+     "causes": [
+      "lifecycle_stage: right column, values read wrongly or left for fixing (9 rows)"
+     ]
+    }
+   ]
+  }
+ }
+}
