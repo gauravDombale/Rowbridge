@@ -20,13 +20,15 @@ from rowbridge.api.app import create_app
 from rowbridge.jobs import Worker, make_jobs, make_worker, restart_stalled_jobs
 from rowbridge.sandbox_client import Sandbox
 from rowbridge.settings import Settings
-from tests.conftest import MakeSettings
+from tests.conftest import TEST_VALUES, MakeSettings
 
 BACKEND = Path(__file__).resolve().parents[2]
 
 
 def migrate(database_url: str) -> None:
-    env = {**os.environ, "DATABASE_URL": database_url}
+    # A fresh clone has no .env, so the settings have to come from here
+    values = {name.upper(): value for name, value in TEST_VALUES.items()}
+    env = {**os.environ, **values, "DATABASE_URL": database_url}
     for module in (["alembic", "upgrade", "head"], ["rowbridge.db.setup"]):
         subprocess.run([sys.executable, "-m", *module], cwd=BACKEND, env=env, check=True)
 
