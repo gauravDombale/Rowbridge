@@ -101,7 +101,11 @@ async def test_there_is_no_network(http: httpx.AsyncClient) -> None:
     found = await look(
         http,
         """
-found['interfaces'] = [name for _, name in socket.if_nameindex()]
+found['up'] = [
+    name for _, name in socket.if_nameindex()
+    if int(open(f'/sys/class/net/{name}/flags').read(), 16) & 1
+]
+found['routes'] = open('/proc/net/route').read().splitlines()[1:]
 for host, port in [('1.1.1.1', 443), ('172.17.0.1', 22), ('169.254.169.254', 80)]:
     try:
         socket.create_connection((host, port), timeout=2)
@@ -115,7 +119,9 @@ except OSError:
     found['dns'] = 'blocked'
 """,
     )
-    assert found.pop("interfaces") == ["lo"]
+    # Docker on a Mac also lists tunnels that are switched off. Only loopback may be on
+    assert found.pop("up") == ["lo"]
+    assert found.pop("routes") == []
     assert set(found.values()) == {"blocked"}
 
 
