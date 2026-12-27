@@ -56,7 +56,11 @@ jobs:
         with:
           version: 0.14.0
       - run: cd backend && uv sync --locked
-      - run: make test-int
+      - run: make test-int 2>&1 | tee test-int.log
+        shell: bash # Stops on a failure before the pipe as well
+      - name: Name the failed tests on the run's page
+        if: failure()
+        run: grep -E '^(FAILED|ERROR|E  )' test-int.log | head -n 10 | sed 's/^/::error::/'
 
   images:
     runs-on: ubuntu-24.04
