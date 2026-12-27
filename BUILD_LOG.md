@@ -96,6 +96,7 @@ What was built differently from `AGENTS.md` as first written, and why. Everythin
 9. **Section 11, HubSpot:** a blank lifecycle stage is not sent, because it would erase the one HubSpot has. A batch refused as a whole is split to find the bad contact.
 10. **Section 14, evaluation:** runs with generated code off, so it gives the same result on any machine.
 11. **Section 17, server:** `.env` also holds `IMAGE_REPOSITORY` and `DOCKER_GID`. The api and web containers have no way out to the internet. An IPv6 network of size /64 counts as one visitor address. The GitHub image packages have to be public. `infra/send_deploy.sh` and `infra/LAUNCH.md` were added.
+12. **Sections 3, 7 and 12, Gemini:** added on 27 December 2026 because the owner has a free Gemini key. A `MAPPER_MODEL` that starts with `gemini-` uses `GeminiMapper` and `GEMINI_API_KEY`. It needs no new package. Because there is no SDK, it tries again itself when Google answers 429 or 5xx, four tries at most. Claude stays the default. Prices come from Google's price page of that day.
 
 ## After phase 9: check on a Mac, 27 December 2026
 
@@ -104,3 +105,12 @@ What was built differently from `AGENTS.md` as first written, and why. Everythin
 - Fixed: the import page was 1,600 pixels wide on a phone; a page that was still loading said "Sent 0"; the file picker did not offer `.tsv` files; after a bad AI reply, the notice blamed the budget; a job whose worker died could wait longer when the database's clock was behind.
 - The sandbox's network test now checks that only loopback is switched on and that there are no routes. Docker on a Mac also lists tunnels that are switched off, and the test took those for a network.
 - Open, for the owner to decide: section 7 wants a second try after a reply that does not parse. Its cost is unknown, so the most it can be is counted, about $0.37 with Claude Opus 5.6. A second try then does not fit in `IMPORT_LLM_BUDGET_USD=0.50` (section 12) and never happens.
+
+## Gemini and the owner's keys, 27 December 2026
+
+- One generated dev case (01) went through the running app with `gemini-3.5-flash-lite`: no questions, all 440 expected values in ready rows right, one model call of 4.5 seconds. Loading it twice left 44 contacts for 44 emails. A second upload reused the recipe and made no model call. One file says nothing about the error rate; the recorded comparison is still to be done.
+- `gemini-3.8-flash` never answered within the time limit that day, not even a one-line prompt. `gemini-3.5-flash-lite` answered 503 twice.
+- Google does not enforce the `const` keyword, so the first reply used invented operation names. The schema is now sent with `enum`.
+- `make e2e` sets `LLM_MODE=fake` when it starts the app, so a live `.env` no longer makes the browser tests call a model.
+- 655 unit, 27 web, 68 integration and 5 Playwright tests, lint, types and `make eval-check` pass.
+- HubSpot, in a developer test account and with the owner's yes: `make hubspot-setup` added the three properties, and found them there the second time. `messy_crm.csv` was loaded twice: 59 created, then 59 updated, none refused. Reading them back from HubSpot gave 59 contacts and all 531 values as sent. Without the owner's token the load was refused. `make hubspot-reset` was not run. Refused rows, 429 and 5xx answers are tested with mocks only.
