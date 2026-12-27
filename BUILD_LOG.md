@@ -96,3 +96,11 @@ What was built differently from `AGENTS.md` as first written, and why. Everythin
 9. **Section 11, HubSpot:** a blank lifecycle stage is not sent, because it would erase the one HubSpot has. A batch refused as a whole is split to find the bad contact.
 10. **Section 14, evaluation:** runs with generated code off, so it gives the same result on any machine.
 11. **Section 17, server:** `.env` also holds `IMAGE_REPOSITORY` and `DOCKER_GID`. The api and web containers have no way out to the internet. An IPv6 network of size /64 counts as one visitor address. The GitHub image packages have to be public. `infra/send_deploy.sh` and `infra/LAUNCH.md` were added.
+
+## After phase 9: check on a Mac, 27 December 2026
+
+- Ran on macOS with Docker Desktop, in a copy of this folder: lint, types, 642 unit tests, 27 web tests, 68 integration tests, `make eval-check`, the client check, both audits, and for the first time the five Playwright tests. All pass after the fixes below.
+- `.env.example`, `.gitignore` and `.github/workflows/` were missing from this folder, so `make setup` and two unit tests failed. `.env.example` is section 12 word for word. The others were written again from sections 16 and 17. actionlint accepts the workflows, but they have never run on GitHub.
+- Fixed: the import page was 1,600 pixels wide on a phone; a page that was still loading said "Sent 0"; the file picker did not offer `.tsv` files; after a bad AI reply, the notice blamed the budget; a job whose worker died could wait longer when the database's clock was behind.
+- The sandbox's network test now checks that only loopback is switched on and that there are no routes. Docker on a Mac also lists tunnels that are switched off, and the test took those for a network.
+- Open, for the owner to decide: section 7 wants a second try after a reply that does not parse. Its cost is unknown, so the most it can be is counted, about $0.37 with Claude Opus 5.6. A second try then does not fit in `IMPORT_LLM_BUDGET_USD=0.50` (section 12) and never happens.
