@@ -1,0 +1,156 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "e-mail addr"
+   },
+   "confidence": "high",
+   "evidence": "Matches email pattern",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "copy",
+    "source": "f_name"
+   },
+   "confidence": "high",
+   "evidence": "Matches first name samples",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "copy",
+    "source": "l_name"
+   },
+   "confidence": "high",
+   "evidence": "Matches last name samples",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "ph",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "low",
+   "evidence": "Numbers look UK but region not confirmed",
+   "alternatives": [
+    "ph"
+   ]
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "co"
+   },
+   "confidence": "high",
+   "evidence": "Matches company samples",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "pos"
+   },
+   "confidence": "high",
+   "evidence": "Matches job title samples",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "stg",
+    "pairs": [
+     {
+      "from": "Cancelled",
+      "to": "churned"
+     },
+     {
+      "from": "In negotiation",
+      "to": "lead"
+     },
+     {
+      "from": "Won",
+      "to": "customer"
+     },
+     {
+      "from": "Former client",
+      "to": "churned"
+     },
+     {
+      "from": "SQL",
+      "to": "qualified"
+     },
+     {
+      "from": "New",
+      "to": "lead"
+     },
+     {
+      "from": "Client",
+      "to": "customer"
+     },
+     {
+      "from": "Prospect",
+      "to": "lead"
+     }
+    ]
+   },
+   "confidence": "low",
+   "evidence": "Stage labels appear sales stages, mapping inferred",
+   "alternatives": [
+    "stg"
+   ]
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No country data available",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "crt_dt",
+    "formats": [
+     "%Y-%m-%d",
+     "%d/%m/%Y",
+     "%m/%d/%Y"
+    ]
+   },
+   "confidence": "low",
+   "evidence": "Date format ambiguous",
+   "alternatives": [
+    "crt_dt"
+   ]
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No contract value column",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 2813,
+ "output_tokens": 1606,
+ "milliseconds": 2185,
+ "cost_usd": "0.00105637"
+}

@@ -1,0 +1,179 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Correo electrónico"
+   },
+   "confidence": "high",
+   "evidence": "email_share 1.0",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Nombre completo",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "samples show full names",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Nombre completo",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "samples show full names",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Teléfono",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "high",
+   "evidence": "phone_share 1.0",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Empresa"
+   },
+   "confidence": "high",
+   "evidence": "distinct_count 65, samples show company names",
+   "alternatives": [
+    "Empresa_2"
+   ]
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Cargo"
+   },
+   "confidence": "high",
+   "evidence": "distinct_count 24, samples show titles",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "Estado",
+    "pairs": [
+     {
+      "from": "Former client",
+      "to": "churned"
+     },
+     {
+      "from": "In negotiation",
+      "to": "lead"
+     },
+     {
+      "from": "SQL",
+      "to": "lead"
+     },
+     {
+      "from": "Won",
+      "to": "customer"
+     },
+     {
+      "from": "New",
+      "to": "lead"
+     },
+     {
+      "from": "Active customer",
+      "to": "customer"
+     },
+     {
+      "from": "Cancelled",
+      "to": "churned"
+     },
+     {
+      "from": "Cold lead",
+      "to": "lead"
+     }
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "Estado values map to lifecycle stages",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "map_values",
+    "source": "País",
+    "pairs": [
+     {
+      "from": "United Kingdom",
+      "to": "GB"
+     },
+     {
+      "from": "UK",
+      "to": "GB"
+     },
+     {
+      "from": "U.S.",
+      "to": "US"
+     },
+     {
+      "from": "USA",
+      "to": "US"
+     },
+     {
+      "from": "India",
+      "to": "IN"
+     },
+     {
+      "from": "Bharat",
+      "to": "IN"
+     }
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "País distinct values",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Fecha de alta",
+    "formats": [
+     "%Y-%m-%d"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "date_shares Y-m-d",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "Importe contains currency symbols; no suitable operation to strip",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 2942,
+ "output_tokens": 2457,
+ "milliseconds": 2812,
+ "cost_usd": "0.00837087"
+}

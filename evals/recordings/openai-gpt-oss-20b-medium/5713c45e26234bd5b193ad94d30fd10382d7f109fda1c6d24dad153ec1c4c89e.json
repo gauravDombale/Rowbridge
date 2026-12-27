@@ -1,0 +1,120 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Correo electrónico"
+   },
+   "confidence": "high",
+   "evidence": "email_share 1.0",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "copy",
+    "source": "Nombre"
+   },
+   "confidence": "high",
+   "evidence": "first names, distinct values",
+   "alternatives": [
+    "Owner"
+   ]
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "copy",
+    "source": "Apellido"
+   },
+   "confidence": "high",
+   "evidence": "last names, distinct values",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Teléfono",
+    "default_region": null,
+    "region_source": "country"
+   },
+   "confidence": "medium",
+   "evidence": "phone_share 1.0, country codes present",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "no company column",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Cargo"
+   },
+   "confidence": "high",
+   "evidence": "job titles distinct values",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "no lifecycle stage column",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "copy",
+    "source": "País"
+   },
+   "confidence": "high",
+   "evidence": "country codes GB, US, ES",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Fecha de alta",
+    "formats": [
+     "%Y-%m-%d",
+     "%d/%m/%Y",
+     "%m/%d/%Y"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "date samples and date_shares",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Importe",
+    "decimal": ".",
+    "thousands": ","
+   },
+   "confidence": "high",
+   "evidence": "number samples with thousand separator comma, decimal dot",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 3705,
+ "output_tokens": 964,
+ "milliseconds": 1493,
+ "cost_usd": "0.00097689"
+}

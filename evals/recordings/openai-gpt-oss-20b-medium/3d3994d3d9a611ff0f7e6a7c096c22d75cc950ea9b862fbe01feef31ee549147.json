@@ -1,0 +1,125 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Contact Email"
+   },
+   "confidence": "high",
+   "evidence": "Header and sample values confirm email format",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_part",
+    "source": "Full Name",
+    "separator": ",",
+    "index": 1
+   },
+   "confidence": "low",
+   "evidence": "Values like 'Williams, Sharon' indicate first name after comma",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_part",
+    "source": "Full Name",
+    "separator": ",",
+    "index": 0
+   },
+   "confidence": "low",
+   "evidence": "Values like 'Williams, Sharon' indicate last name before comma",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Mobile",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "low",
+   "evidence": "Numbers include country codes +1 and +44, but region not determinable",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Organization"
+   },
+   "confidence": "high",
+   "evidence": "Header matches company field, values are company names",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Job Title"
+   },
+   "confidence": "high",
+   "evidence": "Header and distinct values match job titles",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No source contains the required values (lead, qualified, customer, churned)",
+   "alternatives": [
+    "Pipeline Stage"
+   ]
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "Source values are country names, not ISO 3166-1 alpha-2 codes",
+   "alternatives": [
+    "Location"
+   ]
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Registered",
+    "formats": [
+     "%d %b %Y",
+     "%d %B %Y"
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "Samples match these formats",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Annual Spend",
+    "decimal": ".",
+    "thousands": ","
+   },
+   "confidence": "medium",
+   "evidence": "Values contain currency sign $ but format matches parse_number with decimal dot and thousands comma",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 4016,
+ "output_tokens": 1521,
+ "milliseconds": 2145,
+ "cost_usd": "0.00123028"
+}

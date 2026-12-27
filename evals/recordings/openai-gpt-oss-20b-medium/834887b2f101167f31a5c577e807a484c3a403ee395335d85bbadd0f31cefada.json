@@ -1,0 +1,140 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "E-Mail-Adresse"
+   },
+   "confidence": "high",
+   "evidence": "email_share 1.0",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Ansprechpartner",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "contains full names in samples",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Ansprechpartner",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "contains full names in samples",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Telefon",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "low",
+   "evidence": "numbers include +1 and +44, no country code specified",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Firma"
+   },
+   "confidence": "high",
+   "evidence": "distinct values 70",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Funktion"
+   },
+   "confidence": "high",
+   "evidence": "distinct values 23",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "Status",
+    "pairs": [
+     {
+      "from": "Qualified",
+      "to": "qualified"
+     },
+     {
+      "from": "Customer",
+      "to": "customer"
+     },
+     {
+      "from": "Churned",
+      "to": "churned"
+     },
+     {
+      "from": "Lead",
+      "to": "lead"
+     }
+    ]
+   },
+   "confidence": "high",
+   "evidence": "distinct values 4",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "copy",
+    "source": "Land"
+   },
+   "confidence": "high",
+   "evidence": "distinct values 3",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Angelegt am",
+    "formats": [
+     "%b %d, %Y",
+     "%d %B %Y",
+     "%d %b %Y",
+     "%d/%m/%Y",
+     "%m/%d/%Y"
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "dates in multiple formats",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "copy",
+    "source": "Vertragswert"
+   },
+   "confidence": "low",
+   "evidence": "contains currency symbol £",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 2855,
+ "output_tokens": 1582,
+ "milliseconds": 2113,
+ "cost_usd": "0.00105487"
+}

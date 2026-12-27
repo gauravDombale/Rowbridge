@@ -1,0 +1,136 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Contact Email"
+   },
+   "confidence": "high",
+   "evidence": "Header and 100% email share",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Contact Name",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "Name format 'Last, First'",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Contact Name",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "Name format 'Last, First'",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Phone Number",
+    "default_region": "GB",
+    "region_source": null
+   },
+   "confidence": "high",
+   "evidence": "UK local numbers, requires E.164 conversion",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Account Name"
+   },
+   "confidence": "high",
+   "evidence": "Direct company name field",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Job Title"
+   },
+   "confidence": "high",
+   "evidence": "Direct job title field",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "Customer Type",
+    "pairs": [
+     {
+      "from": "Lead",
+      "to": "lead"
+     },
+     {
+      "from": "Qualified",
+      "to": "qualified"
+     },
+     {
+      "from": "Customer",
+      "to": "customer"
+     },
+     {
+      "from": "Churned",
+      "to": "churned"
+     }
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Values match required lifecycle stages",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "high",
+   "evidence": "No country data available",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Registered",
+    "formats": [
+     "%Y-%m-%d",
+     "%d/%m/%Y",
+     "%m/%d/%Y"
+    ]
+   },
+   "confidence": "low",
+   "evidence": "Ambiguous date order present",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "high",
+   "evidence": "No contract value data",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 3278,
+ "output_tokens": 1395,
+ "milliseconds": 1808,
+ "cost_usd": "0.00105946"
+}

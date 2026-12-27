@@ -1,0 +1,120 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "eml"
+   },
+   "confidence": "high",
+   "evidence": "email column has 100% email values",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "cust_nm",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "name column values formatted as \"Last, First\"",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "cust_nm",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "name column values formatted as \"Last, First\"",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "ph",
+    "default_region": "GB",
+    "region_source": null
+   },
+   "confidence": "medium",
+   "evidence": "phone column contains UK local numbers starting with 020",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "co"
+   },
+   "confidence": "high",
+   "evidence": "company column contains business names",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "jt"
+   },
+   "confidence": "high",
+   "evidence": "job title column has distinct titles",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "copy",
+    "source": "stg"
+   },
+   "confidence": "high",
+   "evidence": "stage column has stages",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "no column provides country data",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "reg_dt",
+    "formats": [
+     "%d %b %Y",
+     "%d %B %Y"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "date column with two date formats",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "amt",
+    "decimal": ",",
+    "thousands": "."
+   },
+   "confidence": "high",
+   "evidence": "amount column uses European decimal format",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 2809,
+ "output_tokens": 2058,
+ "milliseconds": 2636,
+ "cost_usd": "0.00121841"
+}

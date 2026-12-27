@@ -1,0 +1,120 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "E-Mail-Adresse"
+   },
+   "confidence": "medium",
+   "evidence": "Values are valid email addresses but contain uppercase characters; lowercase transformation required.",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Ansprechpartner",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "Names contain a space separating first and last names.",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Ansprechpartner",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "Names contain a space separating first and last names.",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Telefon",
+    "default_region": "US",
+    "region_source": null
+   },
+   "confidence": "high",
+   "evidence": "All phone numbers are US format with area code 202.",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No column contains company information.",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Funktion"
+   },
+   "confidence": "high",
+   "evidence": "Column 'Funktion' contains job titles.",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No column directly matches allowed lifecycle stage values.",
+   "alternatives": [
+    "Status"
+   ]
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No column contains country data.",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Angelegt am",
+    "formats": [
+     "%d %b %Y",
+     "%d %B %Y"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Date strings match '%d %b %Y' or '%d %B %Y' format.",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Vertragswert",
+    "decimal": ".",
+    "thousands": ","
+   },
+   "confidence": "high",
+   "evidence": "Values contain currency symbols but numeric part follows comma thousands and period decimal.",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 4161,
+ "output_tokens": 3319,
+ "milliseconds": 3992,
+ "cost_usd": "0.00190221"
+}

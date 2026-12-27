@@ -1,0 +1,141 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "e-mail addr"
+   },
+   "confidence": "high",
+   "evidence": "contains valid email addresses",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "cust_nm",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "name column with 'Last, First' format",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "cust_nm",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "name column with 'Last, First' format",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "tel_no",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "high",
+   "evidence": "numbers start with '+' in international format",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "co"
+   },
+   "confidence": "high",
+   "evidence": "contains company names",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "jt"
+   },
+   "confidence": "high",
+   "evidence": "contains job titles",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "lc_stage",
+    "pairs": [
+     {
+      "from": "Lead",
+      "to": "lead"
+     },
+     {
+      "from": "Churned",
+      "to": "churned"
+     },
+     {
+      "from": "Qualified",
+      "to": "qualified"
+     },
+     {
+      "from": "Customer",
+      "to": "customer"
+     }
+    ]
+   },
+   "confidence": "high",
+   "evidence": "stage column values match lifecycle stages",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "copy",
+    "source": "ctry"
+   },
+   "confidence": "high",
+   "evidence": "ISO alpha-2 codes",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "reg_dt",
+    "formats": [
+     "%Y-%m-%d",
+     "%b %d, %Y",
+     "%d/%m/%Y",
+     "%m/%d/%Y"
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "mixed date formats; ambiguous when month/day swapped",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "acv",
+    "decimal": ",",
+    "thousands": "."
+   },
+   "confidence": "high",
+   "evidence": "numeric values with comma decimal and period thousands",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 3276,
+ "output_tokens": 2213,
+ "milliseconds": 2813,
+ "cost_usd": "0.0013536"
+}

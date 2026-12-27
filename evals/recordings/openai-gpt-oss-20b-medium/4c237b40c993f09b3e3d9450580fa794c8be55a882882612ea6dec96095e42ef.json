@@ -1,0 +1,119 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Correo electrónico"
+   },
+   "confidence": "high",
+   "evidence": "Header matches email field and sample values are valid email addresses",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "copy",
+    "source": "Nombre"
+   },
+   "confidence": "high",
+   "evidence": "Header matches first name field and sample values are first names",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "copy",
+    "source": "Apellido"
+   },
+   "confidence": "high",
+   "evidence": "Header matches last name field and sample values are last names",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Teléfono",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "high",
+   "evidence": "Phone samples include international prefixes; parse_phone can convert to E.164",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Empresa_2"
+   },
+   "confidence": "high",
+   "evidence": "Empresa_2 contains company names; Empresa contains business types",
+   "alternatives": [
+    "Empresa"
+   ]
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Cargo"
+   },
+   "confidence": "high",
+   "evidence": "Cargo column contains job titles",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No source column matches lifecycle stage values",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "copy",
+    "source": "País"
+   },
+   "confidence": "high",
+   "evidence": "País contains ISO alpha-2 country codes",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Fecha de alta",
+    "formats": [
+     "%Y-%m-%d"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Fecha de alta column contains dates in YYYY-MM-DD format",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Importe",
+    "decimal": ".",
+    "thousands": ","
+   },
+   "confidence": "high",
+   "evidence": "Importe contains numeric values with currency symbol and comma thousand separator; parse_number extracts numeric string",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 2906,
+ "output_tokens": 2090,
+ "milliseconds": 2613,
+ "cost_usd": "0.00124642"
+}

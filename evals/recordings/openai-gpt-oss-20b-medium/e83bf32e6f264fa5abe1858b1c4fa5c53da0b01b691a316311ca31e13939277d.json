@@ -1,0 +1,124 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Correo electrónico"
+   },
+   "confidence": "high",
+   "evidence": "Column has email_share=1.0 and distinct values match email format",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "copy",
+    "source": "Owner"
+   },
+   "confidence": "high",
+   "evidence": "Column contains first names only",
+   "alternatives": [
+    "Nombre completo"
+   ]
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_part",
+    "source": "Nombre completo",
+    "separator": ",",
+    "index": 0
+   },
+   "confidence": "high",
+   "evidence": "Full name formatted 'Last, First'; split on comma",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Teléfono",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "high",
+   "evidence": "Column has phone_share=1.0 and values are phone numbers with country code",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Empresa"
+   },
+   "confidence": "high",
+   "evidence": "Column contains company names",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Cargo"
+   },
+   "confidence": "high",
+   "evidence": "Column contains job titles",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "copy",
+    "source": "Estado"
+   },
+   "confidence": "high",
+   "evidence": "Values are 'Churned','Qualified','Customer','Lead' as required",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "copy",
+    "source": "País"
+   },
+   "confidence": "high",
+   "evidence": "Column contains ISO alpha-2 country codes",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Fecha de alta",
+    "formats": [
+     "%Y-%m-%d",
+     "%d/%m/%Y",
+     "%m/%d/%Y"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Date column has ambiguous format; parse_date supports multiple formats",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Importe",
+    "decimal": ",",
+    "thousands": "."
+   },
+   "confidence": "high",
+   "evidence": "Values use comma decimal and dot thousand separators",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 5371,
+ "output_tokens": 2855,
+ "milliseconds": 3619,
+ "cost_usd": "0.00194087"
+}

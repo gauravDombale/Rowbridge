@@ -1,0 +1,122 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Contact Email"
+   },
+   "confidence": "high",
+   "evidence": "email_share 1.0",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Contact Name",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "name format Last, First in samples",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Contact Name",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "name format Last, First in samples",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Direct Line",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "low",
+   "evidence": "phone_share 1.0 but mixed UK and US, no region; failures indicate no country code",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Account Name"
+   },
+   "confidence": "high",
+   "evidence": "account name samples",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Job Title"
+   },
+   "confidence": "high",
+   "evidence": "job title distinct values",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "high",
+   "evidence": "no column with lifecycle stage info",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "copy",
+    "source": "Location"
+   },
+   "confidence": "high",
+   "evidence": "location values IN, GB, US",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Registered",
+    "formats": [
+     "%Y-%m-%d",
+     "%d %b %Y",
+     "%d/%m/%Y",
+     "%m/%d/%Y"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "date_shares percentages",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Contract Amount",
+    "decimal": ".",
+    "thousands": ","
+   },
+   "confidence": "high",
+   "evidence": "number_share 1.0, samples have commas and decimals",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 4231,
+ "output_tokens": 738,
+ "milliseconds": 1311,
+ "cost_usd": "0.00098495"
+}

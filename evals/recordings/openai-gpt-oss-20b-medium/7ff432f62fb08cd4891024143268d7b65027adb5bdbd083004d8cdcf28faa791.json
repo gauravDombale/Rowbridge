@@ -1,0 +1,192 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Contact Email_2"
+   },
+   "confidence": "high",
+   "evidence": "values are valid email addresses, email_share 1.0",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Full Name",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "Full Name contains full names",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Full Name",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "Full Name contains last names",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Direct Line",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "low",
+   "evidence": "phone numbers present but region unknown, some UK, US formats",
+   "alternatives": [
+    "Direct Line"
+   ]
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Organization"
+   },
+   "confidence": "high",
+   "evidence": "Organization column has company names",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Job Title"
+   },
+   "confidence": "high",
+   "evidence": "Job Title column has job titles",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "Customer Type",
+    "pairs": [
+     {
+      "from": "Prospect",
+      "to": "lead"
+     },
+     {
+      "from": "Opportunity",
+      "to": "qualified"
+     },
+     {
+      "from": "In negotiation",
+      "to": "qualified"
+     },
+     {
+      "from": "Active customer",
+      "to": "customer"
+     },
+     {
+      "from": "Cancelled",
+      "to": "churned"
+     },
+     {
+      "from": "Cold lead",
+      "to": "churned"
+     },
+     {
+      "from": "Former client",
+      "to": "churned"
+     },
+     {
+      "from": "Won",
+      "to": "qualified"
+     }
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "Customer Type values mapped to lifecycle stages",
+   "alternatives": [
+    "Customer Type"
+   ]
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "map_values",
+    "source": "Location",
+    "pairs": [
+     {
+      "from": "United Kingdom",
+      "to": "GB"
+     },
+     {
+      "from": "UK",
+      "to": "GB"
+     },
+     {
+      "from": "United States",
+      "to": "US"
+     },
+     {
+      "from": "U.S.",
+      "to": "US"
+     },
+     {
+      "from": "Bharat",
+      "to": "IN"
+     },
+     {
+      "from": "India",
+      "to": "IN"
+     }
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "Location values map to ISO alpha-2",
+   "alternatives": [
+    "Location"
+   ]
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Registered",
+    "formats": [
+     "%Y-%m-%d",
+     "%d/%m/%Y",
+     "%m/%d/%Y"
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "Registered column has mixed date formats",
+   "alternatives": [
+    "Registered"
+   ]
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Annual Spend",
+    "decimal": ".",
+    "thousands": ","
+   },
+   "confidence": "high",
+   "evidence": "Annual Spend values use comma thousands and dot decimal",
+   "alternatives": [
+    "Annual Spend"
+   ]
+  }
+ ],
+ "input_tokens": 5539,
+ "output_tokens": 2223,
+ "milliseconds": 2897,
+ "cost_usd": "0.00174191"
+}

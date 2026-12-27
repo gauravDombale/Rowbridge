@@ -1,0 +1,120 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Primary Email"
+   },
+   "confidence": "medium",
+   "evidence": "Email is provided in Primary Email column; lowercasing required but not applied in this operation",
+   "alternatives": [
+    "Primary Email_2"
+   ]
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Full Name",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "Full Name column contains comma-separated first and last names",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Full Name",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "Full Name column contains comma-separated first and last names",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Direct Line",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "high",
+   "evidence": "Direct Line column contains international phone numbers with +1 and +44 prefixes",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Account Name"
+   },
+   "confidence": "high",
+   "evidence": "Account Name column matches company names",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No source column matches job title semantics",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No source column contains lifecycle stage values",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "Country column contains full names, not ISO 3166-1 alpha-2 codes",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Registered",
+    "formats": [
+     "%b %d, %Y",
+     "%B %d, %Y"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Registered column dates in format like Mar 31, 2019",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Deal Value",
+    "decimal": ".",
+    "thousands": ","
+   },
+   "confidence": "high",
+   "evidence": "Deal Value column contains monetary amounts with comma thousands and decimal .00",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 4568,
+ "output_tokens": 1342,
+ "milliseconds": 2001,
+ "cost_usd": "0.00125968"
+}

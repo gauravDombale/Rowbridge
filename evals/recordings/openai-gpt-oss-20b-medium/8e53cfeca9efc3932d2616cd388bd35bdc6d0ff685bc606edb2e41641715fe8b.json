@@ -1,0 +1,198 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Contact Details"
+   },
+   "confidence": "high",
+   "evidence": "Column contains valid lowercase email addresses.",
+   "alternatives": [
+    "Contact Details"
+   ]
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "copy",
+    "source": "First Name"
+   },
+   "confidence": "high",
+   "evidence": "First names with proper capitalization.",
+   "alternatives": [
+    "First Name"
+   ]
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "copy",
+    "source": "Surname"
+   },
+   "confidence": "high",
+   "evidence": "Surname column with last names.",
+   "alternatives": [
+    "Surname"
+   ]
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Direct Line",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "high",
+   "evidence": "International phone numbers prefixed with + sign.",
+   "alternatives": [
+    "Direct Line"
+   ]
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Company Name"
+   },
+   "confidence": "high",
+   "evidence": "Company names listed.",
+   "alternatives": [
+    "Company Name"
+   ]
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Position"
+   },
+   "confidence": "high",
+   "evidence": "Job titles present.",
+   "alternatives": [
+    "Position"
+   ]
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "Customer Type",
+    "pairs": [
+     {
+      "from": "Active customer",
+      "to": "customer"
+     },
+     {
+      "from": "Cancelled",
+      "to": "churned"
+     },
+     {
+      "from": "Prospect",
+      "to": "lead"
+     },
+     {
+      "from": "New",
+      "to": "lead"
+     },
+     {
+      "from": "Opportunity",
+      "to": "qualified"
+     },
+     {
+      "from": "SQL",
+      "to": "qualified"
+     },
+     {
+      "from": "Won",
+      "to": "customer"
+     },
+     {
+      "from": "Former client",
+      "to": "customer"
+     }
+    ]
+   },
+   "confidence": "low",
+   "evidence": "Customer Type contains various stages; mapping to required lifecycle values is inferred.",
+   "alternatives": [
+    "Customer Type"
+   ]
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "map_values",
+    "source": "Location",
+    "pairs": [
+     {
+      "from": "USA",
+      "to": "US"
+     },
+     {
+      "from": "U.S.",
+      "to": "US"
+     },
+     {
+      "from": "Great Britain",
+      "to": "GB"
+     },
+     {
+      "from": "UK",
+      "to": "GB"
+     },
+     {
+      "from": "ESP",
+      "to": "ES"
+     },
+     {
+      "from": "Spain",
+      "to": "ES"
+     }
+    ]
+   },
+   "confidence": "low",
+   "evidence": "Location column includes country names/codes; mapping to ISO alpha-2 is required.",
+   "alternatives": [
+    "Location"
+   ]
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Registered",
+    "formats": [
+     "%b %d, %Y"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Dates formatted as 'Apr 23, 2026' and similar.",
+   "alternatives": [
+    "Registered"
+   ]
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Contract Amount",
+    "decimal": ",",
+    "thousands": "."
+   },
+   "confidence": "medium",
+   "evidence": "Contract Amount uses dot as thousands separator and comma as decimal; ParseNumber can interpret it.",
+   "alternatives": [
+    "Contract Amount"
+   ]
+  }
+ ],
+ "input_tokens": 3059,
+ "output_tokens": 3271,
+ "milliseconds": 3767,
+ "cost_usd": "0.00871168"
+}

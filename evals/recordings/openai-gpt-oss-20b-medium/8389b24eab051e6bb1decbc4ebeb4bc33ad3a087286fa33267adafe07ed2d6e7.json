@@ -1,0 +1,120 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "eml"
+   },
+   "confidence": "high",
+   "evidence": "Samples are valid email addresses",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "copy",
+    "source": "fname"
+   },
+   "confidence": "high",
+   "evidence": "Samples are first names",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "copy",
+    "source": "l_name"
+   },
+   "confidence": "high",
+   "evidence": "Samples are surnames",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "ph",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "low",
+   "evidence": "Numbers include country codes but region is ambiguous",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "co_2"
+   },
+   "confidence": "high",
+   "evidence": "Samples are company names",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "pos"
+   },
+   "confidence": "high",
+   "evidence": "Samples are job titles",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "copy",
+    "source": "stg"
+   },
+   "confidence": "high",
+   "evidence": "Samples match expected lifecycle stages",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "copy",
+    "source": "ctry"
+   },
+   "confidence": "high",
+   "evidence": "Samples are ISO 3166-1 alpha-2 codes",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "crt_dt",
+    "formats": [
+     "%Y-%m-%d",
+     "%d/%m/%Y",
+     "%m/%d/%Y"
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "Date samples use multiple formats (YYYY-MM-DD, DD/MM/YYYY, MM/DD/YYYY)",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "amt",
+    "decimal": ",",
+    "thousands": "."
+   },
+   "confidence": "medium",
+   "evidence": "Samples include € and $ with comma decimal separator and dot thousands",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 4166,
+ "output_tokens": 1645,
+ "milliseconds": 2260,
+ "cost_usd": "0.00130042"
+}

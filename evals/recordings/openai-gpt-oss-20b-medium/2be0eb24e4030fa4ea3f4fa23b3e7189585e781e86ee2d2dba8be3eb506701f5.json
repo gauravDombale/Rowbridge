@@ -1,0 +1,140 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Contact Details"
+   },
+   "confidence": "high",
+   "evidence": "contains valid email addresses",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "nm",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "full names in nm column",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "nm",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "full names in nm column",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "ph",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "high",
+   "evidence": "phone numbers in E.164 format",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "org"
+   },
+   "confidence": "high",
+   "evidence": "company names present",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "pos"
+   },
+   "confidence": "high",
+   "evidence": "job titles present",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "stg",
+    "pairs": [
+     {
+      "from": "Qualified",
+      "to": "qualified"
+     },
+     {
+      "from": "Customer",
+      "to": "customer"
+     },
+     {
+      "from": "Churned",
+      "to": "churned"
+     },
+     {
+      "from": "Lead",
+      "to": "lead"
+     }
+    ]
+   },
+   "confidence": "high",
+   "evidence": "stage values mapped to lowercase",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "no source column provides country code",
+   "alternatives": [
+    "ph"
+   ]
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "reg_dt",
+    "formats": [
+     "%d %b %Y",
+     "%d %B %Y"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "date format matches month abbreviated or full",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "amt",
+    "decimal": ",",
+    "thousands": "."
+   },
+   "confidence": "high",
+   "evidence": "numbers use comma decimal and dot thousands",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 3852,
+ "output_tokens": 1552,
+ "milliseconds": 2496,
+ "cost_usd": "0.00121356"
+}

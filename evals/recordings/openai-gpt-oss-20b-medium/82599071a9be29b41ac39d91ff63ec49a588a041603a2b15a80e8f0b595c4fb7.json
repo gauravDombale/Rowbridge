@@ -1,0 +1,139 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Contact Email"
+   },
+   "confidence": "high",
+   "evidence": "Header and sample values confirm email format",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_part",
+    "source": "Full Name",
+    "separator": ",",
+    "index": 2
+   },
+   "confidence": "low",
+   "evidence": "Values like \"Williams, Sharon\" indicate first name after comma",
+   "alternatives": [
+    "Full Name"
+   ]
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_part",
+    "source": "Full Name",
+    "separator": ",",
+    "index": 1
+   },
+   "confidence": "low",
+   "evidence": "Values like \"Williams, Sharon\" indicate last name before comma",
+   "alternatives": [
+    "Full Name"
+   ]
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Mobile",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "medium",
+   "evidence": "Numbers include country codes +1 and +44, but region not determinable",
+   "alternatives": [
+    "Mobile"
+   ]
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Organization"
+   },
+   "confidence": "high",
+   "evidence": "Header matches company field, values are company names",
+   "alternatives": [
+    "Organization"
+   ]
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Job Title"
+   },
+   "confidence": "high",
+   "evidence": "Header and distinct values match job titles",
+   "alternatives": [
+    "Job Title"
+   ]
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No source contains the required values (lead, qualified, customer, churned)",
+   "alternatives": [
+    "Pipeline Stage"
+   ]
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "Source values are country names, not ISO 3166-1 alpha-2 codes",
+   "alternatives": [
+    "Location"
+   ]
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Registered",
+    "formats": [
+     "%d %b %Y",
+     "%d %B %Y"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Samples match these formats",
+   "alternatives": [
+    "Registered"
+   ]
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Annual Spend",
+    "decimal": ".",
+    "thousands": ","
+   },
+   "confidence": "medium",
+   "evidence": "Values contain currency sign $ but format matches parse_number with decimal dot and thousands comma",
+   "alternatives": [
+    "Annual Spend"
+   ]
+  }
+ ],
+ "input_tokens": 3485,
+ "output_tokens": 1822,
+ "milliseconds": 2271,
+ "cost_usd": "0.00124837"
+}

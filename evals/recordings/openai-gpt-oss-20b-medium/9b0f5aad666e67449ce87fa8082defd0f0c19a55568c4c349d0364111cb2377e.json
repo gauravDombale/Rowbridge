@@ -1,0 +1,140 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "e-mail addr"
+   },
+   "confidence": "high",
+   "evidence": "All samples are already in lowercase and valid email syntax",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "cust_nm",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "Names are in \"Last, First\" format",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "cust_nm",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "Names are in \"Last, First\" format",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "ph",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "low",
+   "evidence": "Phone numbers come from multiple countries but no country code is provided; default region is unknown",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Works For"
+   },
+   "confidence": "high",
+   "evidence": "Values are company names",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "jt"
+   },
+   "confidence": "high",
+   "evidence": "Values represent job titles",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "stg",
+    "pairs": [
+     {
+      "from": "Lead",
+      "to": "lead"
+     },
+     {
+      "from": "Customer",
+      "to": "customer"
+     },
+     {
+      "from": "Churned",
+      "to": "churned"
+     },
+     {
+      "from": "Qualified",
+      "to": "qualified"
+     }
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Values match lifecycle stages and require lowercasing",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "copy",
+    "source": "cntry_cd"
+   },
+   "confidence": "high",
+   "evidence": "Values are ISO 3166-1 alpha-2 codes",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "reg_dt",
+    "formats": [
+     "%Y-%m-%d",
+     "%d/%m/%Y",
+     "%m/%d/%Y"
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "Date format is ambiguous, multiple patterns observed",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "acv",
+    "decimal": ".",
+    "thousands": ","
+   },
+   "confidence": "high",
+   "evidence": "Values include currency sign and thousands separator with decimal point",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 2938,
+ "output_tokens": 1816,
+ "milliseconds": 2390,
+ "cost_usd": "0.00115322"
+}

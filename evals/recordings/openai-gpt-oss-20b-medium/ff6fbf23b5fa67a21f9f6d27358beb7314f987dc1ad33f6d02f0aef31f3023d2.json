@@ -1,0 +1,10 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": "too_large",
+ "mappings": [],
+ "input_tokens": 0,
+ "output_tokens": 0,
+ "milliseconds": 127,
+ "cost_usd": "0.00"
+}
