@@ -62,9 +62,11 @@ Pin these exactly and commit both lockfiles.
 
 | Id | Input | Output | Use |
 | --- | --- | --- | --- |
-| `claude-opus-5-6` | 4.00 | 20.00 | Default |
-| `claude-sonnet-5-6` | 2.00 | 10.00 | Compared in phase 5 |
-| `claude-haiku-5-5` | 0.10 | 0.50 | Compared in phase 5. Prompts over 100K tokens cost more |
+| `openai/gpt-oss-120b` | 0.33 | 0.71 | Default, on Groq. Chosen in phase 5 |
+| `openai/gpt-oss-20b` | 0.17 | 0.36 | Compared in phase 5, on Groq |
+| `claude-opus-5-6` | 4.00 | 20.00 | Supported, not compared |
+| `claude-sonnet-5-6` | 2.00 | 10.00 | Supported, not compared |
+| `claude-haiku-5-5` | 0.10 | 0.50 | Supported, not compared. Prompts over 100K tokens cost more |
 
 The user picks the final model from phase 5 results. Another provider needs only one new class (section 7).
 
@@ -406,7 +408,7 @@ ANTHROPIC_API_KEY=
 GEMINI_API_KEY=
 GROQ_API_KEY=
 # claude-..., gemini-... or openai/gpt-oss-120b (Groq)
-MAPPER_MODEL=claude-opus-5-6
+MAPPER_MODEL=openai/gpt-oss-120b
 MAPPER_EFFORT=medium
 DAILY_LLM_BUDGET_USD=3.00
 IMPORT_LLM_BUDGET_USD=0.50

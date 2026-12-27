@@ -2,9 +2,11 @@
 
 Rowbridge turns a messy contact spreadsheet into clean CRM records. It works out what each column holds, tests its own mapping, asks a person only about what is unclear, and loads the result without duplicates. The next file with the same columns needs no AI at all.
 
-**Live demo:** not online yet. `infra/LAUNCH.md` has the steps.
+**Live demo:** none. The project runs on your own machine, with the steps below. `infra/` holds a deployment for one server that was tried locally and never on a real server.
 
-**Recording:** not made yet. The demo below takes 60 seconds on your own machine.
+![The demo in 60 seconds: one question, 59 clean contacts, loaded twice without doubles, and the test results](docs/demo.gif)
+
+The recording uses the saved answers for the sample files, so no model was called in it.
 
 ## Results
 
@@ -21,7 +23,7 @@ The number that matters is the silent error rate: wrong values in rows marked re
 | Rowbridge, questions answered | Not run yet | Not run yet | Not run yet | Not run yet |
 <!-- results:end -->
 
-Rowbridge and the single prompt have not been measured yet, because they need recorded replies from a real model. Until then there is no number for them, here or on the site. Every number comes from a file in `evals/results/`.
+Rowbridge runs with a script that answers its questions from the answer files, as a careful person would. A careless person would get worse results. Generated code was switched off. Every number comes from a file in `evals/results/`, and `make compare` shows the models side by side.
 
 ## Try it
 
@@ -41,7 +43,7 @@ flowchart LR
   C --> A[FastAPI api]
   A --> P[(PostgreSQL)]
   K[Worker: LangGraph] --> P
-  K --> M[Claude API]
+  K --> M[Model on Groq]
   K --> R[Sandbox runner]
   R --> S[One-shot container, no network]
   K --> H[HubSpot]
@@ -116,14 +118,19 @@ You can start five imports an hour. For more while you try things, raise `IMPORT
 
 ### With a real model
 
-This costs money. Set a low monthly limit in the Claude console, put `ANTHROPIC_API_KEY` in `.env`, and set `LLM_MODE=live`. The app stops at `DAILY_LLM_BUDGET_USD`.
+The default model is `openai/gpt-oss-120b` on [Groq](https://console.groq.com), and a free key is enough. Put it in `GROQ_API_KEY` in `.env` and set `LLM_MODE=live`.
 
-Groq works too, also with a free key: put it in `GROQ_API_KEY` and set `MAPPER_MODEL=openai/gpt-oss-120b`. A free key allows 8,000 tokens a minute, about one import, so a second one soon after waits. A file with very many columns does not fit at all, and its columns are then matched by name.
+A free key allows 8,000 tokens a minute, about one import, so a second one soon after waits. A file with very many columns does not fit at all, and its columns are then matched by name.
 
-Gemini works too, also with a free key: put it in `GEMINI_API_KEY` and set `MAPPER_MODEL=gemini-3.5-flash-lite`. With a free Gemini key, Google may use what is sent to improve its products.
+Two other providers work by changing `MAPPER_MODEL`:
+
+- **Gemini:** `gemini-3.5-flash-lite`, with `GEMINI_API_KEY`. With a free Gemini key, Google may use what is sent to improve its products.
+- **Claude:** `claude-opus-5-6`, with `ANTHROPIC_API_KEY`. It costs money, so set a low monthly limit in its console. It was not measured here.
+
+With any of them, the app stops at `DAILY_LLM_BUDGET_USD`, counted at the paid prices.
 
 ```bash
-make eval-live MODEL=claude-haiku-5-5   # names the most it can cost, and asks first
+make eval-live MODEL=openai/gpt-oss-20b # names the most it can cost, and asks first
 make compare                            # the models side by side
 make report                             # publishes the newest results, here and on the site
 ```
@@ -146,7 +153,7 @@ make client             # rebuilds web/lib/api after the API changes
 
 ## Security and privacy
 
-- Use invented data in the demo. Column names and up to 50 different values from each column go to the AI provider. Claude Opus 5.6 requires the provider to keep that data for 30 days. With a free Gemini key, Google may use what is sent to improve its products.
+- Use invented data in the demo. Column names and up to 50 different values from each column go to the AI provider. Groq says that it does not keep them by default. Google may use what is sent with a free Gemini key, and Claude Opus 5.6 requires its provider to keep the data for 30 days.
 - Files, rows and answers are deleted 24 hours after the upload, or at once with **Delete**. Contacts that a visitor loaded go after a week without a visit.
 - A signed cookie ties each visitor to a workspace. Another visitor's import answers 404.
 - Logs hold ids, counts and times. They never hold cell values, file names, keys or addresses.
@@ -154,4 +161,4 @@ make client             # rebuilds web/lib/api after the API changes
 
 ## Credits
 
-Built with FastAPI, LangGraph, Procrastinate, PostgreSQL, Next.js and Claude. All sample contacts are invented with Faker. Phone numbers come from ranges reserved for fiction.
+Built with FastAPI, LangGraph, Procrastinate, PostgreSQL, Next.js and gpt-oss on Groq. All sample contacts are invented with Faker. Phone numbers come from ranges reserved for fiction.

@@ -270,7 +270,7 @@ class TestGroq:
                 "invalid_output",
             ),
             # What Groq says when the file alone is over the limit for a minute
-            (httpx.Response(413), "http_413"),
+            (httpx.Response(413), "too_large"),
         ],
     )
     async def test_a_bad_reply_is_unusable(self, answer: httpx.Response, reason: str) -> None:
@@ -278,6 +278,7 @@ class TestGroq:
         with pytest.raises(ModelUnusable) as caught:
             await mapper.propose(REQUEST)
         assert caught.value.reason == reason
+        assert not caught.value.is_outage
 
     @pytest.mark.parametrize("proposal", [MappingProposal, SafeMappingProposal])
     def test_the_schema_is_closed(self, proposal: Any) -> None:
@@ -384,7 +385,10 @@ class TestMessages:
 class TestChoice:
     def test_modes(self, make_settings: MakeSettings, tmp_path: Path) -> None:
         def mapper(mode: str, key: str = "k") -> Any:
-            return make_mapper(make_settings(llm_mode=mode, anthropic_api_key=key), tmp_path)
+            return make_mapper(
+                make_settings(llm_mode=mode, mapper_model="claude-opus-5-6", anthropic_api_key=key),
+                tmp_path,
+            )
 
         assert isinstance(mapper("fake"), FakeMapper)
         assert isinstance(mapper("live"), ClaudeMapper)

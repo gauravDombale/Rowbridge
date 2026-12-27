@@ -70,7 +70,7 @@ eval-data:
 samples:
 	$(EVALS) scripts.make_samples
 
-# Name matching and recorded replies. Free. Another model: make eval MODEL=claude-haiku-5-5
+# Name matching and recorded replies. Free. Another model: make eval MODEL=openai/gpt-oss-20b
 eval:
 	$(EVALS) evals.run $(if $(MODEL),--model $(MODEL))
 

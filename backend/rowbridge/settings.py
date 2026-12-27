@@ -36,7 +36,7 @@ class Settings(BaseSettings):
     anthropic_api_key: SecretStr = SecretStr("")
     gemini_api_key: SecretStr = SecretStr("")
     groq_api_key: SecretStr = SecretStr("")
-    mapper_model: str = "claude-opus-5-6"
+    mapper_model: str = "openai/gpt-oss-120b"
     mapper_effort: str = "medium"
     daily_llm_budget_usd: Decimal = Field(default=Decimal("3.00"), ge=0)
     import_llm_budget_usd: Decimal = Field(default=Decimal("0.50"), ge=0)

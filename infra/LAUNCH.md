@@ -100,13 +100,10 @@ migration has to leave tables that the older version can still use.
 
 ## 7. Turn on the AI
 
-Set a low monthly limit in the Claude console first. Then set `LLM_MODE=live` and
-`ANTHROPIC_API_KEY` in `/opt/rowbridge/.env`, and run **Deploy** again. The app itself stops at
-`DAILY_LLM_BUDGET_USD`.
+Set `LLM_MODE=live` and `GROQ_API_KEY` in `/opt/rowbridge/.env`, and run **Deploy** again. A free
+Groq key allows about one import a minute, so it is too small for a public site. The app itself
+stops at `DAILY_LLM_BUDGET_USD`.
 
-Groq works too: set `GROQ_API_KEY` and `MAPPER_MODEL=openai/gpt-oss-120b`. A free key allows about
-one import a minute, so it is too small for a public site.
-
-Gemini works too: set `GEMINI_API_KEY` and a `MAPPER_MODEL` such as `gemini-3.5-flash-lite`.
-With a free Gemini key, Google may use what is sent to improve its products,
-so use a paid one for a public site.
+Claude and Gemini work too: set `MAPPER_MODEL` and `ANTHROPIC_API_KEY` or `GEMINI_API_KEY`. Set a
+low monthly limit in the provider's console first. With a free Gemini key, Google may use what is
+sent to improve its products.

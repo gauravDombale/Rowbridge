@@ -347,6 +347,9 @@ class HttpMapper:
         if response.status_code == 400 and "json_validate_failed" in response.text:
             # Groq's word for a model that broke the schema. The size of its reply is not told
             raise ModelUnusable("invalid_output", Usage(self.name, cost=self.highest_cost(req)))
+        if response.status_code == 413:
+            # The file does not fit the key's limit, and will not later. That is no outage
+            raise ModelUnusable("too_large", make_usage(self.name, started))
         if response.status_code != 200:
             raise ModelUnusable(f"http_{response.status_code}", make_usage(self.name, started))
         return response.content, started
