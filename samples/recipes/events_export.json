@@ -1,0 +1,120 @@
+{
+ "columns": [
+  "Attendee",
+  "Mail",
+  "Mobile",
+  "Organisation",
+  "Job",
+  "Registered",
+  "Contract (EUR)"
+ ],
+ "fields": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Mail"
+   },
+   "confidence": "high",
+   "evidence": "\"Mail\" holds email addresses.",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Attendee",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "\"Attendee\" holds names written \"Last, First\".",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Attendee",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "\"Attendee\" holds names written \"Last, First\".",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Mobile",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "low",
+   "evidence": "\"Mobile\" holds phone numbers, but no country code and no country column.",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Organisation"
+   },
+   "confidence": "high",
+   "evidence": "\"Organisation\" holds company names.",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Job"
+   },
+   "confidence": "high",
+   "evidence": "\"Job\" holds job titles.",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "high",
+   "evidence": "No column holds this.",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "high",
+   "evidence": "No column holds this.",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Registered",
+    "formats": [
+     "%Y-%m-%d"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "\"Registered\" holds dates.",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Contract (EUR)",
+    "decimal": ",",
+    "thousands": "."
+   },
+   "confidence": "high",
+   "evidence": "\"Contract (EUR)\" holds amounts written the European way.",
+   "alternatives": []
+  }
+ ]
+}

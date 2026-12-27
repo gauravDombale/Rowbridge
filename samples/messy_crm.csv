@@ -1,0 +1,65 @@
+Contact Name,E-mail,Phone #,Company,Role,Status,Country,Added,Deal Size,Owner
+Bruce Singh,bruce.singh@example.com,+44 20 7946 0040,Bates-Briggs,Operations Manager,Lost,UK,2025-04-03,"$89,101.00",Sam
+Robert Howard,robert.howard@example.com,+1 202-555-0126,Rosario-Hernandez,Head of Sales,Active client,USA,08/02/2025,"$79,238.00",Kim
+Mario Hernandez,mario.hernandez@example.com,+44 20 7946 0970,"Williams, Nicholson and Davis",Founder,New,UK,"Mar 07, 2025","$9,994.00",Kim
+Ryan Wiggins,ryan.wiggins@example.com,+44 20 7946 0567,Johnson and Sons,Founder,New,UK,"Aug 11, 2025","$50,876.00",Sam
+Elizabeth Johnson,elizabeth.johnson@example.com,+1 202-555-0119,Kelly-Carr,Operations Manager,SQL,United States,02/12/2025,"$86,813.00",Kim
+Scott Salazar,scott.salazar@example.com,+1 202-555-0137,"Obrien, Gonzalez and Ramirez",CTO,Active client,United States,08/05/2025,"$2,880.00",Sam
+Thomas Wilson,thomas.wilson@example.com,+44 20 7946 0201,Kaiser-Owens,Buyer,New,United Kingdom,06/10/2025,"$63,345.00",Sam
+Zachary Wilcox,ZACHARY.WILCOX@EXAMPLE.COM,+44 20 7946 0152,"Anderson, Hernandez and Dixon",Finance Lead,Active client,United Kingdom,"Oct 02, 2025","$12,225.00",Sam
+Jeffrey Burton,JEFFREY.BURTON@EXAMPLE.COM,+44 20 7946 0050,Ray Group,Head of Sales,Demo done,United Kingdom,04/12/2025,"$38,459.00",Sam
+Andrea Ware,andrea.ware@example.com,+44 20 7946 0408,Shields-Ramirez,Buyer,Lost,United Kingdom,07/09/2025,"$8,658.00",Kim
+Stephanie Rice,stephanie.rice@example.com,+1 202-555-0192,Vaughn Inc,Operations Manager,New,USA,03/11/2025,"$20,311.00",Sam
+Jessica Roberts,jessica.roberts@example.com,+44 20 7946 0348,Wilson Group,Finance Lead,Cancelled,UK,"Jun 05, 2025","$9,512.00",Kim
+Christopher Moore,christopher.moore@example.com,+44 20 7946 0074,Johnson PLC,Head of Sales,Demo done,United Kingdom,2025-04-07,"$84,839.00",Sam
+Kristy Kennedy,kristy.kennedy@example.com,+1 202-555-0167,Schwartz LLC,Buyer,Demo done,United States,09/07/2025,"$80,264.00",Kim
+Timothy Miller,timothy.miller@example.com,+1 202-555-0184,Brady Ltd,Founder,SQL,USA,"Mar 03, 2025",-,Kim
+Brandi Browning,brandi.browning@example.com,+44 20 7946 0596,Johnson Group,Head of Sales,Prospect,UK,01/06/2025,"$57,338.00",Sam
+Katherine Evans,katherine.evans@example.com,+1 202-555-0178,"Boyer, Horton and Green",Operations Manager,Demo done,United States,2025-08-07,"$3,304.00",Kim
+Ian Campbell,ian.campbell@example.com,+1 202-555-0126,Barnes LLC,Founder,Won,USA,07/12/2025,"$46,033.00",Sam
+Frederick Peterson,frederick.peterson at example.com,+44 20 7946 0485,Fisher-Hayden,Founder,Won,UK,02/03/2025,"$85,320.00",Sam
+Nathan Kelley,nathan.kelley@example.com,+44 20 7946 0696,Elliott PLC,CTO,Cancelled,United Kingdom,"Sep 06, 2025","$77,250.00",Sam
+Stephanie Pena,stephanie.pena@example.com,+1 202-555-0118,"Brown, Lam and Deleon",Founder,Won,USA,2025-02-10,"$63,233.00",Kim
+Andrew Lloyd,andrew.lloyd@example.com,+44 20 7946 0431,"Santos, Rose and Peck",CTO,Prospect,UK,2025-04-11,"$48,466.00",Kim
+Craig Cox,craig.cox@example.com,+44 20 7946 0748,Jones and Sons,CTO,Cancelled,UK,01/03/2025,"$34,470.00",Kim
+Kelly Allen,kelly.allen@example.com,+44 20 7946 0524,"Nguyen, Stephens and Flowers",Operations Manager,Prospect,UK,02/02/2025,"$11,518.00",Sam
+Gregory Hall,gregory.hall@example.com,+1 202-555-0100,Smith PLC,Finance Lead,Prospect,USA,10/06/2025,"$48,159.00",Kim
+Christina Hernandez,christina.hernandez@example.com,+44 20 7946 0457,Moses-Guzman,Head of Sales,SQL,UK,2025-06-04,"$13,889.00",Kim
+Kimberly Miller,kimberly.miller@example.com,+1 202-555-0196,Fox-Golden,Buyer,Lost,United States,06/01/2025,"$5,638.00",Kim
+Sheri Green,sheri.green@example.com,+1 202-555-0184,"Orozco, Harris and West",Finance Lead,Lost,USA,"Aug 10, 2025","$66,912.00",Sam
+Seth Giles,seth.giles@example.com,+1 202-555-0122,Friedman-Diaz,Finance Lead,Prospect,United States,"Mar 02, 2025","$73,438.00",Kim
+Tristan Robinson,tristan.robinson@example.com,+1 202-555-0162,Anderson-Wright,CTO,New,USA,2025-04-04,"$19,594.00",Sam
+Zachary Wilcox,zachary.wilcox@example.com,+44 20 7946 0152,"Anderson, Hernandez and Dixon",Founder,Active client,United Kingdom,"Oct 02, 2025","$12,225.00",Sam
+Monique Frank,monique.frank@example.com,+1 202-555-0188,"Smith, Lloyd and Jackson",Head of Sales,Won,USA,"Apr 04, 2025","$2,706.00",Kim
+Peter Savage,peter.savage@example.com,+44 20 7946 0624,Jackson Group,Operations Manager,New,UK,2025-10-05,"$60,353.00",Sam
+Sandra Ward,sandra.ward@example.com,+44 20 7946 0896,Bauer Ltd,CTO,Prospect,United Kingdom,"Jun 01, 2025","$15,975.00",Sam
+Connor Hayes,connor.hayes@example.com,+1 202-555-0120,Wolf Inc,Operations Manager,SQL,USA,05/03/2025,"$41,393.00",Sam
+Lauren Bonilla,lauren.bonilla@example.com,+44 20 7946 0124,Ford-Paul,CTO,Prospect,United Kingdom,"Jul 08, 2025","$88,469.00",Kim
+Maurice Day,maurice.day@example.com,+44 20 7946 0627,"Wilson, Price and Dawson",Founder,Won,UK,09/04/2025,"$59,789.00",Sam
+Nancy Yates,nancy.yates@example.com,+1 202-555-0126,Sanders-Long,Operations Manager,New,USA,2025-09-04,"$69,720.00",Sam
+Claire Mccullough,claire.mccullough@example.com,+44 20 7946 0043,Mendoza Ltd,Finance Lead,New,UK,"Feb 08, 2025","$8,805.00",Sam
+Rebecca Drake,rebecca.drake@example.com,+1 202-555-0132,Carr PLC,Operations Manager,Prospect,United States,"Mar 12, 2025","$52,700.00",Sam
+Tina Sandoval,tina.sandoval@example.com,+1 202-555-0185,Moore-Kelley,Founder,Lost,United States,04/01/2025,"$68,081.00",Sam
+Nancy Yates,NANCY.YATES@EXAMPLE.COM,+1 202-555-0126,Sanders-Long,Founder,New,USA,2025-09-04,"$69,720.00",Sam
+James Small,james.small@example.com,+1 202-555-0189,Mccormick-Cook,Finance Lead,SQL,United States,2025-09-01,"$59,158.00",Kim
+Jeffrey Perez,jeffrey.perez@example.com,+44 20 7946 0698,Morgan Group,Head of Sales,New,UK,"Sep 11, 2025","$33,070.00",Kim
+Thomas Beck,thomas.beck@example.com,+44 20 7946 0938,Simon LLC,Operations Manager,Cancelled,United Kingdom,09/12/2025,"$53,144.00",Sam
+Jamie Becker,jamie.becker@example.com,+44 20 7946 0306,Waters-Owens,Founder,SQL,UK,05/08/2025,"$11,228.00",Sam
+Mark Walker,mark.walker@example.com,+1 202-555-0137,Shaffer Group,Finance Lead,Active client,United States,09/02/2025,"$34,495.00",Sam
+Robert Howard,ROBERT.HOWARD@EXAMPLE.COM,+1 202-555-0126,Rosario-Hernandez,Operations Manager,Active client,USA,08/02/2025,"$79,238.00",Kim
+Thomas Hardy,thomas.hardy@example.com,+44 20 7946 0085,"Brown, Fleming and Schmidt",CTO,Prospect,UK,04/12/2025,"$59,977.00",Kim
+Michael Jackson,michael.jackson@example.com,+1 202-555-0167,Patel PLC,Operations Manager,SQL,USA,"Mar 01, 2025","$4,169.00",Sam
+Timothy Frank,timothy.frank@example.com,+44 20 7946 0566,"Brown, Lee and Williams",Finance Lead,Demo done,UK,2025-08-02,"$6,163.00",Kim
+Deborah Kaiser,deborah.kaiser@example.com,+1 202-555-0155,Mitchell-Cruz,Founder,Lost,United States,2025-10-09,"$47,524.00",Sam
+Brandon Walker,brandon.walker@example.com,+1 202-555-0169,"Garrison, Roberts and Thomas",Finance Lead,Demo done,United States,2025-03-02,"$14,007.00",Kim
+Timothy Morales,timothy.morales@example.com,+1 202-555-0189,Jones and Sons,Operations Manager,Active client,USA,2025-05-02,"$29,701.00",Sam
+Scott Rodriguez,scott.rodriguez@example.com,+1 202-555-0178,"Williams, Smith and Hernandez",Buyer,SQL,United States,04/10/2025,"$26,703.00",Sam
+David Parker,david.parker@example.com,+44 20 7946 0099,"White, Perkins and Fowler",Finance Lead,New,UK,10/08/2025,"$81,634.00",Kim
+Robert Allen,robert.allen@example.com,+1 202-555-0130,"Coleman, Serrano and Martinez",Head of Sales,Prospect,USA,"Feb 04, 2025","$29,760.00",Kim
+Tyler Robles,tyler.robles@example.com,+1 202-555-0163,Larsen LLC,CTO,Demo done,USA,01/07/2025,"$32,955.00",Sam
+Joseph Poole,joseph.poole@example.com,+44 20 7946 0808,Black and Sons,Founder,Lost,United Kingdom,06/08/2025,"$61,207.00",Sam
+William Aguirre,william.aguirre@example.com,+1 202-555-0101,"David, Lyons and Mcdowell",Finance Lead,Cancelled,USA,01/10/2025,"$32,701.00",Sam
+Jeffrey Burton,jeffrey.burton@example.com,+44 20 7946 0050,Ray Group,Finance Lead,Demo done,United Kingdom,04/12/2025,"$38,459.00",Sam
+Jodi Perez,jodi.perez@example.com,+1 202-555-0107,"Vasquez, Simon and Mayo",Founder,Lost,United States,"Jul 01, 2025","$66,252.00",Kim
+Chelsea Flores,chelsea.flores@example.com,n/a,Vaughn PLC,Buyer,Cancelled,United Kingdom,"Mar 01, 2025","$63,917.00",Sam
+Chris Grant,chris.grant@example.com,+44 20 7946 0733,Peterson-Bell,Head of Sales,Cancelled,UK,2025-07-05,"$47,091.00",Kim

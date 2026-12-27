@@ -1,0 +1,179 @@
+{
+ "columns": [
+  "Contact Name",
+  "E-mail",
+  "Phone #",
+  "Company",
+  "Role",
+  "Status",
+  "Country",
+  "Added",
+  "Deal Size",
+  "Owner"
+ ],
+ "fields": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "E-mail"
+   },
+   "confidence": "high",
+   "evidence": "\"E-mail\" holds email addresses.",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Contact Name",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "\"Contact Name\" holds first and last names together.",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Contact Name",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "\"Contact Name\" holds first and last names together.",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Phone #",
+    "default_region": null,
+    "region_source": "country"
+   },
+   "confidence": "high",
+   "evidence": "\"Phone #\" holds numbers with country codes.",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Company"
+   },
+   "confidence": "high",
+   "evidence": "\"Company\" holds company names.",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Role"
+   },
+   "confidence": "high",
+   "evidence": "\"Role\" holds job titles such as \"CTO\".",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "Status",
+    "pairs": [
+     {
+      "from": "New",
+      "to": "lead"
+     },
+     {
+      "from": "Prospect",
+      "to": "lead"
+     },
+     {
+      "from": "Demo done",
+      "to": "qualified"
+     },
+     {
+      "from": "SQL",
+      "to": "qualified"
+     },
+     {
+      "from": "Won",
+      "to": "customer"
+     },
+     {
+      "from": "Active client",
+      "to": "customer"
+     },
+     {
+      "from": "Lost",
+      "to": "churned"
+     },
+     {
+      "from": "Cancelled",
+      "to": "churned"
+     }
+    ]
+   },
+   "confidence": "high",
+   "evidence": "\"Status\" holds sales stages such as \"Won\" and \"Prospect\".",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "map_values",
+    "source": "Country",
+    "pairs": [
+     {
+      "from": "USA",
+      "to": "US"
+     },
+     {
+      "from": "United States",
+      "to": "US"
+     },
+     {
+      "from": "UK",
+      "to": "GB"
+     },
+     {
+      "from": "United Kingdom",
+      "to": "GB"
+     }
+    ]
+   },
+   "confidence": "high",
+   "evidence": "\"Country\" holds country names.",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Added",
+    "formats": [
+     "%m/%d/%Y",
+     "%Y-%m-%d",
+     "%b %d, %Y"
+    ]
+   },
+   "confidence": "low",
+   "evidence": "\"Added\" holds dates, but none shows whether the day or the month comes first.",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Deal Size",
+    "decimal": ".",
+    "thousands": ","
+   },
+   "confidence": "high",
+   "evidence": "\"Deal Size\" holds dollar amounts.",
+   "alternatives": []
+  }
+ ]
+}
