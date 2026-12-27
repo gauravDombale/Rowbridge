@@ -148,10 +148,15 @@ def record(split: str, model: Model, limit: Decimal) -> None:
         sys.exit("Nothing was sent.")
     purse = Purse(limit)
     systems = ModelSystems(model.mapper(live), purse)
-    for number, case in enumerate(cases, start=1):
-        # The other systems' calls are among the ones this makes
-        asyncio.run(systems.with_answers(case))
-        print(f"{number} of {len(cases)}: {case.expected.name}, ${purse.spent:.2f} spent")
+
+    async def ask_for_all() -> None:
+        # In one event loop, because the live client keeps its connections open between calls
+        for number, case in enumerate(cases, start=1):
+            # The other systems' calls are among the ones this makes
+            await systems.with_answers(case)
+            print(f"{number} of {len(cases)}: {case.expected.name}, ${purse.spent:.2f} spent")
+
+    asyncio.run(ask_for_all())
 
 
 def problems_against_baseline(results: dict[str, object], baseline: dict[str, object]) -> list[str]:

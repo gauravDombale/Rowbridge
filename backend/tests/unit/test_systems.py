@@ -1,5 +1,6 @@
 """The compared systems, with name matching in the model's place. No score here is Rowbridge's."""
 
+import asyncio
 from decimal import Decimal
 from pathlib import Path
 
@@ -16,7 +17,7 @@ from evals.systems import (
     name_matching,
 )
 
-from rowbridge.agent.model import FakeMapper, RecordedMapper
+from rowbridge.agent.model import FakeMapper, MappingRequest, ModelResult, RecordedMapper
 from tests.unit.test_graph import Scripted
 
 
@@ -95,3 +96,24 @@ def test_a_live_run_asks_first(
     with pytest.raises(SystemExit, match="Nothing was sent"):
         run.record("dev", run.Model("claude-opus-5-6", "medium"), Decimal(5))
     assert "at most $5.00" in capsys.readouterr().out
+
+
+def test_a_live_run_uses_one_event_loop(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path, cases: list[CaseFiles]
+) -> None:
+    """A live client keeps connections, and those break when the loop they belong to closes."""
+    loops = set()
+
+    class Live(FakeMapper):
+        async def propose(self, req: MappingRequest) -> ModelResult:
+            loops.add(asyncio.get_running_loop())
+            return await super().propose(req)
+
+    monkeypatch.setattr(run, "RECORDINGS", tmp_path)
+    monkeypatch.setattr(run, "get_settings", lambda: None)
+    monkeypatch.setattr(run, "live_mapper", lambda *_: Live())
+    monkeypatch.setattr(run, "load_cases", lambda _: cases[:2])
+    monkeypatch.setattr("builtins.input", lambda _: "yes")
+    run.record("dev", run.Model("claude-opus-5-6", "medium"), Decimal(5))
+    assert len(loops) == 1
+    assert len(list(tmp_path.rglob("*.json"))) >= 2

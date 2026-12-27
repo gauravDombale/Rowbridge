@@ -322,8 +322,17 @@ class HttpMapper:
         raise NotImplementedError
 
     async def _send(
-        self, url: str, headers: dict[str, str], body: dict[str, Any], started: float
-    ) -> bytes:
+        self, url: str, headers: dict[str, str], body: dict[str, Any], req: ModelRequest
+    ) -> tuple[bytes, float]:
+        """The answer, and when the call that got it began. Waiting is not the model's time."""
+
+        started = perf_counter()
+
+        async def post() -> httpx.Response:
+            nonlocal started
+            started = perf_counter()
+            return await self.client.post(url, json=body, headers=headers)
+
         # There is no SDK here to try again when the provider is busy. A refused call costs nothing
         retrying = AsyncRetrying(
             retry=retry_if_result(_is_busy),
@@ -332,14 +341,15 @@ class HttpMapper:
             retry_error_callback=lambda state: state.outcome.result() if state.outcome else None,
         )
         try:
-            response: httpx.Response = await retrying(
-                self.client.post, url, json=body, headers=headers
-            )
+            response: httpx.Response = await retrying(post)
         except httpx.HTTPError as problem:
             raise ModelUnusable("connection", make_usage(self.name, started)) from problem
+        if response.status_code == 400 and "json_validate_failed" in response.text:
+            # Groq's word for a model that broke the schema. The size of its reply is not told
+            raise ModelUnusable("invalid_output", Usage(self.name, cost=self.highest_cost(req)))
         if response.status_code != 200:
             raise ModelUnusable(f"http_{response.status_code}", make_usage(self.name, started))
-        return response.content
+        return response.content, started
 
     def _read[Reply: BaseModel](
         self, kind: type[Reply], content: bytes, req: ModelRequest
@@ -367,7 +377,6 @@ def parse_proposal(text: str, req: ModelRequest, used: Usage) -> ModelResult:
 
 class GeminiMapper(HttpMapper):
     async def _ask(self, req: ModelRequest) -> ModelResult:
-        started = perf_counter()
         body = {
             "systemInstruction": {"parts": [{"text": SYSTEM_PROMPT}]},
             "contents": [{"role": "user", "parts": [{"text": req.message}]}],
@@ -379,7 +388,8 @@ class GeminiMapper(HttpMapper):
             },
         }
         url = f"{GEMINI_URL}/{self.name}:generateContent"
-        content = await self._send(url, {"x-goog-api-key": self.api_key}, body, started)
+        headers = {"x-goog-api-key": self.api_key}
+        content, started = await self._send(url, headers, body, req)
         reply = self._read(_GeminiReply, content, req)
         tokens = reply.usageMetadata
         # Thinking is billed as output
@@ -430,7 +440,6 @@ class GroqMapper(HttpMapper):
     """Open models that Groq runs. A free key allows 8,000 tokens a minute, so it often waits."""
 
     async def _ask(self, req: ModelRequest) -> ModelResult:
-        started = perf_counter()
         schema = closed_schema(plain_schema(output_format_for(req).model_json_schema()))
         body = {
             "model": self.name,
@@ -446,7 +455,8 @@ class GroqMapper(HttpMapper):
             },
         }
         headers = {"Authorization": f"Bearer {self.api_key}"}
-        reply = self._read(_GroqReply, await self._send(GROQ_URL, headers, body, started), req)
+        content, started = await self._send(GROQ_URL, headers, body, req)
+        reply = self._read(_GroqReply, content, req)
         # Reasoning is already in the completion tokens
         tokens = reply.usage
         used = make_usage(self.name, started, tokens.prompt_tokens, tokens.completion_tokens)

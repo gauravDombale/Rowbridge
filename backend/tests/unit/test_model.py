@@ -243,6 +243,9 @@ def groq_reply(text: str | None = None, finish: str = "stop") -> httpx.Response:
     return httpx.Response(200, json={"choices": [choice], "usage": usage})
 
 
+BROKE_THE_SCHEMA = httpx.Response(400, json={"error": {"code": "json_validate_failed"}})
+
+
 class TestGroq:
     async def test_a_reply_becomes_mappings(self) -> None:
         mapper, sent = groq(groq_reply())
@@ -262,6 +265,10 @@ class TestGroq:
             (groq_reply(finish="length"), "length"),
             (groq_reply(""), "invalid_output"),
             (httpx.Response(200, json={"choices": []}), "invalid_output"),
+            (
+                httpx.Response(400, json={"error": {"code": "json_validate_failed"}}),
+                "invalid_output",
+            ),
             # What Groq says when the file alone is over the limit for a minute
             (httpx.Response(413), "http_413"),
         ],
