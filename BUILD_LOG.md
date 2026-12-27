@@ -114,3 +114,10 @@ What was built differently from `AGENTS.md` as first written, and why. Everythin
 - `make e2e` sets `LLM_MODE=fake` when it starts the app, so a live `.env` no longer makes the browser tests call a model.
 - 655 unit, 27 web, 68 integration and 5 Playwright tests, lint, types and `make eval-check` pass.
 - HubSpot, in a developer test account and with the owner's yes: `make hubspot-setup` added the three properties, and found them there the second time. `messy_crm.csv` was loaded twice: 59 created, then 59 updated, none refused. Reading them back from HubSpot gave 59 contacts and all 531 values as sent. Without the owner's token the load was refused. `make hubspot-reset` was not run. Refused rows, 429 and 5xx answers are tested with mocks only.
+
+## Groq, 27 December 2026
+
+- Added at the owner's request, as `GroqMapper`, for `openai/gpt-oss-120b` and `openai/gpt-oss-20b` (`GROQ_API_KEY`). Like Gemini, it departs from sections 3, 7 and 12 and needs no new package. Both now wait as long as the provider asks after a 429, up to a minute.
+- The same dev case (01) went through the running app four times. `gpt-oss-120b` asked two, three and one questions, and `gpt-oss-20b` asked one. None was needed according to `meta.json`, and Gemini had asked none. The one import that was finished, with 120b, had all 440 values right, loaded twice, and was then reused without a model call.
+- A free key allows 8,000 tokens a minute. A second import right after the first waited, and its call took 38 seconds.
+- 664 unit tests, the 45 integration tests without the sandbox, lint, types and `make eval-check` pass. The web and sandbox code did not change, so their tests were not run again.
