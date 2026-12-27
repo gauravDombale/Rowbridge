@@ -1,0 +1,113 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "contact"
+   },
+   "confidence": "medium",
+   "evidence": "Column 'contact' has email_share=1.0 and all samples are valid email addresses.",
+   "alternatives": [
+    "referred_by"
+   ]
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "copy",
+    "source": "given_name"
+   },
+   "confidence": "high",
+   "evidence": "Column name 'given_name' and samples are first names.",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "copy",
+    "source": "family_name"
+   },
+   "confidence": "high",
+   "evidence": "Column name 'family_name' and samples are surnames.",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No column with phone_share>0 or recognizable phone patterns.",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "employer"
+   },
+   "confidence": "high",
+   "evidence": "Column 'employer' contains company names.",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "role"
+   },
+   "confidence": "high",
+   "evidence": "Column 'role' contains job titles.",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No column matches the enumerated lifecycle stages.",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "copy",
+    "source": "iso"
+   },
+   "confidence": "high",
+   "evidence": "Column 'iso' values are two‑letter ISO 3166‑1 alpha‑2 country codes.",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "created",
+    "formats": [
+     "%Y-%m-%d"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Column 'created' dates all follow YYYY‑MM‑DD format.",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No numeric monetary column detected.",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 2506,
+ "output_tokens": 1614,
+ "milliseconds": 2442,
+ "cost_usd": "0.00197292"
+}

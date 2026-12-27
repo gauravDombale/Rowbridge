@@ -1,0 +1,116 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Billing Email"
+   },
+   "confidence": "high",
+   "evidence": "Column 'Billing Email' has email_share 1.0 and samples are valid email addresses.",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_part",
+    "source": "Bill To",
+    "separator": ", ",
+    "index": 1
+   },
+   "confidence": "high",
+   "evidence": "Values are in 'Last, First' format, splitting by ', ' index 1 yields first name.",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_part",
+    "source": "Bill To",
+    "separator": ", ",
+    "index": 0
+   },
+   "confidence": "high",
+   "evidence": "Values are in 'Last, First' format, splitting by ', ' index 0 yields last name.",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No column with phone-like data or phone_share.",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Legal Entity"
+   },
+   "confidence": "high",
+   "evidence": "Column 'Legal Entity' contains company names.",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No column with job title data.",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No column with lifecycle stage values.",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No column with country codes.",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Start",
+    "formats": [
+     "%d-%b-%Y"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Column 'Start' has date_shares indicating format %d-%b-%Y for all samples.",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Contract Total (USD)",
+    "decimal": ".",
+    "thousands": ","
+   },
+   "confidence": "high",
+   "evidence": "Column 'Contract Total (USD)' contains monetary values with '$' sign, decimal '.' and thousands ',' separators.",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 2440,
+ "output_tokens": 2029,
+ "milliseconds": 3660,
+ "cost_usd": "0.00224579"
+}

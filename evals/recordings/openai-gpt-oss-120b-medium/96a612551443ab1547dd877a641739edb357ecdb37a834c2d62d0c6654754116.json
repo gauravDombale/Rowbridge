@@ -1,0 +1,152 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "E-Mail Address"
+   },
+   "confidence": "high",
+   "evidence": "Column has email_share=1.0 and sample emails.",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Person",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "Column \"Person\" contains full names like \"Helen Price\" suitable for first name extraction.",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Person",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "Column \"Person\" contains full names like \"Helen Price\" suitable for last name extraction.",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Direct Dial",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "low",
+   "evidence": "Phone numbers have mixed country codes (+44, +1) so a single default region cannot be inferred.",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Client Name"
+   },
+   "confidence": "high",
+   "evidence": "Column \"Client Name\" lists company names.",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No column with job titles is present in the source data.",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "Pipeline",
+    "pairs": [
+     {
+      "from": "New",
+      "to": "lead"
+     },
+     {
+      "from": "SQL",
+      "to": "qualified"
+     },
+     {
+      "from": "Closed won",
+      "to": "customer"
+     },
+     {
+      "from": "Lost customer",
+      "to": "churned"
+     }
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "Column \"Pipeline\" values correspond to sales stages that can be mapped to the required lifecycle stages.",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "map_values",
+    "source": "Market",
+    "pairs": [
+     {
+      "from": "UK",
+      "to": "GB"
+     },
+     {
+      "from": "USA",
+      "to": "US"
+     },
+     {
+      "from": "Germany",
+      "to": "DE"
+     },
+     {
+      "from": "UAE",
+      "to": "AE"
+     }
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "Column \"Market\" contains full country names that need conversion to ISO 3166-1 alpha-2 codes.",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "copy",
+    "source": "Won/Opened On"
+   },
+   "confidence": "high",
+   "evidence": "Column \"Won/Opened On\" already provides dates in YYYY-MM-DD format within the allowed range.",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "TCV",
+    "decimal": ".",
+    "thousands": ""
+   },
+   "confidence": "high",
+   "evidence": "Column \"TCV\" contains numeric strings with optional decimal point, suitable for parsing as decimal values.",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 2435,
+ "output_tokens": 1597,
+ "milliseconds": 2578,
+ "cost_usd": "0.00193742"
+}

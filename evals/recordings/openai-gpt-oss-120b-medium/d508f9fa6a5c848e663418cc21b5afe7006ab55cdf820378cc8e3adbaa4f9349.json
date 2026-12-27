@@ -1,0 +1,111 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Mail"
+   },
+   "confidence": "high",
+   "evidence": "email_share 1.0 in column Mail",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "copy",
+    "source": "FName"
+   },
+   "confidence": "high",
+   "evidence": "column FName contains first names",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "copy",
+    "source": "LName"
+   },
+   "confidence": "high",
+   "evidence": "column LName contains last names",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Tel",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "high",
+   "evidence": "phone_share 1.0 in column Tel with international prefixes",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Org"
+   },
+   "confidence": "high",
+   "evidence": "column Org contains company names",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "no source column matches job_title",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "no source column matches lifecycle_stage",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "no source column matches country",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "no source column matches signup_date",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Amt",
+    "decimal": ".",
+    "thousands": ""
+   },
+   "confidence": "medium",
+   "evidence": "number_share 1.0 in column Amt with numeric strings",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 2212,
+ "output_tokens": 1538,
+ "milliseconds": 2325,
+ "cost_usd": "0.00182194"
+}

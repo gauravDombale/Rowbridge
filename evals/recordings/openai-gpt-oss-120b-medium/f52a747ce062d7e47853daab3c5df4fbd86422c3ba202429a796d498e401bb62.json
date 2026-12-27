@@ -1,0 +1,151 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Courriel"
+   },
+   "confidence": "high",
+   "evidence": "Email share 0.8333, values mostly valid email addresses.",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "copy",
+    "source": "Prénom"
+   },
+   "confidence": "high",
+   "evidence": "Column name and distinct values indicate first names.",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "copy",
+    "source": "Nom de famille"
+   },
+   "confidence": "high",
+   "evidence": "Column contains family names.",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Tél.",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "high",
+   "evidence": "Phone_share 1.0, values start with +44 and are in international format.",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Société"
+   },
+   "confidence": "high",
+   "evidence": "Contains company names.",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Fonction"
+   },
+   "confidence": "high",
+   "evidence": "Contains job titles.",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "Statut",
+    "pairs": [
+     {
+      "from": "Client",
+      "to": "customer"
+     },
+     {
+      "from": "Prospect",
+      "to": "lead"
+     },
+     {
+      "from": "Perdu",
+      "to": "churned"
+     },
+     {
+      "from": "Qualifié",
+      "to": "qualified"
+     }
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "Statut values map to lifecycle stages after conversion.",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "map_values",
+    "source": "Pays",
+    "pairs": [
+     {
+      "from": "France",
+      "to": "FR"
+     },
+     {
+      "from": "Belgique",
+      "to": "BE"
+     },
+     {
+      "from": "Suisse",
+      "to": "CH"
+     }
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "Country names need conversion to ISO 3166-1 alpha-2 codes.",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Inscrit le",
+    "formats": [
+     "%d/%m/%Y",
+     "%m/%d/%Y"
+    ]
+   },
+   "confidence": "low",
+   "evidence": "Mixed date formats observed; day_first and month_first both present.",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "parse_number",
+    "source": "Montant annuel",
+    "decimal": ",",
+    "thousands": " "
+   },
+   "confidence": "high",
+   "evidence": "Number_share 1.0, values use space as thousands separator and comma decimal, include Euro sign to be stripped.",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 2784,
+ "output_tokens": 2148,
+ "milliseconds": 3285,
+ "cost_usd": "0.0024438"
+}

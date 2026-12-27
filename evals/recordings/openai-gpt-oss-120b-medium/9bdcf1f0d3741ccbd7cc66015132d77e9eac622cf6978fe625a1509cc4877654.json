@@ -1,0 +1,127 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Contact Email"
+   },
+   "confidence": "high",
+   "evidence": "Column \"Contact Email\" contains valid email addresses for each row.",
+   "alternatives": [
+    "Acct Mgr Email"
+   ]
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "copy",
+    "source": "Contact First"
+   },
+   "confidence": "high",
+   "evidence": "Column \"Contact First\" holds first‑name strings.",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "copy",
+    "source": "Contact Last"
+   },
+   "confidence": "high",
+   "evidence": "Column \"Contact Last\" holds last‑name strings.",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Contact Ph",
+    "default_region": null,
+    "region_source": "country"
+   },
+   "confidence": "medium",
+   "evidence": "Column \"Contact Ph\" contains phone numbers in US and UK formats; region inferred from \"Ctry\" column.",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Company"
+   },
+   "confidence": "high",
+   "evidence": "Column \"Company\" lists company names.",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Contact Title"
+   },
+   "confidence": "high",
+   "evidence": "Column \"Contact Title\" holds job titles.",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "map_values",
+    "source": "Acct Status",
+    "pairs": [
+     {
+      "from": "Active",
+      "to": "qualified"
+     },
+     {
+      "from": "Cancelled",
+      "to": "churned"
+     },
+     {
+      "from": "Prospect",
+      "to": "lead"
+     }
+    ]
+   },
+   "confidence": "low",
+   "evidence": "Column \"Acct Status\" contains status values that do not directly match required lifecycle terms; mapping inferred.",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "copy",
+    "source": "Ctry"
+   },
+   "confidence": "high",
+   "evidence": "Column \"Ctry\" provides ISO‑3166‑1 alpha‑2 country codes.",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No column with date values present in the source.",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No numeric monetary column detected in the source.",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 2629,
+ "output_tokens": 1628,
+ "milliseconds": 2301,
+ "cost_usd": "0.00202345"
+}

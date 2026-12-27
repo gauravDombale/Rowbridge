@@ -1,0 +1,117 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Email (current)"
+   },
+   "confidence": "high",
+   "evidence": "Column name and email_share=1.0, samples are valid email addresses",
+   "alternatives": [
+    "Email (old)"
+   ]
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "copy",
+    "source": "First"
+   },
+   "confidence": "high",
+   "evidence": "Column name \"First\" and samples are first names",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "copy",
+    "source": "Last"
+   },
+   "confidence": "high",
+   "evidence": "Column name \"Last\" and samples are surnames",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Phone",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "high",
+   "evidence": "Column \"Phone\" has phone_share=1.0 and samples in E.164 style with country code",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Account"
+   },
+   "confidence": "high",
+   "evidence": "Column \"Account\" contains company names",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No column contains job titles",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "copy",
+    "source": "Stage"
+   },
+   "confidence": "high",
+   "evidence": "Column \"Stage\" values match the allowed set",
+   "alternatives": []
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "No column provides ISO 3166‑1 alpha‑2 country codes; phone column has mixed country codes",
+   "alternatives": [
+    "Phone"
+   ]
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "copy",
+    "source": "Customer since"
+   },
+   "confidence": "high",
+   "evidence": "Column \"Customer since\" values are YYYY‑MM‑DD dates",
+   "alternatives": [
+    "Last contacted"
+   ]
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "copy",
+    "source": "Deal value"
+   },
+   "confidence": "high",
+   "evidence": "Column \"Deal value\" strings are decimal numbers with two places",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 2721,
+ "output_tokens": 1562,
+ "milliseconds": 3248,
+ "cost_usd": "0.00200695"
+}

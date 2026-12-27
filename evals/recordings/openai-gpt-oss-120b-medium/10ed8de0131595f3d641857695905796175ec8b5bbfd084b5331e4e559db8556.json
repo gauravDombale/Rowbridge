@@ -1,0 +1,140 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "prompt_version": "2026-12-27.1",
+ "unusable": null,
+ "mappings": [
+  {
+   "target": "email",
+   "op": {
+    "kind": "copy",
+    "source": "Work e-mail"
+   },
+   "confidence": "high",
+   "evidence": "email_share 1.0, values are valid email addresses",
+   "alternatives": []
+  },
+  {
+   "target": "first_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Attendee",
+    "part": "first"
+   },
+   "confidence": "high",
+   "evidence": "Attendee column contains full names with space separating first and last",
+   "alternatives": []
+  },
+  {
+   "target": "last_name",
+   "op": {
+    "kind": "split_name",
+    "source": "Attendee",
+    "part": "last"
+   },
+   "confidence": "high",
+   "evidence": "Attendee column contains full names with space separating first and last",
+   "alternatives": []
+  },
+  {
+   "target": "phone",
+   "op": {
+    "kind": "parse_phone",
+    "source": "Mobile",
+    "default_region": null,
+    "region_source": null
+   },
+   "confidence": "high",
+   "evidence": "phone_share 1.0, numbers include international prefixes (+1, +44)",
+   "alternatives": []
+  },
+  {
+   "target": "company",
+   "op": {
+    "kind": "copy",
+    "source": "Organisation"
+   },
+   "confidence": "high",
+   "evidence": "Organisation column lists company names",
+   "alternatives": []
+  },
+  {
+   "target": "job_title",
+   "op": {
+    "kind": "copy",
+    "source": "Position"
+   },
+   "confidence": "high",
+   "evidence": "Position column lists job titles",
+   "alternatives": []
+  },
+  {
+   "target": "lifecycle_stage",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "no column matches expected values (lead, qualified, customer, churned)",
+   "alternatives": [
+    "Interest (1-5)"
+   ]
+  },
+  {
+   "target": "country",
+   "op": {
+    "kind": "map_values",
+    "source": "Based in",
+    "pairs": [
+     {
+      "from": "India",
+      "to": "IN"
+     },
+     {
+      "from": "Germany",
+      "to": "DE"
+     },
+     {
+      "from": "Italy",
+      "to": "IT"
+     },
+     {
+      "from": "Japan",
+      "to": "JP"
+     },
+     {
+      "from": "United Kingdom",
+      "to": "GB"
+     }
+    ]
+   },
+   "confidence": "medium",
+   "evidence": "Based in column contains full country names; mapping supplied to ISO alpha‑2",
+   "alternatives": []
+  },
+  {
+   "target": "signup_date",
+   "op": {
+    "kind": "parse_date",
+    "source": "Scanned at",
+    "formats": [
+     "YYYY-MM-DD HH:mm"
+    ]
+   },
+   "confidence": "high",
+   "evidence": "Scanned at column follows \"YYYY-MM-DD HH:MM\" pattern",
+   "alternatives": []
+  },
+  {
+   "target": "contract_value",
+   "op": {
+    "kind": "unmapped"
+   },
+   "confidence": "low",
+   "evidence": "no column provides monetary values",
+   "alternatives": []
+  }
+ ],
+ "input_tokens": 2645,
+ "output_tokens": 1468,
+ "milliseconds": 2513,
+ "cost_usd": "0.00191513"
+}
