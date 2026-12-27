@@ -1,0 +1,24 @@
+# Development only. PostgreSQL is the one long-running container on your machine.
+name: rowbridge
+
+services:
+  db:
+    image: postgres:18.7-trixie
+    environment:
+      POSTGRES_USER: rowbridge
+      POSTGRES_PASSWORD: rowbridge
+      POSTGRES_DB: rowbridge
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      # From version 18 the image keeps its data under this folder, not .../data
+      - db-data:/var/lib/postgresql
+    healthcheck:
+      # Over TCP on purpose: the image's first-run setup server only listens on a socket
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "rowbridge", "-d", "rowbridge"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  db-data:
